@@ -29,6 +29,46 @@
   },
   "products": [
     {
+      "id": "prod-1796017432730",
+      "name": "KULKAS 1 Pintu",
+      "model": "AQR-D185-MME",
+      "slug": "kulkas-1-pintu-aqr-d185-mme",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "description": "Kulkas Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "badge": "Best Seller",
+      "imageUrl": "/images/products/1796017430696-1000032987.png",
+      "highlights": [
+        "Tersedia di CLEO ELECTRONICS by TIARA"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "145L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "52,5cm*50,4cm*106cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Peach"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "43"
+        }
+      ]
+    },
+    {
       "id": "prod-1796016214020",
       "name": "KULKAS 1 Pintu",
       "model": "AQR-D185-MPE",
