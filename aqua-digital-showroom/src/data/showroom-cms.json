@@ -53,7 +53,7 @@
         },
         {
           "label": "Dimension (W*D*H)",
-          "value": "54, 5cm*57, 5cm*134cm"
+          "value": "54,5cm*57,5cm*134cm"
         },
         {
           "label": "Door Material",
@@ -80,11 +80,35 @@
       "badge": "Ready",
       "imageUrl": "/images/products/1796022588754-1000033051.png",
       "highlights": [
-        "Capacity                                     : 185L Freezer Volume Net                 : 55L Dimension (W*D*H)                                  : 54",
-        "5cm*57",
-        "5cm*134cm Door Material                             : Metal Color                                            : Matcha Power Consumption (Watt)    : 50"
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
       ],
-      "specifications": []
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "185L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "54,5cm*57,5cm*134cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Matcha"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "50"
+        }
+      ]
     },
     {
       "id": "prod-1796021962052",
