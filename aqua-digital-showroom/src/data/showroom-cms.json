@@ -41,7 +41,32 @@
       "highlights": [
         "Tersedia di CLEO ELECTRONICS by TIARA"
       ],
-      "specifications": []
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "618L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "186L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "90,5cm*72,6cm*177,5cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Gerey"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "42"
+        }
+      ]
     }
   ],
   "promos": [
