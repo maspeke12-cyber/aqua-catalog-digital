@@ -29,6 +29,47 @@
   },
   "products": [
     {
+      "id": "prod-1796021962052",
+      "name": "KULKAS 2 Pintu",
+      "model": "AQR-DTM248CB-PE",
+      "slug": "kulkas-2-pintu-aqr-dtm248cb-pe",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas 2 Pintu dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
+      "description": "Kulkas 2 Pintu dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796021952019-1000033033.png",
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "185L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "54,5cm*57,5cm*134cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Peach"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "50"
+        }
+      ]
+    },
+    {
       "id": "prod-1796019874422",
       "name": "Kulkas 1 Pintu",
       "model": "AQR-D185-MME",
