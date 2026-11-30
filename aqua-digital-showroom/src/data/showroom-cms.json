@@ -29,6 +29,46 @@
   },
   "products": [
     {
+      "id": "prod-1796016214020",
+      "name": "KULKAS 1 PINTU",
+      "model": "AQR-D185-MPE",
+      "slug": "kulkas-1-pintu-aqr-d185-mpe",
+      "categoryName": "Refrigerator",
+      "shortInfo": "KULKAS 1 PINTU, LARGER CAPACITY, CHICOLOR DESIGN, ENERGY SAVING, SEMI-AUTO DEFROST",
+      "description": "KULKAS 1 PINTU, LARGER CAPACITY, CHICOLOR DESIGN, ENERGY SAVING, SEMI-AUTO DEFROST",
+      "badge": "Unit Showroom",
+      "imageUrl": "/images/products/1796016211881-1000032972.png",
+      "highlights": [
+        "Tersedia di CLEO ELECTRONICS by TIARA"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "145L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "52,5cm*50,4cm*106cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Peach"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "43"
+        }
+      ]
+    },
+    {
       "id": "prod-1795575116605",
       "name": "KULKAS Side by Side AQUA",
       "model": "AQR-CSE696RSV-SL",
