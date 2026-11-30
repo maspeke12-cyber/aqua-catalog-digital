@@ -29,6 +29,23 @@
   },
   "products": [
     {
+      "id": "prod-1796022592108",
+      "name": "KULKAS 2 Pintu",
+      "model": "AQR-DTM248CB-ME",
+      "slug": "kulkas-2-pintu-aqr-dtm248cb-me",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas 2 Pintu dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
+      "description": "Kulkas 2 Pintu dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796022588754-1000033051.png",
+      "highlights": [
+        "Capacity                                     : 185L Freezer Volume Net                 : 55L Dimension (W*D*H)                                  : 54",
+        "5cm*57",
+        "5cm*134cm Door Material                             : Metal Color                                            : Matcha Power Consumption (Watt)    : 50"
+      ],
+      "specifications": []
+    },
+    {
       "id": "prod-1796021962052",
       "name": "KULKAS 2 Pintu",
       "model": "AQR-DTM248CB-PE",
