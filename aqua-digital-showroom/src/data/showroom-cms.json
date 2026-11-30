@@ -34,14 +34,20 @@
       "model": "AQR-DTM288CB-DP",
       "slug": "kulkas-2-pintu-aqr-dtm288cb-dp",
       "categoryName": "Refrigerator",
-      "shortInfo": "Unit resmi KULKAS 2 Pintu di CLEO ELECTRONICS by TIARA.",
-      "description": "Perangkat elektronik AQUA model AQR-DTM288CB-DP tersedia di CLEO ELECTRONICS by TIARA.",
+      "shortInfo": "Kulkas 2 Pintu dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
+      "description": "Kulkas 2 Pintu dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
       "badge": "Ready",
+      "imageUrl": "/images/products/1796049729237-1000168937.png",
       "highlights": [
         "Garansi 7 Tahun Kompresor",
         "Garansi 1 Tahun Spareparts"
       ],
-      "specifications": []
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "185L Freezer Volume Net                 : 55L Dimension (W*D*H)                                  : 54, 5cm*57, 5cm*134cm Door Material                             : Metal Color                                            : Dark Silver Power Consumption (Watt)    : 50"
+        }
+      ]
     },
     {
       "id": "prod-1796022987444",
@@ -54,11 +60,15 @@
       "badge": "Ready",
       "imageUrl": "/images/products/1796023038263-1000033059.png",
       "highlights": [
-        "Capacity                                     : 185L Freezer Volume Net                 : 55L Dimension (W*D*H)                                  : 54",
-        "5cm*57",
-        "5cm*134cm Door Material                             : Metal Color                                            : Beige Power Consumption (Watt)    : 50"
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
       ],
-      "specifications": []
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "185L Freezer Volume Net                 : 55L Dimension (W*D*H)                                  : 54, 5cm*57, 5cm*134cm Door Material                             : Metal Color                                            : Beige Power Consumption (Watt)    : 50"
+        }
+      ]
     },
     {
       "id": "prod-1796022592108",
