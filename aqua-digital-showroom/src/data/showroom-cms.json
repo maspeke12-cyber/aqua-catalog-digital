@@ -29,15 +29,15 @@
   },
   "products": [
     {
-      "id": "prod-1796017757787",
+      "id": "prod-1796019293543",
       "name": "Kulkas 1 Pintu",
-      "model": "AQR-D185-MBE",
-      "slug": "kulkas-1-pintu-aqr-d185-mbe",
+      "model": "AQR-D185-MDS",
+      "slug": "kulkas-1-pintu-aqr-d185-mds",
       "categoryName": "Refrigerator",
-      "shortInfo": "Kulkas 1 Pintu, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
-      "description": "Kulkas 1 Pintu, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "shortInfo": "Kulkas 1 Pintu, Bigger Freezer Room, Environmental Friendly, Semi-Auto Defrost,",
+      "description": "Kulkas 1 Pintu, Bigger Freezer Room, Environmental Friendly, Semi-Auto Defrost,",
       "badge": "Best Seller",
-      "imageUrl": "/images/products/1796017756449-1000032990.png",
+      "imageUrl": "/images/products/1796019290378-1000033006.png",
       "highlights": [
         "Garansi 7 Tahun Kompresor",
         "Garansi 1 Tahun Spareparts"
@@ -61,48 +61,7 @@
         },
         {
           "label": "Color",
-          "value": "Beige"
-        },
-        {
-          "label": "Power Consumption (Watt)",
-          "value": "43"
-        }
-      ]
-    },
-    {
-      "id": "prod-1796017432730",
-      "name": "KULKAS 1 Pintu",
-      "model": "AQR-D185-MME",
-      "slug": "kulkas-1-pintu-aqr-d185-mme",
-      "categoryName": "Refrigerator",
-      "shortInfo": "Kulkas 1 Picture, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
-      "description": "Kulkas 1 Picture, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
-      "badge": "Best Seller",
-      "imageUrl": "/images/products/1796017430696-1000032987.png",
-      "highlights": [
-        "Garansi 7 Tahun Kompresor",
-        "Garansi 1 Tahun Spareparts"
-      ],
-      "specifications": [
-        {
-          "label": "Capacity",
-          "value": "145L"
-        },
-        {
-          "label": "Freezer Volume Net",
-          "value": "55L"
-        },
-        {
-          "label": "Dimension (W*D*H)",
-          "value": "52,5cm*50,4cm*106cm"
-        },
-        {
-          "label": "Door Material",
-          "value": "Metal"
-        },
-        {
-          "label": "Color",
-          "value": "Matcha"
+          "value": "Dark Silver"
         },
         {
           "label": "Power Consumption (Watt)",
@@ -112,7 +71,7 @@
     },
     {
       "id": "prod-1796016214020",
-      "name": "KULKAS 1 Pintu",
+      "name": "KULKAS 1 PINTU",
       "model": "AQR-D185-MPE",
       "slug": "kulkas-1-pintu-aqr-d185-mpe",
       "categoryName": "Refrigerator",
@@ -121,8 +80,7 @@
       "badge": "Best Seller",
       "imageUrl": "/images/products/1796016211881-1000032972.png",
       "highlights": [
-        "Garansi 7 Tahun Kompresor",
-        "Garansi 1 Tahun Spareparts"
+        "Tersedia di CLEO ELECTRONICS by TIARA"
       ],
       "specifications": [
         {
@@ -159,7 +117,7 @@
       "categoryName": "Refrigerator",
       "shortInfo": "Kulkas dengan fitur Smart Ice & Water Dispenser, Bigger Capacity, Eliminate Bacteria & Odors, Twin Inverter Energy-saving, HCS, dan Daylight",
       "description": "Kulkas dengan fitur Smart Ice & Water Dispenser, Bigger Capacity, Eliminate Bacteria & Odors, Twin Inverter Energy-saving, HCS, dan Daylight",
-      "badge": "Stock Terbatas",
+      "badge": "Ready",
       "imageUrl": "/images/products/1795575889049-1000166498.png",
       "highlights": [
         "Tersedia di CLEO ELECTRONICS by TIARA"
