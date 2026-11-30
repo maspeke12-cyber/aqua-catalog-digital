@@ -29,6 +29,64 @@
   },
   "products": [
     {
+      "id": "prod-1796019874422",
+      "name": "Kulkas 1 Pintu",
+      "model": "AQR-D185-MME",
+      "slug": "kulkas-1-pintu-aqr-d185-mme",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas 1 Pintu, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "description": "Kulkas 1 Pintu, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "badge": "Best Seller",
+      "imageUrl": "/images/products/1796019871867-1000032987.png",
+      "highlights": [
+        "Capacity: 145L Freezer Volume Net: 55L Dimension (W*D*H): 52",
+        "5cm*50",
+        "4cm*106cm Door Material: Metal Color: Matcha Power Consumption (Watt): 43"
+      ],
+      "specifications": []
+    },
+    {
+      "id": "prod-1796019597564",
+      "name": "Kulkas 1 Pintu",
+      "model": "AQR-D185-MBE",
+      "slug": "kulkas-1-pintu-aqr-d185-mbe",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas 1 Pintu, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "description": "Kulkas 1 Pintu, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "badge": "Best Seller",
+      "imageUrl": "/images/products/1796019563731-1000032990.png",
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "145L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "52,5cm*50,4cm*106cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Beige"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "43"
+        }
+      ]
+    },
+    {
       "id": "prod-1796019293543",
       "name": "Kulkas 1 Pintu",
       "model": "AQR-D185-MDS",
