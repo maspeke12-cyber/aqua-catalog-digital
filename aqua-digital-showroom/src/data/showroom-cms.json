@@ -29,6 +29,47 @@
   },
   "products": [
     {
+      "id": "prod-1796107606149",
+      "name": "Freezer Box 100 Liter",
+      "model": "AQA-120MC",
+      "slug": "freezer-box-100-liter-aqa-120mc",
+      "categoryName": "Small Appliances",
+      "shortInfo": "Up To 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor, High Density Foaming, Anti-bacterial Door Seal",
+      "description": "Up To 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor, High Density Foaming, Anti-bacterial Door Seal",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796107604510-1000033608.png",
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 2 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity (L)",
+          "value": "100"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "54,5cm*50cm*87cm"
+        },
+        {
+          "label": "Climate Class",
+          "value": "T"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "Control Type",
+          "value": "Mechanical"
+        },
+        {
+          "label": "Cooling Method",
+          "value": "Direct Cooling"
+        }
+      ]
+    },
+    {
       "id": "prod-1796106812954",
       "name": "Air Conditioner Standar 2 PK",
       "model": "AQA-KCR18FQAL",
