@@ -29,6 +29,22 @@
   },
   "products": [
     {
+      "id": "prod-1796097632878",
+      "name": "KULKAS Multi Door",
+      "model": "AQR-TTD546RBG-WT",
+      "slug": "kulkas-multi-door-aqr-ttd546rbg-wt",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas multidoor dengan fitur Classified Storage, H-Deo, Multi Air Flow, HCS Moist Zone, 3 Temperature Options, dan Energy Saving",
+      "description": "Kulkas multidoor dengan fitur Classified Storage, H-Deo, Multi Air Flow, HCS Moist Zone, 3 Temperature Options, dan Energy Saving",
+      "badge": "Cashback 500.000",
+      "imageUrl": "/images/products/1796097615803-1000169144.jpg",
+      "highlights": [
+        "Garansi 20 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": []
+    },
+    {
       "id": "prod-1796050446114",
       "name": "KULKAS 2 Pintu",
       "model": "AQR-DTM248CB-DP",
@@ -339,11 +355,10 @@
       "categoryName": "Refrigerator",
       "shortInfo": "Kulkas dengan fitur Smart Ice & Water Dispenser, Bigger Capacity, Eliminate Bacteria & Odors, Twin Inverter Energy-saving, HCS, dan Daylight",
       "description": "Kulkas dengan fitur Smart Ice & Water Dispenser, Bigger Capacity, Eliminate Bacteria & Odors, Twin Inverter Energy-saving, HCS, dan Daylight",
-      "badge": "Cashback 500.000",
+      "badge": "Stock Terbatas",
       "imageUrl": "/images/products/1795575889049-1000166498.png",
       "highlights": [
-        "Garansi 20 Tahun Kompresor",
-        "Garansi 1 Tahun Spareparts"
+        "Tersedia di CLEO ELECTRONICS by TIARA"
       ],
       "specifications": [
         {
