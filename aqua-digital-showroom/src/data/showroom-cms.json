@@ -29,10 +29,51 @@
   },
   "products": [
     {
+      "id": "prod-1796108248323",
+      "name": "Freezer Box 200 Liter",
+      "model": "AQF-220MC",
+      "slug": "freezer-box-200-liter-aqf-220mc",
+      "categoryName": "Small Appliances",
+      "shortInfo": "Freezer dengan fitur Up to 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor,High Density Foaming, Anti-bacteria Door Seal",
+      "description": "Freezer dengan fitur Up to 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor,High Density Foaming, Anti-bacteria Door Seal",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796108247501-1000033632.png",
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 2 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity (L)",
+          "value": "200"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "82cm*56.5cm*87cm"
+        },
+        {
+          "label": "Climate Class",
+          "value": "T"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "Control Type",
+          "value": "Mechanical"
+        },
+        {
+          "label": "Cooling Method",
+          "value": "Direct Cooling"
+        }
+      ]
+    },
+    {
       "id": "prod-1796107606149",
       "name": "Freezer Box 100 Liter",
-      "model": "AQA-120MC",
-      "slug": "freezer-box-100-liter-aqa-120mc",
+      "model": "AQF-120MC",
+      "slug": "freezer-box-100-liter-aqf-120mc",
       "categoryName": "Small Appliances",
       "shortInfo": "Up To 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor, High Density Foaming, Anti-bacterial Door Seal",
       "description": "Up To 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor, High Density Foaming, Anti-bacterial Door Seal",
