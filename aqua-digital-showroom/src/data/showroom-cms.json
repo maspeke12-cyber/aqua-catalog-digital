@@ -29,10 +29,47 @@
   },
   "products": [
     {
+      "id": "prod-1796106812954",
+      "name": "Air Conditioner Standar 2 PK",
+      "model": "AQA-KCR18FQAL",
+      "slug": "air-conditioner-standar-2-pk-aqa-kcr18fqal",
+      "categoryName": "Air Conditioner",
+      "shortInfo": "AC dengan fitur Turbo Cool, Power Saver, Wide Voltage, U-Bend Coating, Anti Bacteris, dan Triple Airflow",
+      "description": "AC dengan fitur Turbo Cool, Power Saver, Wide Voltage, U-Bend Coating, Anti Bacteris, dan Triple Airflow",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796106811681-1000033604.png",
+      "highlights": [
+        "Garansi 10 Tahun Kompresor",
+        "Garansi 5 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "BTU (BTU/h)",
+          "value": "19.000"
+        },
+        {
+          "label": "Pilihan AC (PK)",
+          "value": "2"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "1.750"
+        },
+        {
+          "label": "Ukuran Ruangan (m2)",
+          "value": "25-39"
+        },
+        {
+          "label": "Refrigerant",
+          "value": "R32"
+        }
+      ]
+    },
+    {
       "id": "prod-1796106218993",
-      "name": "Air Conditioner  1 PK",
+      "name": "Air Conditioner Standar 1 PK",
       "model": "AQA-KCR9FQAL3S",
-      "slug": "air-conditioner-1-pk-aqa-kcr9fqal3s",
+      "slug": "air-conditioner-standar-1-pk-aqa-kcr9fqal3s",
       "categoryName": "Air Conditioner",
       "shortInfo": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
       "description": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
@@ -67,9 +104,9 @@
     },
     {
       "id": "prod-1796105245277",
-      "name": "Air Conditioner 1/2 PK",
+      "name": "Air Conditioner Standar 1/2 PK",
       "model": "AQA-KCR05FQAL3S",
-      "slug": "air-conditioner-1-2-pk-aqa-kcr05fqal3s",
+      "slug": "air-conditioner-standar-1-2-pk-aqa-kcr05fqal3s",
       "categoryName": "Air Conditioner",
       "shortInfo": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
       "description": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
