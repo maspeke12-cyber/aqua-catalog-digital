@@ -44,7 +44,28 @@
         "Jasa",
         "dan Freon"
       ],
-      "specifications": []
+      "specifications": [
+        {
+          "label": "BTU (BTU/h)",
+          "value": "5000"
+        },
+        {
+          "label": "Pilihan AC (PK)",
+          "value": "1/2"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "335"
+        },
+        {
+          "label": "Ukuran Ruangan (m2)",
+          "value": "8-12"
+        },
+        {
+          "label": "Refrigerant",
+          "value": "R32"
+        }
+      ]
     },
     {
       "id": "prod-1796097881552",
