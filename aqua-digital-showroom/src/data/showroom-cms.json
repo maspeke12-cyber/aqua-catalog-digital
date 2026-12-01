@@ -42,7 +42,32 @@
         "Garansi 20 Tahun Kompresor",
         "Garansi 1 Tahun Spareparts"
       ],
-      "specifications": []
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "469L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "140L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "83,3cm*66,6cm*180cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Glass"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "40"
+        }
+      ]
     },
     {
       "id": "prod-1796050446114",
