@@ -29,6 +29,42 @@
   },
   "products": [
     {
+      "id": "prod-1796320244174",
+      "name": "Freezer Box 418 Liter",
+      "model": "AQF-460EG",
+      "slug": "freezer-box-418-liter-aqf-460eg",
+      "categoryName": "Washing Machine",
+      "shortInfo": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
+      "description": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796320242506-1000170221.png",
+      "galleryImages": [
+        "/images/products/1796320242506-1000170221.png"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 2 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity (L)",
+          "value": "418"
+        },
+        {
+          "label": "Noise (dB)",
+          "value": "38"
+        },
+        {
+          "label": "Cooling System",
+          "value": "Direct"
+        },
+        {
+          "label": "Inner Liner",
+          "value": "PCM White"
+        }
+      ]
+    },
+    {
       "id": "prod-1796108248323",
       "name": "Freezer Box 200 Liter",
       "model": "AQF-220MC",
