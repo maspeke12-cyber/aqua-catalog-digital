@@ -496,12 +496,19 @@
       "description": "Kulkas 1 Pintu, Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
       "badge": "Best Seller",
       "imageUrl": "/images/products/1796019871867-1000032987.png",
-      "highlights": [
-        "Capacity: 145L Freezer Volume Net: 55L Dimension (W*D*H): 52",
-        "5cm*50",
-        "4cm*106cm Door Material: Metal Color: Matcha Power Consumption (Watt): 43"
+      "galleryImages": [
+        "/images/products/1796019871867-1000032987.png"
       ],
-      "specifications": []
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "145L Freezer Volume Net: 55L Dimension (W*D*H): 52, 5cm*50, 4cm*106cm Door Material: Metal Color: Matcha Power Consumption (Watt): 43"
+        }
+      ]
     },
     {
       "id": "prod-1796019597564",
@@ -642,8 +649,12 @@
       "description": "Kulkas dengan fitur Smart Ice & Water Dispenser, Bigger Capacity, Eliminate Bacteria & Odors, Twin Inverter Energy-saving, HCS, dan Daylight",
       "badge": "Stock Terbatas",
       "imageUrl": "/images/products/1795575889049-1000166498.png",
+      "galleryImages": [
+        "/images/products/1795575889049-1000166498.png"
+      ],
       "highlights": [
-        "Tersedia di CLEO ELECTRONICS by TIARA"
+        "Garansi 20 Tahun Kompresor",
+        "1 Tahun Spareparts"
       ],
       "specifications": [
         {
