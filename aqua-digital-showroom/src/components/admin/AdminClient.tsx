@@ -34,6 +34,8 @@ export function AdminClient() {
   const [highlightsText, setHighlightsText] = useState('');
   const [specsText, setSpecsText] = useState('');
   const [imageUrl, setImageUrl] = useState('');
+  const [galleryUrls, setGalleryUrls] = useState<string[]>(['', '', '']);
+  const setGallerySlot = (idx: number, url: string) => setGalleryUrls((prev) => { const next = [...prev]; next[idx] = url; return next; });
   const queueUpload = async (file: File | undefined, folder: 'banners' | 'products' | 'promos', onDone: (url: string) => void) => {
     if (!file) return;
     try {
@@ -49,7 +51,7 @@ export function AdminClient() {
   const resetForm = () => {
     setEditId(null);
     setExtraImages(["", "", ""]); setName(''); setModel(''); setBadge('Unit Showroom');
-    setShortInfo(''); setHighlightsText(''); setSpecsText(''); setImageUrl('');
+    setShortInfo(''); setHighlightsText(''); setSpecsText(''); setImageUrl(''); setGalleryUrls(['', '', '']);
   };
 
   const startEdit = (p: ProductItem) => {
@@ -59,7 +61,9 @@ export function AdminClient() {
     setBadge(p.badge || 'Unit Showroom'); setShortInfo(p.shortInfo);
     setHighlightsText((p.highlights || []).join(', '));
     setSpecsText((p.specifications || []).map((s) => `${s.label}: ${s.value}`).join('\n'));
-    setImageUrl(p.imageUrl || '');
+    const existingPhotos = p.galleryImages?.length ? p.galleryImages : p.imageUrl ? [p.imageUrl] : [];
+    setImageUrl(existingPhotos[0] || '');
+    setGalleryUrls([existingPhotos[1] || '', existingPhotos[2] || '', existingPhotos[3] || '']);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -77,7 +81,8 @@ export function AdminClient() {
       id: editId || `prod-${Date.now()}`, name: name.trim(), model: model.trim().toUpperCase(), slug, categoryName: category,
       shortInfo: shortInfo.trim() || `Unit resmi ${name.trim()} di ${settings.storeName}.`,
       description: shortInfo.trim() || `Perangkat elektronik AQUA model ${model.trim().toUpperCase()} tersedia di ${settings.storeName}.`,
-      badge: badge.trim() || 'Unit Showroom', imageUrl: imageUrl.trim() || undefined,
+      badge: badge.trim() || 'Unit Showroom', imageUrl: [imageUrl.trim(), ...galleryUrls.map((u) => u.trim())].filter(Boolean)[0] || undefined,
+      galleryImages: (() => { const all = [imageUrl.trim(), ...galleryUrls.map((u) => u.trim())].filter(Boolean); return all.length > 0 ? all : undefined; })(),
       highlights: highlights.length ? highlights : ['Unit resmi AQUA Elektronik', `Tersedia di ${settings.storeName}`], specifications,
     };
     setProducts((prev) => (editId ? prev.map((p) => (p.id === editId ? item : p)) : [item, ...prev]));
@@ -174,14 +179,40 @@ export function AdminClient() {
                 <input type="text" value={shortInfo} onChange={(e) => setShortInfo(e.target.value)} placeholder="Ringkasan fitur singkat" className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-sm" />
                 <input type="text" value={highlightsText} onChange={(e) => setHighlightsText(e.target.value)} placeholder="Keunggulan (pisahkan dengan koma)" className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-sm" />
                 <textarea rows={2} value={specsText} onChange={(e) => setSpecsText(e.target.value)} placeholder="Spesifikasi (contoh: Kapasitas: 220L)" className="w-full rounded-[4px] border border-[#E5E5E5] bg-white p-3 text-sm" />
-                <div className="rounded-[4px] border border-dashed border-[#CCCCCC] bg-white p-3">
-                  <label className="block text-xs font-semibold text-[#111111]">Upload Foto Produk dari Tablet</label>
-                  <input type="file" accept="image/*" onChange={(e) => queueUpload(e.target.files?.[0], 'products', setImageUrl)} className="mt-1.5 w-full text-xs" />
-                  {imageUrl && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={previews[imageUrl] || imageUrl} alt="Preview" className="mt-2 h-24 w-24 rounded border object-cover" />
+                <div className="rounded-xl border border-dashed border-black/15 p-3 space-y-3">
+          <div className="text-xs font-semibold text-[#111111]">Upload Foto Produk dari Tablet (Maks. 4 Foto)</div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {[
+              { label: "Foto 1 (Utama)", val: imageUrl, onSet: (u: string) => setImageUrl(u) },
+              { label: "Foto 2 (Galeri)", val: galleryUrls[0], onSet: (u: string) => setGallerySlot(0, u) },
+              { label: "Foto 3 (Galeri)", val: galleryUrls[1], onSet: (u: string) => setGallerySlot(1, u) },
+              { label: "Foto 4 (Galeri)", val: galleryUrls[2], onSet: (u: string) => setGallerySlot(2, u) },
+            ].map((slot, i) => (
+              <div key={i} className="rounded-lg border border-black/10 bg-neutral-50 p-2.5">
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] font-semibold text-[#111111]">{slot.label}</span>
+                  {slot.val && (
+                    <button type="button" onClick={() => slot.onSet("")} className="text-[11px] font-medium text-red-600 hover:underline">
+                      Hapus
+                    </button>
                   )}
                 </div>
+                <input
+                  type="file"
+                  accept="image/*"
+                  onChange={(e) => queueUpload(e.target.files?.[0], "products", slot.onSet)}
+                  className="mt-1.5 w-full text-[11px]"
+                />
+                {slot.val && (
+                  <div className="mt-2">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={previews[slot.val] || slot.val} alt={slot.label} className="h-20 w-20 rounded border bg-white object-cover" />
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
                 <button type="submit" className="min-h-[44px] w-full rounded-[4px] bg-[#111111] text-sm font-semibold text-white">
                   {editId ? 'Simpan Perubahan Unit' : '+ Tambahkan ke Daftar'}
                 </button>
