@@ -159,6 +159,27 @@ export function AdminClient() {
     }
   };
 
+  
+  const featuredList = [...products]
+    .filter((p) => p.featured)
+    .sort((a, b) => (a.featuredOrder ?? 999) - (b.featuredOrder ?? 999));
+
+  const moveFeatured = (id: string, dir: -1 | 1) => {
+    const list = [...featuredList];
+    const idx = list.findIndex((item) => item.id === id);
+    const target = idx + dir;
+    if (idx < 0 || target < 0 || target >= list.length) return;
+    [list[idx], list[target]] = [list[target], list[idx]];
+    const orderMap = new Map(list.map((item, i) => [item.id, i + 1]));
+    setProducts((prev) =>
+      prev.map((item) =>
+        orderMap.has(item.id)
+          ? { ...item, featuredOrder: orderMap.get(item.id) }
+          : { ...item, featuredOrder: undefined }
+      )
+    );
+  };
+
   return (
     <div className="flex min-h-screen flex-col bg-white text-[#111111]">
       <AnnouncementBar /><Header />
@@ -271,7 +292,96 @@ export function AdminClient() {
 
               <div className="rounded-[8px] border border-[#E5E5E5] bg-white p-5 lg:col-span-7">
                 <h2 className="text-base font-bold">Daftar Produk Katalog ({products.length}) • {products.filter((p) => p.featured).length} Pilihan</h2>
-                <ul className="mt-3 divide-y divide-[#E5E5E5]">
+                {/* Pengaturan Tata Letak & Urutan Katalog Pilihan */}
+              <div className="mt-3 rounded-[8px] border border-[#E5E5E5] bg-[#FAFAFA] p-3.5 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <p className="text-xs font-bold text-[#111111]">
+                      Tata Letak & Urutan Katalog Pilihan
+                    </p>
+                    <p className="text-[11px] text-[#6B6B6B]">
+                      Atur posisi kartu (#1 tampil paling awal) dan jumlah kolom di halaman utama.
+                    </p>
+                  </div>
+                  <select
+                    value={settings.featuredColumns || 3}
+                    onChange={(e) =>
+                      setSettings((prev) => ({
+                        ...prev,
+                        featuredColumns: Number(e.target.value) as 2 | 3 | 4,
+                      }))
+                    }
+                    className="min-h-[34px] rounded-[4px] border border-[#E5E5E5] bg-white px-2.5 text-xs font-medium text-[#111111]"
+                  >
+                    <option value={3}>Tata Letak: 3 Kolom (Standar)</option>
+                    <option value={4}>Tata Letak: 4 Kolom (Padat)</option>
+                    <option value={2}>Tata Letak: 2 Kolom (Kartu Besar)</option>
+                  </select>
+                </div>
+
+                {featuredList.length === 0 ? (
+                  <p className="rounded-[4px] border border-dashed border-[#D4D4D4] bg-white px-3 py-2 text-xs text-[#6B6B6B]">
+                    Belum ada produk pilihan. Ketuk <strong>☆ Jadikan Pilihan</strong> pada daftar di bawah untuk memilih unit.
+                  </p>
+                ) : (
+                  <div className="space-y-1.5">
+                    {featuredList.map((fp, idx) => (
+                      <div
+                        key={fp.id}
+                        className="flex items-center justify-between gap-2 rounded-[6px] border border-[#E5E5E5] bg-white px-3 py-2"
+                      >
+                        <div className="flex items-center gap-2.5 min-w-0">
+                          <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#111111] text-[11px] font-bold text-white">
+                            {idx + 1}
+                          </span>
+                          <p className="truncate text-xs font-semibold text-[#111111]">
+                            {fp.name}{' '}
+                            <span className="font-normal text-[#6B6B6B]">({fp.model})</span>
+                          </p>
+                        </div>
+                        <div className="flex shrink-0 items-center gap-1">
+                          <button
+                            type="button"
+                            disabled={idx === 0}
+                            onClick={() => moveFeatured(fp.id, -1)}
+                            title="Geser Naik"
+                            className="rounded border border-[#E5E5E5] px-2 py-0.5 text-xs font-bold text-[#111111] hover:bg-neutral-100 disabled:opacity-30"
+                          >
+                            ↑
+                          </button>
+                          <button
+                            type="button"
+                            disabled={idx === featuredList.length - 1}
+                            onClick={() => moveFeatured(fp.id, 1)}
+                            title="Geser Turun"
+                            className="rounded border border-[#E5E5E5] px-2 py-0.5 text-xs font-bold text-[#111111] hover:bg-neutral-100 disabled:opacity-30"
+                          >
+                            ↓
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setProducts((prev) =>
+                                prev.map((i) =>
+                                  i.id === fp.id
+                                    ? { ...i, featured: false, featuredOrder: undefined }
+                                    : i
+                                )
+                              )
+                            }
+                            title="Hapus dari Katalog Pilihan"
+                            className="ml-1 rounded px-1.5 py-0.5 text-xs font-semibold text-red-600 hover:bg-red-50"
+                          >
+                            ✕
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <ul className="mt-3 divide-y divide-[#E5E5E5]">
                   {products.map((p) => (
                     <li key={p.id} className="flex items-center justify-between gap-3 py-3">
                       <div className="flex items-center gap-3">
@@ -289,7 +399,7 @@ export function AdminClient() {
                           type="button"
                           onClick={() =>
                             setProducts((prev) =>
-                              prev.map((i) => (i.id === p.id ? { ...i, featured: !i.featured } : i))
+                              prev.map((i) => (i.id === p.id ? { ...i, featured: !i.featured, featuredOrder: !i.featured ? featuredList.length + 1 : undefined } : i))
                             )
                           }
                           className={

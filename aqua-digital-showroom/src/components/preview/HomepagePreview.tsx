@@ -18,7 +18,7 @@ export function HomepagePreview({ cmsData }: { cmsData?: Record<string, any> } =
   const SHOWROOM_PROMOS = Array.isArray(_cms.promos) ? _cms.promos : _BASE_SHOWROOM_PROMOS;
   const SHOWROOM_PRODUCTS = Array.isArray(_cms.products) ? _cms.products : _BASE_SHOWROOM_PRODUCTS;
   const FEATURED_PRODUCTS = (() => {
-    const selected = SHOWROOM_PRODUCTS.filter((item: any) => Boolean(item?.featured));
+    const selected = SHOWROOM_PRODUCTS.filter((item: any) => Boolean(item?.featured)).sort((a: any, b: any) => (a?.featuredOrder ?? 999) - (b?.featuredOrder ?? 999));
     return selected.length > 0 ? selected : SHOWROOM_PRODUCTS.slice(0, 6);
   })();
   const whatsappDigits = (STORE_SETTINGS.whatsappNumber || '6285823358480').replace(/[^0-9]/g, '');
@@ -109,7 +109,15 @@ export function HomepagePreview({ cmsData }: { cmsData?: Record<string, any> } =
             </p>
           </div>
         ) : (
-          <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div
+            className={
+              _cms.settings?.featuredColumns === 2
+                ? 'mt-5 grid gap-5 sm:grid-cols-2'
+                : _cms.settings?.featuredColumns === 4
+                  ? 'mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4'
+                  : 'mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3'
+            }
+          >
             {FEATURED_PRODUCTS.map((item: any) => (
               <div key={item.id || item.slug} className="flex flex-col justify-between overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
                 <div>

@@ -8,6 +8,7 @@ export interface StoreSettings {
   brandLogoUrl?: string;
   storeName: string;
   storeTagline: string;
+  featuredColumns?: 2 | 3 | 4;
   address: string;
   whatsappNumber: string;
   consultationBannerUrl?: string;
@@ -41,6 +42,7 @@ export interface ProductSpecItem {
 
 export interface ProductItem {
   featured?: boolean;
+  featuredOrder?: number;
   reasons?: string[];
   id: string;
   name: string;
