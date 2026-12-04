@@ -311,6 +311,7 @@
       "shortInfo": "Precise Temperature Control, One Integrated Top Frame, Energy Saving Environmentally Friendly, Patented Clog Free Drainage",
       "description": "Precise Temperature Control, One Integrated Top Frame, Energy Saving Environmentally Friendly, Patented Clog Free Drainage",
       "badge": "Ready",
+      "featured": true,
       "imageUrl": "/images/products/1796381906176-1000170257.webp",
       "galleryImages": [
         "/images/products/1796381906176-1000170257.webp",
@@ -348,8 +349,12 @@
           "value": "Flat Metal & White Inner Liner"
         }
       ],
-      "featured": true,
-      "featuredOrder": 10
+      "reasons": [
+        "Pintu Kaca Low-E dengan Isolasi Dingin Anti-Bocor: Menggunakan pintu geser Tempered Glass berlapis Low-E Coating dan desain One Integrated Top Frame, dilengkapi segel pintu labirin saling mengunci (Superior Cold Air Retention) untuk meminimalkan kebocoran hawa dingin sekaligus mempercepat pembekuan.",
+        "Kontrol Suhu Presisi dan Hemat Energi R290: Fitur Precise Temperature Control memastikan pengaturan temperatur tetap akurat untuk menjaga kualitas es krim maupun produk beku, didukung refrigerant R290 yang ramah lingkungan dan lebih efisien daya.",
+        "Perawatan Praktis dengan Drainase Anti-Sumbat: Dilengkapi Patented Clog-Free Drainage, saluran drainase dua lapis terpadu, serta Automatic Evaporation of Defrosting Water yang menguapkan air pencairan secara otomatis agar kabin tetap kering tanpa repot.",
+        "Kapasitas Display 518L Kokoh dan Garansi 7 Tahun: Ruang penyimpanan luas 518 liter dengan interior Flat Metal White yang tahan lama serta roda berlapis polimer universal dengan 2 rem agar mudah dipindahkan, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 2 tahun."
+      ]
     },
     {
       "id": "prod-1796380627636",
