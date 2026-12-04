@@ -11,14 +11,14 @@ import { Footer } from '@/components/layout/Footer';
 import { Container } from '@/components/ui/Container';
 import { Badge } from '@/components/ui/Badge';
 
-export function AdminClient() {
+export function AdminClient({ initialData }: { initialData?: { products?: ProductItem[]; settings?: Partial<StoreSettings> } }) {
   const [tab, setTab] = useState<'products' | 'banners'>('products');
   const [extraImages, setExtraImages] = useState<string[]>(["", "", ""]);
   const [uploadingSlot, setUploadingSlot] = useState<number | null>(null);
   const [pin, setPin] = useState('2026');
-  const [settings, setSettings] = useState<StoreSettings>(cmsData.settings as StoreSettings);
+  const [settings, setSettings] = useState<StoreSettings>(initialData?.settings ? { ...cmsData.settings as StoreSettings, ...initialData.settings } : cmsData.settings as StoreSettings);
   const [hero, setHero] = useState<HeroData>(cmsData.hero as HeroData);
-  const [products, setProducts] = useState<ProductItem[]>(cmsData.products as ProductItem[]);
+  const [products, setProducts] = useState<ProductItem[]>(Array.isArray(initialData?.products) ? initialData.products : cmsData.products as ProductItem[]);
   const [promos, setPromos] = useState<PromoItem[]>(cmsData.promos as PromoItem[]);
   const [uploads, setUploads] = useState<PreparedUpload[]>([]);
   const [previews, setPreviews] = useState<Record<string, string>>({});
