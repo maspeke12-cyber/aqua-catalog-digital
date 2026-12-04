@@ -29,6 +29,54 @@
   },
   "products": [
     {
+      "id": "prod-1796398081060",
+      "name": "KULKAS Multi Door 469 Liter",
+      "model": "AQR-TTD546RBG-BK",
+      "slug": "kulkas-multi-door-469-liter-aqr-ttd546rbg-bk",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas Multidoor dengan fitur Classified Strage, H-Deo, Multi-Air Flow, HCS Moist Zone, 3 Temperature Options dan Energy Saving",
+      "description": "Kulkas Multidoor dengan fitur Classified Strage, H-Deo, Multi-Air Flow, HCS Moist Zone, 3 Temperature Options dan Energy Saving",
+      "badge": "Cashback 500.000",
+      "featured": false,
+      "imageUrl": "/images/products/1796398266882-1000170439.webp",
+      "galleryImages": [
+        "/images/products/1796398266882-1000170439.webp",
+        "/images/products/1796398270872-1000170441.webp",
+        "/images/products/1796398276321-1000170440.webp",
+        "/images/products/1796398279514-1000170442.webp"
+      ],
+      "highlights": [
+        "Garansi 20 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "469L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "140L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "83,3cm*66,6cm*180cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Glass"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "40"
+        }
+      ]
+    },
+    {
       "id": "prod-1796393628896",
       "name": "KULKAS 1 Pintu 180 Liter",
       "model": "AQR-D225-MME",
