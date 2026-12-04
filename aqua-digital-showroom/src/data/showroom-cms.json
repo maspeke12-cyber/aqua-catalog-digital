@@ -29,6 +29,50 @@
   },
   "products": [
     {
+      "id": "prod-1796381909122",
+      "name": "Freezer Sliding 500 Liter",
+      "model": "AQF-717SD",
+      "slug": "freezer-sliding-500-liter-aqf-717sd",
+      "categoryName": "Cold Chain",
+      "shortInfo": "Precise Temperature Control, One Integrated Top Frame, Energy Saving Environmentally Friendly, Patented Clog Free Drainage",
+      "description": "Precise Temperature Control, One Integrated Top Frame, Energy Saving Environmentally Friendly, Patented Clog Free Drainage",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796381906176-1000170257.webp",
+      "galleryImages": [
+        "/images/products/1796381906176-1000170257.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 2 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity (L)",
+          "value": "518"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "185,6cm*80,6cm*86,6cm"
+        },
+        {
+          "label": "Net/Gross Weight (kg)",
+          "value": "90/102"
+        },
+        {
+          "label": "Cooling Agent",
+          "value": "R290"
+        },
+        {
+          "label": "Door",
+          "value": "Tempered Glass With Low-E Coating"
+        },
+        {
+          "label": "Inner Liner Material & Color",
+          "value": "Flat Metal & White Inner Liner"
+        }
+      ]
+    },
+    {
       "id": "prod-1796380627636",
       "name": "Freezer Box 900 Liter",
       "model": "AQF-980GC",
