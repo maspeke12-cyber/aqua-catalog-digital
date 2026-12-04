@@ -13,9 +13,7 @@ export interface ShowroomPayload {
 
 export async function getShowroomData(): Promise<ShowroomPayload> {
   try {
-    const rawUrl =
-      'https://raw.githubusercontent.com/maspeke12-cyber/aqua-catalog-digital/main/aqua-digital-showroom/src/data/showroom-cms.json?t=' +
-      Math.floor(Date.now() / 15000);
+    const rawUrl = 'https://raw.githubusercontent.com/maspeke12-cyber/aqua-catalog-digital/main/aqua-digital-showroom/src/data/showroom-cms.json';
     const res = await fetch(rawUrl, { next: { revalidate: 15 } });
     if (res.ok) {
       const remote = (await res.json()) as Partial<ShowroomPayload>;
