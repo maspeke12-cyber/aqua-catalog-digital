@@ -497,12 +497,13 @@
       "shortInfo": "Freezer dengan fitur Up to 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor,High Density Foaming, Anti-bacteria Door Seal",
       "description": "Freezer dengan fitur Up to 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor,High Density Foaming, Anti-bacteria Door Seal",
       "badge": "Ready",
+      "featured": false,
       "imageUrl": "/images/products/1796108247501-1000033632.png",
       "galleryImages": [
         "/images/products/1796108247501-1000033632.png",
-        "/images/products/1796316533092-1000170162.jpg",
-        "/images/products/1796316541954-1000170163.jpg",
-        "/images/products/1796316559835-1000170164.jpg"
+        "/images/products/1796407491377-1000170503.webp",
+        "/images/products/1796407494051-1000170504.webp",
+        "/images/products/1796407497348-1000170502.webp"
       ],
       "highlights": [
         "Garansi 7 Tahun Kompresor",
@@ -533,6 +534,12 @@
           "label": "Cooling Method",
           "value": "Direct Cooling"
         }
+      ],
+      "reasons": [
+        "Tahan Dingin Hingga 100 Jam Saat Listrik Padam: Teknologi insulasi Ultra Microcellular High-Density Foaming dengan dinding tebal mampu menahan suhu dingin lebih lama agar stok makanan tetap aman meski terjadi pemadaman listrik.",
+        "Fungsi Ganda Pembeku dan Pendingin Cepat: Fitur Dual Function memungkinkan pengaturan fleksibel sebagai freezer maupun chiller, didukung Fast Freeze Function untuk membekukan bahan makanan lebih cepat sehingga nutrisi tetap terkunci.",
+        "Kompresor Stabil 160V–260V dan Segel Anti-Bakteri: Dilengkapi Wide Voltage Compressor yang bekerja tangguh meski tegangan listrik naik turun, serta Removable Anti-Bacterial Door Seal yang dapat dilepas untuk menghambat pertumbuhan jamur dan bakteri.",
+        "Kapasitas Lega 200L dan Garansi Kompresor 7 Tahun: Ukuran 82×56,5×87 cm yang luas sangat ideal untuk kebutuhan stok keluarga besar maupun pelaku usaha kuliner, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 2 tahun."
       ]
     },
     {
