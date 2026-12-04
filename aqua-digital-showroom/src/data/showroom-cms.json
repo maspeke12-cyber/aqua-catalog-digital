@@ -29,6 +29,53 @@
   },
   "products": [
     {
+      "id": "prod-1796393628896",
+      "name": "KULKAS 1 Pintu 180 Liter",
+      "model": "AQR-D225-MME",
+      "slug": "kulkas-1-pintu-180-liter-aqr-d225-mme",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas 1 Pintu Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "description": "Kulkas 1 Pintu Larger Capacity, Chicolor Design, Energy Saving, Semi-Auto Defrost",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796393703525-1000170356.webp",
+      "galleryImages": [
+        "/images/products/1796393703525-1000170356.webp",
+        "/images/products/1796393708067-1000170357.webp",
+        "/images/products/1796393713978-1000170358.webp",
+        "/images/products/1796393717841-1000170355.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "180L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "52,5cm*50,4cm*123,5cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Peach"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "38,8"
+        }
+      ]
+    },
+    {
       "id": "prod-1796384228827",
       "name": "KULKAS 1 Pintu 180 Liter",
       "model": "AQR-D225-MPE",
