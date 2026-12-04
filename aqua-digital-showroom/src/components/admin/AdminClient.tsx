@@ -32,6 +32,7 @@ export function AdminClient() {
   const [badge, setBadge] = useState('Unit Showroom');
   const [shortInfo, setShortInfo] = useState('');
   const [highlightsText, setHighlightsText] = useState('');
+  const [reasonsText, setReasonsText] = useState('');
   const [specsText, setSpecsText] = useState('');
   const [imageUrl, setImageUrl] = useState('');
   const [galleryUrls, setGalleryUrls] = useState<string[]>(['', '', '']);
@@ -51,7 +52,7 @@ export function AdminClient() {
   const resetForm = () => {
     setEditId(null);
     setExtraImages(["", "", ""]); setName(''); setModel(''); setBadge('Unit Showroom');
-    setShortInfo(''); setHighlightsText(''); setSpecsText(''); setImageUrl(''); setGalleryUrls(['', '', '']);
+    setShortInfo(''); setHighlightsText(''); setReasonsText(''); setSpecsText(''); setImageUrl(''); setGalleryUrls(['', '', '']);
   };
 
   const startEdit = (p: ProductItem) => {
@@ -199,7 +200,19 @@ export function AdminClient() {
                 <input type="text" value={shortInfo} onChange={(e) => setShortInfo(e.target.value)} placeholder="Ringkasan fitur singkat" className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-sm" />
                 <input type="text" value={highlightsText} onChange={(e) => setHighlightsText(e.target.value)} placeholder="Keunggulan (pisahkan dengan koma)" className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-sm" />
                 <textarea rows={2} value={specsText} onChange={(e) => setSpecsText(e.target.value)} placeholder="Spesifikasi (contoh: Kapasitas: 220L)" className="w-full rounded-[4px] border border-[#E5E5E5] bg-white p-3 text-sm" />
-                <div className="rounded-xl border border-dashed border-black/15 p-3 space-y-3">
+                <div className="space-y-1">
+          <label className="text-xs font-semibold text-[#111111]">
+            Alasan Memilih Produk (Opsional — otomatis dibuat dari spesifikasi jika kosong)
+          </label>
+          <textarea
+            rows={3}
+            value={reasonsText}
+            onChange={(e) => setReasonsText(e.target.value)}
+            placeholder={"Contoh (1 baris = 1 poin):\nKapasitas 180L Lega: Memudahkan stok sayur, buah, dan lauk beku keluarga.\nHemat Listrik 38,8W: Tagihan bulanan lebih ringan dan aman untuk daya rumah."}
+            className="w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 py-2 text-xs"
+          />
+        </div>
+        <div className="rounded-xl border border-dashed border-black/15 p-3 space-y-3">
           <div className="text-xs font-semibold text-[#111111]">Upload Foto Produk dari Tablet (Maks. 4 Foto)</div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {[

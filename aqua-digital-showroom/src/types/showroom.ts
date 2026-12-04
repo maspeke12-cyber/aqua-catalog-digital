@@ -40,6 +40,7 @@ export interface ProductSpecItem {
 }
 
 export interface ProductItem {
+  reasons?: string[];
   id: string;
   name: string;
   model: string;
