@@ -134,7 +134,8 @@
         "Pendinginan Cepat dan Pencairan Es Satu Langkah: Teknologi Fast Cooling menurunkan suhu lebih cepat agar kesegaran makanan terjaga, didukung fitur Semi-auto Defrost praktis untuk mencairkan bunga es tanpa repot.",
         "Super Hemat Listrik 38,8 Watt dan Garansi 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor 7 tahun dan suku cadang 1 tahun."
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 6
     },
     {
       "id": "prod-1796383609710",
@@ -188,7 +189,8 @@
         "Pencairan Bunga Es Praktis dengan Semi-Auto Defrost: Cukup satu langkah pencairan (OFF + AUTO ON) agar perawatan kulkas jauh lebih mudah dan suhu pendinginan kembali optimal secara otomatis.",
         "Super Hemat Listrik 38,8 Watt dan Garansi 7 Tahun: Konsumsi daya sangat rendah dengan pendingin ramah lingkungan R600a agar tagihan listrik bulanan tetap irit, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 12 bulan."
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 7
     },
     {
       "id": "prod-1796381909122",
@@ -236,7 +238,8 @@
           "value": "Flat Metal & White Inner Liner"
         }
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 8
     },
     {
       "id": "prod-1796380627636",
@@ -284,7 +287,8 @@
           "value": "PCM White"
         }
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 9
     },
     {
       "id": "prod-1796380134377",
@@ -328,7 +332,8 @@
           "value": "PCM White"
         }
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 10
     },
     {
       "id": "prod-1796320244174",
@@ -466,7 +471,8 @@
           "value": "Direct Cooling"
         }
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 11
     },
     {
       "id": "prod-1796106812954",
@@ -614,7 +620,8 @@
         "Perlindungan Ganda Black Fin dan Anti-Korosi: Dilengkapi lapisan Anti-Corrosion serta Black Fin yang 40 kali lebih tahan lama terhadap karat dan paparan sinar UV iklim tropis sehingga usia pakai unit jauh lebih awet.",
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "id": "prod-1796097881552",
@@ -662,7 +669,8 @@
           "value": "40"
         }
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 2
     },
     {
       "id": "prod-1796050446114",
@@ -716,7 +724,8 @@
         "Desain Dark Silver Modern dengan Rak Fleksibel: Kapasitas 185L dengan freezer 55L berlapis pintu metal elegan, dilengkapi Flexible Shelves yang mudah diatur, Large Bottle Rack muat botol 2L, Double Ice Maker, serta Integrated Handle ringkas.",
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 12
     },
     {
       "id": "prod-1796022987444",
@@ -876,7 +885,8 @@
         "Desain Peach Modern dengan Rak Lega dan Fleksibel: Kapasitas 185L dengan freezer 55L dilengkapi Flexible Shelves yang mudah diatur, Large Bottle Rack muat botol 2L, Double Ice Maker, serta Integrated Handle yang ringkas.",
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "id": "prod-1796019874422",
@@ -1016,7 +1026,8 @@
         "Pencairan Bunga Es Praktis dengan Semi-Auto Defrost: Cukup satu langkah untuk mencairkan bunga es (OFF + AUTO ON) sehingga perawatan kulkas jauh lebih mudah dan suhu pendinginan kembali optimal secara otomatis.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin R600a yang ramah lingkungan untuk menjaga tagihan listrik tetap hemat, didukung garansi resmi kompresor 7 tahun serta sparepart dan jasa 12 bulan."
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 13
     },
     {
       "id": "prod-1796016214020",
@@ -1070,7 +1081,8 @@
         "Pendinginan Cepat dan Pencairan Bunga Es Satu Langkah: Fitur Fast Cooling menurunkan suhu lebih cepat agar makanan tetap segar, didukung Semi-auto Defrost praktis untuk mencairkan bunga es hanya dalam satu langkah.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 4
     },
     {
       "id": "prod-1795575116605",
@@ -1118,7 +1130,8 @@
           "value": "42"
         }
       ],
-      "featured": true
+      "featured": true,
+      "featuredOrder": 1
     }
   ],
   "promos": [
