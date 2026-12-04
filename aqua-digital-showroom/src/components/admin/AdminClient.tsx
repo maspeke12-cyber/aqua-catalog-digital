@@ -1,5 +1,5 @@
 'use client';
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import cmsData from '@/data/showroom-cms.json';
 import { HERO_DATA, SHOWROOM_CATEGORIES } from '@/data/homepageData';
 import { ProductItem, PromoItem, StoreSettings } from '@/types/showroom';
@@ -23,7 +23,28 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
   const [uploads, setUploads] = useState<PreparedUpload[]>([]);
   const [previews, setPreviews] = useState<Record<string, string>>({});
   const [saving, setSaving] = useState(false);
-  const [statusMsg, setStatusMsg] = useState<{ ok: boolean; text: string } | null>(null);
+    const [statusMsg, setStatusMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [syncing, setSyncing] = useState(true);
+
+  useEffect(() => {
+    let active = true;
+    fetch(`/api/admin/cms?t=${Date.now()}`, { cache: "no-store" })
+      .then((r) => r.json())
+      .then((json) => {
+        if (!active || !json?.ok || !json?.data) return;
+        if (json.data.settings) setSettings((prev) => ({ ...prev, ...json.data.settings }));
+        if (json.data.hero) setHero(json.data.hero);
+        if (Array.isArray(json.data.products)) setProducts(json.data.products);
+        if (Array.isArray(json.data.promos)) setPromos(json.data.promos);
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setSyncing(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const [editId, setEditId] = useState<string | null>(null);
   const [name, setName] = useState('');
@@ -192,7 +213,7 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <input type="password" value={pin} onChange={(e) => setPin(e.target.value)} placeholder="PIN" className="min-h-[42px] w-24 rounded-[4px] border border-[#E5E5E5] px-3 text-center text-sm" />
-              <button type="button" onClick={handlePublish} disabled={saving} className="min-h-[42px] rounded-[4px] bg-[#1F7A4C] px-4 text-sm font-semibold text-white disabled:opacity-50">
+              <button type="button" onClick={handlePublish} disabled={saving || syncing} className="min-h-[42px] rounded-[4px] bg-[#1F7A4C] px-4 text-sm font-semibold text-white disabled:opacity-50">
                 {saving ? 'Menyimpan...' : 'Simpan & Tayangkan Online'}
               </button>
             </div>
