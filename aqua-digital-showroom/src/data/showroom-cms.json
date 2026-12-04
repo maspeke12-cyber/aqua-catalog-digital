@@ -244,8 +244,7 @@
         "Pendinginan Cepat dan Pencairan Es Satu Langkah: Teknologi Fast Cooling menurunkan suhu lebih cepat agar kesegaran makanan terjaga, didukung fitur Semi-auto Defrost praktis untuk mencairkan bunga es tanpa repot.",
         "Super Hemat Listrik 38,8 Watt dan Garansi 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor 7 tahun dan suku cadang 1 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 8
+      "featured": false
     },
     {
       "id": "prod-1796383609710",
@@ -299,8 +298,7 @@
         "Pencairan Bunga Es Praktis dengan Semi-Auto Defrost: Cukup satu langkah pencairan (OFF + AUTO ON) agar perawatan kulkas jauh lebih mudah dan suhu pendinginan kembali optimal secara otomatis.",
         "Super Hemat Listrik 38,8 Watt dan Garansi 7 Tahun: Konsumsi daya sangat rendah dengan pendingin ramah lingkungan R600a agar tagihan listrik bulanan tetap irit, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 12 bulan."
       ],
-      "featured": true,
-      "featuredOrder": 9
+      "featured": false
     },
     {
       "id": "prod-1796381909122",
@@ -311,7 +309,7 @@
       "shortInfo": "Precise Temperature Control, One Integrated Top Frame, Energy Saving Environmentally Friendly, Patented Clog Free Drainage",
       "description": "Precise Temperature Control, One Integrated Top Frame, Energy Saving Environmentally Friendly, Patented Clog Free Drainage",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796381906176-1000170257.webp",
       "galleryImages": [
         "/images/products/1796381906176-1000170257.webp",
@@ -365,7 +363,7 @@
       "shortInfo": "Freezer dengan fitur Cooling Retention up to 48 Hours After Power Outage, Super Fast Freezing, Dual Function, White Coating Inner Body, Low Voltage Compresso",
       "description": "Freezer dengan fitur Cooling Retention up to 48 Hours After Power Outage, Super Fast Freezing, Dual Function, White Coating Inner Body, Low Voltage Compresso",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796380998419-1000170250.webp",
       "galleryImages": [
         "/images/products/1796380998419-1000170250.webp",
@@ -419,7 +417,7 @@
       "shortInfo": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
       "description": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796380188057-1000170241.webp",
       "galleryImages": [
         "/images/products/1796380188057-1000170241.webp",
@@ -501,7 +499,9 @@
           "label": "Inner Liner",
           "value": "PCM White"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 12
     },
     {
       "id": "prod-1796108248323",
@@ -609,7 +609,8 @@
         "Fungsi Ganda Pembeku dan Pendingin Cepat: Fitur Dual Function memungkinkan pengaturan fleksibel sebagai freezer maupun chiller, didukung Fast Freeze Function untuk membekukan bahan makanan lebih cepat sehingga nutrisi tetap terkunci.",
         "Kompresor Stabil 160V–260V dan Segel Anti-Bakteri: Dilengkapi Wide Voltage Compressor yang bekerja tangguh meski tegangan listrik naik turun, serta Removable Anti-Bacterial Door Seal yang dapat dilepas untuk menghambat pertumbuhan jamur dan bakteri.",
         "Kapasitas Ringkas 100L dan Garansi Kompresor 7 Tahun: Ukuran 545×500×870 mm yang hemat tempat sangat pas untuk kebutuhan rumah tangga maupun usaha kecil, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 2 tahun."
-      ]
+      ],
+      "featuredOrder": 11
     },
     {
       "id": "prod-1796106812954",
@@ -707,7 +708,9 @@
         "Hemat Listrik 700 Watt dan Stabil di 160V–242V: Fitur Power Saver menjaga konsumsi daya tetap efisien di angka 700 Watt agar kebutuhan listrik keluarga tercukupi, serta teknologi Wide Voltage memastikan AC beroperasi stabil meski tegangan listrik naik turun.",
         "Perlindungan Ganda Black Fin dan Anti-Korosi: Dilengkapi lapisan Anti-Corrosion serta teknologi Black Fin yang 40 kali lebih tahan lama terhadap karat dan paparan sinar UV iklim tropis sehingga usia pakai unit jauh lebih awet.",
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 10
     },
     {
       "id": "prod-1796105245277",
@@ -758,7 +761,7 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 9
     },
     {
       "id": "prod-1796097881552",
@@ -868,7 +871,7 @@
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
       "featured": true,
-      "featuredOrder": 13
+      "featuredOrder": 5
     },
     {
       "id": "prod-1796022987444",
@@ -1028,8 +1031,7 @@
         "Desain Peach Modern dengan Rak Lega dan Fleksibel: Kapasitas 185L dengan freezer 55L dilengkapi Flexible Shelves yang mudah diatur, Large Bottle Rack muat botol 2L, Double Ice Maker, serta Integrated Handle yang ringkas.",
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 5
+      "featured": false
     },
     {
       "id": "prod-1796019874422",
@@ -1062,7 +1064,9 @@
         "Kapasitas 145L dengan Freezer Luas dan Rak Fleksibel: Dilengkapi freezer lega 55L, box sayuran ekstra besar, Chiller Box khusus minuman dingin, serta rak yang dapat diatur ketinggiannya untuk menyimpan kue maupun botol tinggi.",
         "Pendinginan Cepat dan Pencairan Bunga Es Satu Langkah: Fitur Fast Cooling menurunkan suhu lebih cepat agar makanan tetap segar, didukung Semi-auto Defrost praktis untuk mencairkan bunga es hanya dalam satu langkah.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 8
     },
     {
       "id": "prod-1796019597564",
@@ -1115,7 +1119,9 @@
         "Kapasitas 145L dengan Freezer Luas dan Rak Fleksibel: Dilengkapi freezer lega 55L, box sayuran ekstra besar, Chiller Box khusus minuman dingin, serta rak yang dapat diatur ketinggiannya untuk menyimpan kue maupun botol tinggi.",
         "Pendinginan Cepat dan Pencairan Bunga Es Satu Langkah: Fitur Fast Cooling menurunkan suhu lebih cepat agar makanan tetap segar, didukung Semi-auto Defrost praktis untuk mencairkan bunga es hanya dalam satu langkah.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 7
     },
     {
       "id": "prod-1796019293543",
@@ -1169,8 +1175,7 @@
         "Pencairan Bunga Es Praktis dengan Semi-Auto Defrost: Cukup satu langkah untuk mencairkan bunga es (OFF + AUTO ON) sehingga perawatan kulkas jauh lebih mudah dan suhu pendinginan kembali optimal secara otomatis.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin R600a yang ramah lingkungan untuk menjaga tagihan listrik tetap hemat, didukung garansi resmi kompresor 7 tahun serta sparepart dan jasa 12 bulan."
       ],
-      "featured": true,
-      "featuredOrder": 14
+      "featured": false
     },
     {
       "id": "prod-1796016214020",
