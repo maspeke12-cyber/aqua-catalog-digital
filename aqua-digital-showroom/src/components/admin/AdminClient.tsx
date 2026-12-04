@@ -61,6 +61,7 @@ export function AdminClient() {
     setExtraImages([_imgs[1] || "", _imgs[2] || "", _imgs[3] || ""]); setName(p.name); setModel(p.model); setCategory(p.categoryName);
     setBadge(p.badge || 'Unit Showroom'); setShortInfo(p.shortInfo);
     setHighlightsText((p.highlights || []).join(', '));
+    setReasonsText((p.reasons || []).join('\n'));
     setSpecsText((p.specifications || []).map((s) => `${s.label}: ${s.value}`).join('\n'));
     const existingPhotos = p.galleryImages?.length ? p.galleryImages : p.imageUrl ? [p.imageUrl] : [];
     setImageUrl(existingPhotos[0] || '');
@@ -85,6 +86,10 @@ export function AdminClient() {
       badge: badge.trim() || 'Unit Showroom', imageUrl: [imageUrl.trim(), ...galleryUrls.map((u) => u.trim())].filter(Boolean)[0] || undefined,
       galleryImages: (() => { const all = [imageUrl.trim(), ...galleryUrls.map((u) => u.trim())].filter(Boolean); return all.length > 0 ? all : undefined; })(),
       highlights: highlights.length ? highlights : ['Unit resmi AQUA Elektronik', `Tersedia di ${settings.storeName}`], specifications,
+      reasons: (() => {
+        const r = reasonsText.split('\n').map((x) => x.trim()).filter(Boolean);
+        return r.length > 0 ? r : undefined;
+      })(),
     };
     setProducts((prev) => (editId ? prev.map((p) => (p.id === editId ? item : p)) : [item, ...prev]));
     resetForm();
