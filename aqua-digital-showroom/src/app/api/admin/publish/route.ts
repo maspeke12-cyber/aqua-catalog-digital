@@ -3,6 +3,7 @@ import { NextResponse } from 'next/server';
 const REPO = 'maspeke12-cyber/aqua-catalog-digital';
 
 async function upsertGitHubFile(path: string, base64Content: string, message: string, token: string) {
+  const commitMessage = message.includes("[skip ci]") ? message : `${message} [skip ci]`;
   const url = `https://api.github.com/repos/${REPO}/contents/${path}`;
   const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' };
   let sha: string | undefined;
@@ -11,7 +12,7 @@ async function upsertGitHubFile(path: string, base64Content: string, message: st
   const res = await fetch(url, {
     method: 'PUT',
     headers,
-    body: JSON.stringify({ message, content: base64Content, ...(sha ? { sha } : {}) }),
+    body: JSON.stringify({ message: commitMessage, content: base64Content, ...(sha ? { sha } : {}) }),
   });
   if (!res.ok) throw new Error(`Gagal simpan ${path} (${res.status})`);
 }
