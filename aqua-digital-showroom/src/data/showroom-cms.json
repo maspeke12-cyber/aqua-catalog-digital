@@ -37,7 +37,7 @@
       "shortInfo": "Kulkas Multidoor dengan fitur Classified Strage, H-Deo, Multi-Air Flow, HCS Moist Zone, 3 Temperature Options dan Energy Saving",
       "description": "Kulkas Multidoor dengan fitur Classified Strage, H-Deo, Multi-Air Flow, HCS Moist Zone, 3 Temperature Options dan Energy Saving",
       "badge": "Cashback 500.000",
-      "featured": false,
+      "featured": true,
       "imageUrl": "/images/products/1796398266882-1000170439.webp",
       "galleryImages": [
         "/images/products/1796398266882-1000170439.webp",
@@ -74,7 +74,14 @@
           "label": "Power Consumption (Watt)",
           "value": "40"
         }
-      ]
+      ],
+      "reasons": [
+        "Penyimpanan Terpisah 4 Pintu dengan Magic Zone: Kapasitas luas 469L (freezer 140L) memudahkan pemisahan bahan makanan agar tidak tercampur aroma, dilengkapi kompartemen Magic Zone dengan 3 pilihan suhu (0°C, 2°C, dan 4°C) serta HCS Moist Zone yang menjaga kelembapan sayur dan buah hingga 90%.",
+        "Higienis Bebas Bau dan Pendinginan Merata 360°: Teknologi H-DEO aktif membasmi bakteri serta aroma tak sedap, dipadukan sirkulasi Multi Air Flow yang menyebarkan udara dingin secara merata ke setiap sudut kompartemen.",
+        "Desain Pintu Kaca Hitam Mewah dengan Kontrol Sentuh: Tampil elegan dengan material pintu kaca hitam dan Integrated Handle yang ergonomis, dilengkapi panel Digital Touch Screen di bagian luar pintu untuk mengatur suhu tanpa perlu membuka kulkas serta Flexible Shelves yang mudah diatur.",
+        "Super Hemat Listrik 40 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menstabilkan suplai tegangan sekaligus menghemat daya hingga hanya 40 Watt dengan pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
+      ],
+      "featuredOrder": 3
     },
     {
       "id": "prod-1796393628896",
@@ -183,7 +190,7 @@
         "Super Hemat Listrik 38,8 Watt dan Garansi 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor 7 tahun dan suku cadang 1 tahun."
       ],
       "featured": true,
-      "featuredOrder": 6
+      "featuredOrder": 7
     },
     {
       "id": "prod-1796383609710",
@@ -238,7 +245,7 @@
         "Super Hemat Listrik 38,8 Watt dan Garansi 7 Tahun: Konsumsi daya sangat rendah dengan pendingin ramah lingkungan R600a agar tagihan listrik bulanan tetap irit, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 12 bulan."
       ],
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 8
     },
     {
       "id": "prod-1796381909122",
@@ -287,7 +294,7 @@
         }
       ],
       "featured": true,
-      "featuredOrder": 8
+      "featuredOrder": 9
     },
     {
       "id": "prod-1796380627636",
@@ -336,7 +343,7 @@
         }
       ],
       "featured": true,
-      "featuredOrder": 9
+      "featuredOrder": 10
     },
     {
       "id": "prod-1796380134377",
@@ -381,7 +388,7 @@
         }
       ],
       "featured": true,
-      "featuredOrder": 10
+      "featuredOrder": 11
     },
     {
       "id": "prod-1796320244174",
@@ -520,7 +527,7 @@
         }
       ],
       "featured": true,
-      "featuredOrder": 11
+      "featuredOrder": 12
     },
     {
       "id": "prod-1796106812954",
@@ -669,7 +676,7 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "featured": true,
-      "featuredOrder": 5
+      "featuredOrder": 6
     },
     {
       "id": "prod-1796097881552",
@@ -779,7 +786,7 @@
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
       "featured": true,
-      "featuredOrder": 12
+      "featuredOrder": 13
     },
     {
       "id": "prod-1796022987444",
@@ -940,7 +947,7 @@
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
       "featured": true,
-      "featuredOrder": 3
+      "featuredOrder": 4
     },
     {
       "id": "prod-1796019874422",
@@ -1081,7 +1088,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin R600a yang ramah lingkungan untuk menjaga tagihan listrik tetap hemat, didukung garansi resmi kompresor 7 tahun serta sparepart dan jasa 12 bulan."
       ],
       "featured": true,
-      "featuredOrder": 13
+      "featuredOrder": 14
     },
     {
       "id": "prod-1796016214020",
@@ -1136,7 +1143,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
       "featured": true,
-      "featuredOrder": 4
+      "featuredOrder": 5
     },
     {
       "id": "prod-1795575116605",
