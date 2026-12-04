@@ -91,8 +91,8 @@ export function ProductDetailClient({ product, relatedProducts }: Props) {
                     phone={STORE_SETTINGS.whatsappNumber}
                     size="lg"
                     fullWidth
-                    message={`Halo Kak Ridwan (Sales AQUA - ${STORE_SETTINGS.storeName}), saya ingin berkonsultasi mengenai ${product.name} (${product.model}).`}
-                    label="Konsultasi via WhatsApp"
+                    message={`Halo, saya tertarik dengan AQUA ${product.name} (${product.model}). Boleh info harga promo, stok, dan cicilan?`}
+                    label="Tanya Harga Promo & Stok Hari Ini"
                   />
                   <Link href="/pembiayaan" className="inline-flex min-h-[48px] w-full items-center justify-center rounded-[4px] border border-[#111111] bg-white px-6 text-sm font-semibold text-[#111111] hover:bg-[#111111] hover:text-white">
                     Info Pembiayaan
