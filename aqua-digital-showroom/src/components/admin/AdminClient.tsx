@@ -93,9 +93,29 @@ export function AdminClient() {
     try {
       const res = await fetch('/api/admin/publish', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ pin, payload: { settings, hero, products, promos }, uploads }),
+        body: JSON.stringify({
+          pin,
+          payload: { settings, hero, products, promos },
+          uploads: uploads.filter((u) =>
+            new Set([
+              hero.bannerImageUrl || '',
+              ...products.flatMap((p) => [p.imageUrl || '', ...(p.galleryImages || [])]),
+              ...promos.flatMap((pr) => Object.values(pr).filter((v): v is string => typeof v === 'string')),
+            ]).has(u.publicUrl)
+          ),
+        }),
       });
-      const data = await res.json();
+      const rawText = await res.text();
+      let data: { ok?: boolean; error?: string } = {};
+      try {
+        data = rawText ? JSON.parse(rawText) : {};
+      } catch {
+        throw new Error(
+          res.status === 413
+            ? 'Ukuran total foto masih terlalu besar. Simpan 2 foto dulu, lalu klik Edit untuk tambah 2 foto sisanya.'
+            : rawText.slice(0, 120) || 'Gagal menyimpan ke server.'
+        );
+      }
       if (!res.ok) throw new Error(data.error || 'Gagal menyimpan.');
       setUploads([]);
       setStatusMsg({ ok: true, text: 'Berhasil disimpan! Website publik otomatis ter-update dalam ±30 detik.' });

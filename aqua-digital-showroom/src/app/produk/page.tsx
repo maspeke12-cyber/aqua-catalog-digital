@@ -6,7 +6,7 @@ import { CatalogClient } from '@/components/catalog/CatalogClient';
 
 export const metadata: Metadata = {
   title: 'Katalog Produk AQUA Elektronik | CLEO ELECTRONICS by TIARA',
-  description: 'Katalog lengkap TV, Refrigerator, Washing Machine, Air Conditioner, Audio, dan Small Appliances AQUA Elektronik di CLEO ELECTRONICS by TIARA, Kota Palu.',
+  description: 'Katalog lengkap TV, Refrigerator, Washing Machine, Air Conditioner, Audio, dan Small Appliances, Cold Chain AQUA Elektronik di CLEO ELECTRONICS by TIARA, Kota Palu.',
 };
 
 export default async function CatalogPage() {

@@ -8,7 +8,7 @@ export interface PreparedUpload {
 export function compressImageFile(
   file: File,
   targetFolder: 'banners' | 'products' | 'promos',
-  maxWidth = 1280
+  maxWidth = targetFolder === 'products' ? 960 : 1280
 ): Promise<PreparedUpload> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -27,10 +27,18 @@ export function compressImageFile(
         if (!ctx) return reject(new Error('Canvas tidak tersedia.'));
         ctx.drawImage(img, 0, 0, w, h);
 
-        const isPng = file.type === 'image/png';
-        const mime = isPng ? 'image/png' : 'image/jpeg';
-        const ext = isPng ? 'png' : 'jpg';
-        const dataUrl = canvas.toDataURL(mime, 0.84);
+        let mime = 'image/webp';
+        let ext = 'webp';
+        let dataUrl = canvas.toDataURL(mime, 0.8);
+        if (!dataUrl.startsWith('data:image/webp')) {
+          mime = 'image/jpeg';
+          ext = 'jpg';
+          dataUrl = canvas.toDataURL(mime, 0.8);
+        }
+        for (const q of [0.68, 0.56, 0.45]) {
+          if (dataUrl.length <= 500_000) break;
+          dataUrl = canvas.toDataURL(mime, q);
+        }
         const base64Content = dataUrl.split(',')[1] || '';
         const safeName = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9.-]/g, '').slice(0, 24).replace(/\.[^.]+$/, '')}.${ext}`;
 

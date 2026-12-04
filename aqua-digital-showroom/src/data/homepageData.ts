@@ -80,6 +80,12 @@ export const SHOWROOM_CATEGORIES: CategoryItem[] = [
     slug: 'small-appliances',
     description: 'Peralatan elektronik ringkas penunjang aktivitas rumah.',
   },
+  {
+    id: 'cat-cold-chain',
+    name: 'Cold Chain',
+    slug: 'cold-chain',
+    description: 'Chest freezer dan showcase pendingin berkapasitas besar untuk kebutuhan usaha.',
+  },
 ];
 
 export const SHOWROOM_PRODUCTS: ProductItem[] = [];
