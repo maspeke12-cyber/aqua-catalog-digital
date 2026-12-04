@@ -29,6 +29,53 @@
   },
   "products": [
     {
+      "id": "prod-1796380627636",
+      "name": "Freezer Box 900 Liter",
+      "model": "AQF-980GC",
+      "slug": "freezer-box-900-liter-aqf-980gc",
+      "categoryName": "Cold Chain",
+      "shortInfo": "Freezer dengan fitur Cooling Retention up to 48 Hours After Power Outage, Super Fast Freezing, Dual Function, White Coating Inner Body, Low Voltage Compresso",
+      "description": "Freezer dengan fitur Cooling Retention up to 48 Hours After Power Outage, Super Fast Freezing, Dual Function, White Coating Inner Body, Low Voltage Compresso",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796380998419-1000170250.webp",
+      "galleryImages": [
+        "/images/products/1796380998419-1000170250.webp",
+        "/images/products/1796381004721-1000170251.webp",
+        "/images/products/1796381008252-1000170252.webp",
+        "/images/products/1796381011706-1000170249.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 2 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity (L)",
+          "value": "916"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "197,5cm*104cm*94,2cm"
+        },
+        {
+          "label": "Net/Gross Weight (kg)",
+          "value": "111"
+        },
+        {
+          "label": "Power Input (Watt)",
+          "value": "420"
+        },
+        {
+          "label": "Cooling System",
+          "value": "Direct"
+        },
+        {
+          "label": "Inner Liner",
+          "value": "PCM White"
+        }
+      ]
+    },
+    {
       "id": "prod-1796380134377",
       "name": "Freezer Box 500 Liter",
       "model": "AQF-560EG",
