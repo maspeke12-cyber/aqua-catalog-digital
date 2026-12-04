@@ -454,6 +454,7 @@
       "shortInfo": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
       "description": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
       "badge": "Ready",
+      "featured": false,
       "imageUrl": "/images/products/1796320242506-1000170221.png",
       "galleryImages": [
         "/images/products/1796320242506-1000170221.png",
@@ -486,6 +487,12 @@
           "label": "Inner Liner",
           "value": "PCM White"
         }
+      ],
+      "reasons": [
+        "Tahan Beku Hingga 150 Jam Saat Listrik Padam: Teknologi insulasi busa mikroseluler berdensitas tinggi dengan dinding tebal menjaga suhu tetap dingin optimal sehingga bahan makanan tetap beku hingga 150 jam saat terjadi pemadaman listrik.",
+        "Pembekuan Kuat dan Merata dari 5 Sisi: Fitur 5S Cooling System mengalirkan hawa dingin dari sisi kanan, kiri, depan, belakang, hingga bawah untuk pembekuan lebih menyeluruh, didukung lapisan interior PCM White yang kuat serta mudah dibersihkan.",
+        "Engsel Pintu Seimbang dengan Kunci Logam Kokoh: Dilengkapi Counter Balanced Hinge agar pintu tetap terbuka stabil tanpa perlu dipegang saat menata barang, serta desain Semi-Integrated Handle hemat ruang dengan inti kunci logam (metal lock core) untuk keamanan ekstra.",
+        "Kapasitas Jumbo 418L Senyap dan Garansi 7 Tahun: Ruang penyimpanan luas 418L (dimensi 132×75×84,5 cm) beroperasi tenang dengan tingkat kebisingan rendah hanya 38dB untuk menunjang usaha kuliner maupun stok keluarga, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 2 tahun."
       ]
     },
     {
@@ -497,13 +504,13 @@
       "shortInfo": "Freezer dengan fitur Up to 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor,High Density Foaming, Anti-bacteria Door Seal",
       "description": "Freezer dengan fitur Up to 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor,High Density Foaming, Anti-bacteria Door Seal",
       "badge": "Ready",
-      "featured": false,
+      "featured": true,
       "imageUrl": "/images/products/1796108247501-1000033632.png",
       "galleryImages": [
         "/images/products/1796108247501-1000033632.png",
-        "/images/products/1796408639941-1000170503.webp",
-        "/images/products/1796408646015-1000170504.webp",
-        "/images/products/1796408652333-1000170502.webp"
+        "/images/products/1796407620965-1000170503.webp",
+        "/images/products/1796407625065-1000170504.webp",
+        "/images/products/1796407627498-1000170502.webp"
       ],
       "highlights": [
         "Garansi 7 Tahun Kompresor",
@@ -555,9 +562,9 @@
       "imageUrl": "/images/products/1796107604510-1000033608.png",
       "galleryImages": [
         "/images/products/1796107604510-1000033608.png",
-        "/images/products/1796407016802-1000170494.webp",
-        "/images/products/1796407026540-1000170495.webp",
-        "/images/products/1796407244210-1000170502.webp"
+        "/images/products/1796406449155-1000170494.webp",
+        "/images/products/1796406457321-1000170495.webp",
+        "/images/products/1796406462949-1000170496.webp"
       ],
       "highlights": [
         "Garansi 7 Tahun Kompresor",
