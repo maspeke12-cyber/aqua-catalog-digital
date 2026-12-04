@@ -29,6 +29,53 @@
   },
   "products": [
     {
+      "id": "prod-1796383609710",
+      "name": "KULKAS 1 Pintu 180 Liter",
+      "model": "AQR-D225-MDS",
+      "slug": "kulkas-1-pintu-180-liter-aqr-d225-mds",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas 1 Pintu Bigger Freezer Room, Environmental Friendly, Semi-Auto Defrost",
+      "description": "Kulkas 1 Pintu Bigger Freezer Room, Environmental Friendly, Semi-Auto Defrost",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796383774708-1000170265.webp",
+      "galleryImages": [
+        "/images/products/1796383774708-1000170265.webp",
+        "/images/products/1796383777924-1000170266.webp",
+        "/images/products/1796383782771-1000170263.webp",
+        "/images/products/1796383785626-1000170264.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "180L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "52,5cm*52,4cm*123,5cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Silver"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "38,8"
+        }
+      ]
+    },
+    {
       "id": "prod-1796381909122",
       "name": "Freezer Sliding 518 Liter",
       "model": "AQF-717SD",
