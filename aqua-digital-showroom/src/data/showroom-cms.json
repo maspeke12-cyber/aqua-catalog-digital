@@ -79,7 +79,8 @@
         "Kapasitas 180L Lega dengan Freezer dan Rak Fleksibel: Dilengkapi freezer luas 55L, box sayuran ekstra besar, Chiller Box khusus minuman dingin, serta Adjustable Shelves yang ketinggiannya bisa diatur untuk kue maupun botol tinggi.",
         "Pendinginan Cepat dan Pencairan Es Satu Langkah: Teknologi Fast Cooling menurunkan suhu lebih cepat agar kesegaran makanan terjaga, didukung fitur Semi-auto Defrost praktis untuk mencairkan bunga es tanpa repot.",
         "Super Hemat Listrik 38,8 Watt dan Garansi 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor 7 tahun dan suku cadang 1 tahun."
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796384228827",
@@ -232,7 +233,8 @@
           "label": "Inner Liner Material & Color",
           "value": "Flat Metal & White Inner Liner"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796380627636",
@@ -279,7 +281,8 @@
           "label": "Inner Liner",
           "value": "PCM White"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796380134377",
@@ -322,7 +325,8 @@
           "label": "Inner Liner",
           "value": "PCM White"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796320244174",
@@ -459,7 +463,8 @@
           "label": "Cooling Method",
           "value": "Direct Cooling"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796106812954",
@@ -606,7 +611,8 @@
         "Hemat Listrik 335 Watt dan Stabil di 160V–242V: Kapasitas 1/2 PK (5.000 BTU/h) dengan fitur Power Saver menjaga konsumsi daya tetap irit, serta teknologi Wide Voltage memastikan AC beroperasi optimal meski tegangan listrik tidak stabil.",
         "Perlindungan Ganda Black Fin dan Anti-Korosi: Dilengkapi lapisan Anti-Corrosion serta Black Fin yang 40 kali lebih tahan lama terhadap karat dan paparan sinar UV iklim tropis sehingga usia pakai unit jauh lebih awet.",
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796097881552",
@@ -653,7 +659,8 @@
           "label": "Power Consumption (Watt)",
           "value": "40"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796050446114",
@@ -865,7 +872,8 @@
         "Higienis Bebas Bau dengan H-DEO dan Smart Control: Teknologi H-DEO aktif membasmi 99,99% bakteri dan 99% bau tak sedap, didukung sensor suhu presisi Smart Control serta Fresh Box luas agar sayur dan buah segar lebih lama.",
         "Desain Peach Modern dengan Rak Lega dan Fleksibel: Kapasitas 185L dengan freezer 55L dilengkapi Flexible Shelves yang mudah diatur, Large Bottle Rack muat botol 2L, Double Ice Maker, serta Integrated Handle yang ringkas.",
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1796019874422",
@@ -1057,7 +1065,8 @@
         "Kapasitas 145L dengan Freezer Luas dan Rak Fleksibel: Dilengkapi freezer lega 55L, box sayuran ekstra besar, Chiller Box khusus minuman dingin, serta rak yang dapat diatur ketinggiannya untuk menyimpan kue maupun botol tinggi.",
         "Pendinginan Cepat dan Pencairan Bunga Es Satu Langkah: Fitur Fast Cooling menurunkan suhu lebih cepat agar makanan tetap segar, didukung Semi-auto Defrost praktis untuk mencairkan bunga es hanya dalam satu langkah.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "prod-1795575116605",
@@ -1104,7 +1113,8 @@
           "label": "Power Consumption (Watt)",
           "value": "42"
         }
-      ]
+      ],
+      "featured": true
     }
   ],
   "promos": [
