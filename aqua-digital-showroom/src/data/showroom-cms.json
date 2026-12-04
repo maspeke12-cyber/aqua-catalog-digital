@@ -29,6 +29,45 @@
   },
   "products": [
     {
+      "id": "prod-1796380134377",
+      "name": "Freezer Box 500 Liter",
+      "model": "AQF-560EG",
+      "slug": "freezer-box-500-liter-aqf-560eg",
+      "categoryName": "Cold Chain",
+      "shortInfo": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
+      "description": "5S Cooling System, Energy Saving, Up To 150 Hours Cooling Retention, Fast Freeze Function",
+      "badge": "Ready",
+      "imageUrl": "/images/products/1796380188057-1000170241.webp",
+      "galleryImages": [
+        "/images/products/1796380188057-1000170241.webp",
+        "/images/products/1796380194969-1000170243.webp",
+        "/images/products/1796380204070-1000170245.webp",
+        "/images/products/1796380206654-1000170244.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 2 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity (L)",
+          "value": "502"
+        },
+        {
+          "label": "Noise (dB)",
+          "value": "38"
+        },
+        {
+          "label": "Cooling System",
+          "value": "Direct"
+        },
+        {
+          "label": "Inner Liner",
+          "value": "PCM White"
+        }
+      ]
+    },
+    {
       "id": "prod-1796320244174",
       "name": "Freezer Box 418 Liter",
       "model": "AQF-460EG",
