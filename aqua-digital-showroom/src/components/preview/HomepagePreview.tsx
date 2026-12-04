@@ -17,6 +17,10 @@ export function HomepagePreview({ cmsData }: { cmsData?: Record<string, any> } =
   const STORE_SETTINGS = { ..._BASE_STORE_SETTINGS, ...(_cms.settings || {}) };
   const SHOWROOM_PROMOS = Array.isArray(_cms.promos) ? _cms.promos : _BASE_SHOWROOM_PROMOS;
   const SHOWROOM_PRODUCTS = Array.isArray(_cms.products) ? _cms.products : _BASE_SHOWROOM_PRODUCTS;
+  const FEATURED_PRODUCTS = (() => {
+    const selected = SHOWROOM_PRODUCTS.filter((item: any) => Boolean(item?.featured));
+    return selected.length > 0 ? selected : SHOWROOM_PRODUCTS.slice(0, 6);
+  })();
   const whatsappDigits = (STORE_SETTINGS.whatsappNumber || '6285823358480').replace(/[^0-9]/g, '');
 
   return (
@@ -98,7 +102,7 @@ export function HomepagePreview({ cmsData }: { cmsData?: Record<string, any> } =
           </Link>
         </div>
 
-        {SHOWROOM_PRODUCTS.length === 0 ? (
+        {FEATURED_PRODUCTS.length === 0 ? (
           <div className="mt-5 rounded-2xl border border-dashed border-neutral-300 bg-white p-8 text-center">
             <p className="text-sm font-medium text-neutral-700">
               Daftar unit showroom sedang diperbarui. Hubungi tim kami via WhatsApp untuk ketersediaan stok hari ini.
@@ -106,7 +110,7 @@ export function HomepagePreview({ cmsData }: { cmsData?: Record<string, any> } =
           </div>
         ) : (
           <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {SHOWROOM_PRODUCTS.slice(0, 6).map((item: any) => (
+            {FEATURED_PRODUCTS.map((item: any) => (
               <div key={item.id || item.slug} className="flex flex-col justify-between overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
                 <div>
                   {(item.imageUrl || item.image || item.images?.[0]) && (

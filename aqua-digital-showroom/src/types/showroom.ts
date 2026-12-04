@@ -40,6 +40,7 @@ export interface ProductSpecItem {
 }
 
 export interface ProductItem {
+  featured?: boolean;
   reasons?: string[];
   id: string;
   name: string;

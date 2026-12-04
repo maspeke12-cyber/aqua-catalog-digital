@@ -33,6 +33,7 @@ export function AdminClient() {
   const [shortInfo, setShortInfo] = useState('');
   const [highlightsText, setHighlightsText] = useState('');
   const [reasonsText, setReasonsText] = useState('');
+  const [featured, setFeatured] = useState(false);
   const [specsText, setSpecsText] = useState('');
   const [imageUrl, setImageUrl] = useState('');
   const [galleryUrls, setGalleryUrls] = useState<string[]>(['', '', '']);
@@ -52,7 +53,8 @@ export function AdminClient() {
   const resetForm = () => {
     setEditId(null);
     setExtraImages(["", "", ""]); setName(''); setModel(''); setBadge('Unit Showroom');
-    setShortInfo(''); setHighlightsText(''); setReasonsText(''); setSpecsText(''); setImageUrl(''); setGalleryUrls(['', '', '']);
+    setShortInfo(''); setHighlightsText(''); setReasonsText('');
+    setFeatured(false); setSpecsText(''); setImageUrl(''); setGalleryUrls(['', '', '']);
   };
 
   const startEdit = (p: ProductItem) => {
@@ -62,6 +64,7 @@ export function AdminClient() {
     setBadge(p.badge || 'Unit Showroom'); setShortInfo(p.shortInfo);
     setHighlightsText((p.highlights || []).join(', '));
     setReasonsText((p.reasons || []).join('\n'));
+    setFeatured(Boolean(p.featured));
     setSpecsText((p.specifications || []).map((s) => `${s.label}: ${s.value}`).join('\n'));
     const existingPhotos = p.galleryImages?.length ? p.galleryImages : p.imageUrl ? [p.imageUrl] : [];
     setImageUrl(existingPhotos[0] || '');
@@ -83,7 +86,8 @@ export function AdminClient() {
       id: editId || `prod-${Date.now()}`, name: name.trim(), model: model.trim().toUpperCase(), slug, categoryName: category,
       shortInfo: shortInfo.trim() || `Unit resmi ${name.trim()} di ${settings.storeName}.`,
       description: shortInfo.trim() || `Perangkat elektronik AQUA model ${model.trim().toUpperCase()} tersedia di ${settings.storeName}.`,
-      badge: badge.trim() || 'Unit Showroom', imageUrl: [imageUrl.trim(), ...galleryUrls.map((u) => u.trim())].filter(Boolean)[0] || undefined,
+      badge: badge.trim() || 'Unit Showroom',
+      featured, imageUrl: [imageUrl.trim(), ...galleryUrls.map((u) => u.trim())].filter(Boolean)[0] || undefined,
       galleryImages: (() => { const all = [imageUrl.trim(), ...galleryUrls.map((u) => u.trim())].filter(Boolean); return all.length > 0 ? all : undefined; })(),
       highlights: highlights.length ? highlights : ['Unit resmi AQUA Elektronik', `Tersedia di ${settings.storeName}`], specifications,
       reasons: (() => {
@@ -217,6 +221,15 @@ export function AdminClient() {
             className="w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 py-2 text-xs"
           />
         </div>
+        <label className="flex cursor-pointer items-center gap-2.5 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] px-3 py-2.5 text-xs font-semibold text-[#111111]">
+          <input
+            type="checkbox"
+            checked={featured}
+            onChange={(e) => setFeatured(e.target.checked)}
+            className="h-4 w-4 accent-[#0066B3]"
+          />
+          <span>Tampilkan di Katalog Pilihan (Halaman Utama)</span>
+        </label>
         <div className="rounded-xl border border-dashed border-black/15 p-3 space-y-3">
           <div className="text-xs font-semibold text-[#111111]">Upload Foto Produk dari Tablet (Maks. 4 Foto)</div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -257,7 +270,7 @@ export function AdminClient() {
               </form>
 
               <div className="rounded-[8px] border border-[#E5E5E5] bg-white p-5 lg:col-span-7">
-                <h2 className="text-base font-bold">Daftar Produk Katalog ({products.length})</h2>
+                <h2 className="text-base font-bold">Daftar Produk Katalog ({products.length}) • {products.filter((p) => p.featured).length} Pilihan</h2>
                 <ul className="mt-3 divide-y divide-[#E5E5E5]">
                   {products.map((p) => (
                     <li key={p.id} className="flex items-center justify-between gap-3 py-3">
@@ -271,7 +284,22 @@ export function AdminClient() {
                           <p className="text-xs text-[#6B6B6B]">{p.categoryName} &bull; {p.model}</p>
                         </div>
                       </div>
-                      <div className="flex gap-3">
+                      <div className="flex flex-wrap items-center gap-2.5">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setProducts((prev) =>
+                              prev.map((i) => (i.id === p.id ? { ...i, featured: !i.featured } : i))
+                            )
+                          }
+                          className={
+                            p.featured
+                              ? 'rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-800'
+                              : 'rounded-full bg-neutral-100 px-2.5 py-0.5 text-xs font-medium text-neutral-600 hover:bg-neutral-200'
+                          }
+                        >
+                          {p.featured ? '★ Katalog Pilihan' : '☆ Jadikan Pilihan'}
+                        </button>
                         <button type="button" onClick={() => startEdit(p)} className="text-xs font-semibold text-[#0066B3] hover:underline">Edit</button>
                         <button type="button" onClick={() => setProducts((prev) => prev.filter((i) => i.id !== p.id))} className="text-xs font-semibold text-red-600 hover:underline">Hapus</button>
                       </div>
