@@ -29,6 +29,54 @@
   },
   "products": [
     {
+      "id": "prod-1796412186351",
+      "name": "KULKAS Multi Door 406 Liter",
+      "model": "AQR-TTD506RGG-BK",
+      "slug": "kulkas-multi-door-406-liter-aqr-ttd506rgg-bk",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas Multidoor 406L dengan fitur Magic Zone, Flexible Storage, 360° Cooling, Deo Fresh, Twin Inverter",
+      "description": "Kulkas Multidoor 406L dengan fitur Magic Zone, Flexible Storage, 360° Cooling, Deo Fresh, Twin Inverter",
+      "badge": "Cashback 800.000",
+      "featured": false,
+      "imageUrl": "/images/products/1796412276086-1000170545.webp",
+      "galleryImages": [
+        "/images/products/1796412276086-1000170545.webp",
+        "/images/products/1796412279367-1000170546.webp",
+        "/images/products/1796412283596-1000170547.webp",
+        "/images/products/1796412286485-1000170548.webp"
+      ],
+      "highlights": [
+        "Garansi 20 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "406L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "139L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "70cm*67,5cm*177,5cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Glass"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "33"
+        }
+      ]
+    },
+    {
       "id": "prod-1796398766618",
       "name": "KULKAS Multi Door 522 Liter",
       "model": "AQR-TTD576RSG-CL",
