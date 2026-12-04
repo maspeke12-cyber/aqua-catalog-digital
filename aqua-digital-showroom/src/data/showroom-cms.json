@@ -144,6 +144,10 @@
           "value": "418"
         },
         {
+          "label": "Dimension (W*D*H)",
+          "value": "132cm*75cm*84.5cm"
+        },
+        {
           "label": "Noise (dB)",
           "value": "38"
         },
