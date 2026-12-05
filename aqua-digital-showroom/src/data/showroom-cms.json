@@ -29,6 +29,61 @@
   },
   "products": [
     {
+      "id": "prod-1796457728624",
+      "name": "KULKAS 2 Pintu 480 Liter",
+      "model": "AQR-VTM535RAG-BK",
+      "slug": "kulkas-2-pintu-480-liter-aqr-vtm535rag-bk",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas 2 pintu freezer atas dengan fitur Double Magic Zones, H-Deo Fresh, Twin Inverter, Humidity Tone, Organized Storage, Stylish Design",
+      "description": "Kulkas 2 pintu freezer atas dengan fitur Double Magic Zones, H-Deo Fresh, Twin Inverter, Humidity Tone, Organized Storage, Stylish Design",
+      "badge": "Ready",
+      "featured": true,
+      "imageUrl": "/images/products/1796457715300-1000170715.webp",
+      "galleryImages": [
+        "/images/products/1796457715300-1000170715.webp",
+        "/images/products/1796457717902-1000170716.webp",
+        "/images/products/1796457721148-1000170717.webp",
+        "/images/products/1796457724307-1000170718.webp"
+      ],
+      "highlights": [
+        "Garansi 20 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "480L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "99L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "70cm*69,5cm*185cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Glass"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "49"
+        }
+      ],
+      "reasons": [
+        "Kompartemen Ganda Double Magic Zones dan Humidity Zone: Dilengkapi dua ruang terpisah Double Magic Zones untuk menyimpan daging dan minuman pada suhu presisi tanpa tercampur aroma, serta laci besar Humidity Zone dengan tiga tingkat kontrol kelembapan agar buah dan sayur tetap segar lebih lama.",
+        "Sterilisasi H-DEO Fresh dan Panel Sentuh Color Display: Teknologi H-DEO Fresh aktif mengurangi bakteri berbahaya hingga 99,99% sekaligus menetralkan aroma tak sedap, dipadukan panel kontrol sentuh Color Display berikon warna-warni yang jelas diatur bahkan dalam kondisi minim cahaya.",
+        "Penyimpanan Lega 480L dengan Rak Fleksibel: Kapasitas ekstra luas 480L (freezer 99L, dimensi 70×69,5×185 cm) dilengkapi rak kaca fleksibel yang mudah diatur ketinggiannya serta Large Bottle Rack yang mampu menampung botol besar hingga ukuran 2 liter dengan aman.",
+        "Desain Pintu Kaca Mewah Hemat Daya 49W dan Garansi 20 Tahun: Tampil modern dengan pintu kaca hitam elegan, ditenagai teknologi Twin Inverter yang bekerja sangat senyap serendah 36dB dengan konsumsi daya irit hanya 49 Watt, serta dilengkapi garansi resmi kompresor 20 tahun dan sparepart 1 tahun."
+      ],
+      "featuredOrder": 6
+    },
+    {
       "id": "prod-1796456409368",
       "name": "KULKAS Multi Door  522 Liter",
       "model": "AQR-TTD576RAG-BK",
@@ -610,7 +665,7 @@
         }
       ],
       "featured": true,
-      "featuredOrder": 13
+      "featuredOrder": 14
     },
     {
       "id": "prod-1796108248323",
@@ -719,7 +774,7 @@
         "Kompresor Stabil 160V–260V dan Segel Anti-Bakteri: Dilengkapi Wide Voltage Compressor yang bekerja tangguh meski tegangan listrik naik turun, serta Removable Anti-Bacterial Door Seal yang dapat dilepas untuk menghambat pertumbuhan jamur dan bakteri.",
         "Kapasitas Ringkas 100L dan Garansi Kompresor 7 Tahun: Ukuran 545×500×870 mm yang hemat tempat sangat pas untuk kebutuhan rumah tangga maupun usaha kecil, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 2 tahun."
       ],
-      "featuredOrder": 12
+      "featuredOrder": 13
     },
     {
       "id": "prod-1796106812954",
@@ -819,7 +874,7 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "featured": true,
-      "featuredOrder": 11
+      "featuredOrder": 12
     },
     {
       "id": "prod-1796105245277",
@@ -870,7 +925,7 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "featured": true,
-      "featuredOrder": 10
+      "featuredOrder": 11
     },
     {
       "id": "prod-1796097881552",
@@ -980,7 +1035,7 @@
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
       "featured": true,
-      "featuredOrder": 6
+      "featuredOrder": 7
     },
     {
       "id": "prod-1796022987444",
@@ -1175,7 +1230,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
       "featured": true,
-      "featuredOrder": 9
+      "featuredOrder": 10
     },
     {
       "id": "prod-1796019597564",
@@ -1230,7 +1285,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
       "featured": true,
-      "featuredOrder": 8
+      "featuredOrder": 9
     },
     {
       "id": "prod-1796019293543",
@@ -1339,7 +1394,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 8
     },
     {
       "id": "prod-1795575116605",
