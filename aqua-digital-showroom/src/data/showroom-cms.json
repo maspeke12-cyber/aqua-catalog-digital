@@ -29,6 +29,60 @@
   },
   "products": [
     {
+      "id": "prod-1796472643127",
+      "name": "KULKAS 2 Pintu 225 Liter",
+      "model": "AQR-DTM285CBP-DS",
+      "slug": "kulkas-2-pintu-225-liter-aqr-dtm285cbp-ds",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas dengan fitur Turbo Cooling, Bigger Freezer, -1° C Chiller Box, Humidity Control, H-DEO Fresh, Organized Storage.",
+      "description": "Kulkas dengan fitur Turbo Cooling, Bigger Freezer, -1° C Chiller Box, Humidity Control, H-DEO Fresh, Organized Storage.",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796472627672-1000170814.webp",
+      "galleryImages": [
+        "/images/products/1796472627672-1000170814.webp",
+        "/images/products/1796472632967-1000170815.webp",
+        "/images/products/1796472635614-1000170816.webp",
+        "/images/products/1796472637987-1000170817.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "225L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "54,5cm*57,5cm*153cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Silver"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "49,5"
+        }
+      ],
+      "reasons": [
+        "Pembekuan Cepat 1 Jam dan Chiller Box -1°C: Teknologi Turbo Cooling dengan saluran udara lebih panjang mampu membekukan es batu hanya dalam 1 jam, dilengkapi kompartemen khusus -1°C Chiller Box untuk menjaga kesegaran daging dan ikan tanpa perlu dicairkan sebelum dimasak serta Twist Ice Maker praktis.",
+        "Kabin Higienis Bebas Bau dengan H-DEO dan Humidity Control: Sistem pembersihan otomatis H-DEO membasmi bakteri hingga 99,99% serta meminimalkan bau tak sedap hingga 99%, dipadukan laci Fresh Box dengan pengaturan kelembapan optimal agar buah dan sayur segar lebih lama.",
+        "Sensor Suhu Cerdas dan Kompresor Stabil Hemat Daya 49,5W: Teknologi Smart Control mendeteksi perubahan suhu kabin dan lingkungan secara presisi untuk mengatur kinerja kompresor yang senyap, tahan lama, dan hemat listrik dengan konsumsi daya hanya 49,5 Watt.",
+        "Kapasitas Lega 225L dengan Rak Fleksibel dan Garansi 7 Tahun: Ruang penyimpanan 225L (freezer besar 55L, dimensi 54,5×57,5×153 cm) berbalut pintu metal Dark Silver dengan Integrated Handle dilengkapi Flexible Shelves yang mudah diatur serta Large Bottle Rack muat botol hingga 2L, bergaransi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
+      ]
+    },
+    {
       "id": "prod-1796471854306",
       "name": "KULKAS 2 Pintu 205 Liter",
       "model": "AQR-DTM268CB-DP",
