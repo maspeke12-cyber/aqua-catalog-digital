@@ -29,6 +29,58 @@
   },
   "products": [
     {
+      "id": "prod-1796471854306",
+      "name": "KULKAS 2 Pintu 205 Liter",
+      "model": "AQR-DTM268CB-DP",
+      "slug": "kulkas-2-pintu-205-liter-aqr-dtm268cb-dp",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
+      "description": "Kulkas dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796471850067-1000170789.webp",
+      "galleryImages": [
+        "/images/products/1796471850067-1000170789.webp",
+        "/images/products/1796471852465-1000170790.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "205L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "54,5cm*57,5cm*143cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Silver"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "46,4"
+        }
+      ],
+      "reasons": [
+        "Pembekuan Cepat -24°C dengan Turbo Cooling Pro: Saluran udara lebih panjang dan kipas berkecepatan tinggi pada teknologi Turbo Cooling Pro mampu mendinginkan freezer hingga -24°C untuk mengunci nutrisi dan kesegaran bahan makanan secara maksimal, dilengkapi Twist Ice Maker praktis.",
+        "Kabin Higienis Bebas Bau dengan H-DEO dan Fresh Box: Sistem pembersihan otomatis H-DEO membasmi bakteri hingga 99,99% dan mengurangi bau tak sedap hingga 99%, dipadukan laci Fresh Box berkelembapan optimal untuk menjaga kesegaran buah dan sayur lebih lama.",
+        "Sensor Suhu Cerdas dan Kompresor Stabil Hemat Energi: Teknologi Smart Control mendeteksi perubahan suhu kabin dan ruangan secara presisi untuk menjaga kestabilan dingin serta efisiensi daya hanya 46,4 Watt dengan pengoperasian yang senyap dan andal setiap hari.",
+        "Desain Ramping 205L dengan Rak Fleksibel dan Garansi 7 Tahun: Bodi ramping (dimensi 54,5×57,5×143 cm) berbalut pintu metal Dark Silver dan Integrated Handle modern dilengkapi Flexible Shelves yang mudah diatur serta Large Bottle Rack muat botol hingga 2L, bergaransi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
+      ]
+    },
+    {
       "id": "prod-1796465795607",
       "name": "Air Conditioner Inverter 1.5 PK",
       "model": "AQA-KCR12VQCL2",
