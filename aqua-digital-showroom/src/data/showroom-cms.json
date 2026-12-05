@@ -29,6 +29,56 @@
   },
   "products": [
     {
+      "id": "prod-1796465795607",
+      "name": "Air Conditioner Inverter 1.5 PK",
+      "model": "AQA-KCR12VQCL2",
+      "slug": "air-conditioner-inverter-1-5-pk-aqa-kcr12vqcl2",
+      "categoryName": "Air Conditioner",
+      "shortInfo": "AC dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion.",
+      "description": "AC dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion.",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796465738169-1000170754.webp",
+      "galleryImages": [
+        "/images/products/1796465738169-1000170754.webp",
+        "/images/products/1796465740517-1000170755.webp",
+        "/images/products/1796465743359-1000170756.webp",
+        "/images/products/1796465748080-1000170753.webp"
+      ],
+      "highlights": [
+        "Garansi 10 Tahun Kompresor",
+        "Garansi 5 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "BTU (BTU/h)",
+          "value": "12.000"
+        },
+        {
+          "label": "Pilihan AC (PK)",
+          "value": "1.5"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "1.200"
+        },
+        {
+          "label": "Ukuran Ruangan (m2)",
+          "value": "17–28,5"
+        },
+        {
+          "label": "Refrigerant",
+          "value": "R32"
+        }
+      ],
+      "reasons": [
+        "Pendinginan Bertenaga 1,5 PK Hemat Listrik dengan Inverter Plus: Kapasitas 12.000 BTU/h (rentang 2.320–12.300 BTU/h) dengan daya 1.200 Watt ideal untuk ruangan luas 17–28,5 m², didukung kontrol Inverter PID yang menghemat daya hingga 63% serta fitur Eco Mode untuk memangkas konsumsi energi 20%–60%.",
+        "Udara Bersih Sehat dengan Self Clean 99,9% Sterilization: Teknologi pembersihan otomatis bersertifikasi TUV membekukan evaporator lalu mencairkannya secara cepat untuk merontokkan kotoran dan bakteri hingga 99,99% agar embusan angin selalu segar dan higienis.",
+        "Tangguh di Tegangan Tidak Stabil 130V–264V dengan Hyper PCB: Dilengkapi modul Hyper PCB dan fitur Wide Voltage yang membuat AC tetap beroperasi optimal meski tegangan listrik naik turun, serta terlindungi dari serangga, cairan, dan kelembapan.",
+        "Perlindungan Anti-Korosi dan Garansi Kompresor 10 Tahun: Lapisan pelindung Anti-Corrosion pada komponen utama menjaga keandalan unit di lingkungan ekstrem menggunakan freon R32 ramah lingkungan, dilengkapi garansi resmi kompresor 10 tahun serta sparepart, jasa, dan freon 5 tahun."
+      ]
+    },
+    {
       "id": "prod-1796465295801",
       "name": "Air Conditioner Inverter 1 PK",
       "model": "AQA-KCR9VQCL",
