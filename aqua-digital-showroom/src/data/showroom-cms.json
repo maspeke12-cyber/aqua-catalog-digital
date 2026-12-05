@@ -49,7 +49,28 @@
         "Garansi 7 Tahun Motor",
         "Garansi 1 Tahun Spareparts"
       ],
-      "specifications": [],
+      "specifications": [
+        {
+          "label": "otal Net Capacity",
+          "value": "11kg (Wash)    6kg (Spin)"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "86,5cm*50cm*99,5cm"
+        },
+        {
+          "label": "Material",
+          "value": "anti-rust plastic body"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "400 (Wash) 150 (Spin)"
+        }
+      ],
       "reasons": [
         "Pencucian Bertenaga dan Bersih Higienis dengan Storm Wash & Anti-bacteria Pulsator: Putaran air kuat dari teknologi Storm Wash dipadukan fitur rendam Soak Wash 45 menit mampu merontokkan noda membandel secara maksimal, sementara lapisan Anti-bacteria Pulsator efektif mencegah pertumbuhan bakteri hingga 99,99% dan Magic Filter menyaring serat serta kotoran.",
         "Pengeringan Cepat Bebas Bau Apek dengan Air Dry: Lubang sirkulasi udara pada tabung pengering mempercepat proses penguapan air sehingga pakaian lebih cepat kering, bebas kusut, dan terhindar dari bakteri maupun bau apek.",
