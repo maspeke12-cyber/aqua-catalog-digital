@@ -29,6 +29,35 @@
   },
   "products": [
     {
+      "id": "prod-1796488030857",
+      "name": "Mesin Cuci Manual 11kg",
+      "model": "QW-1170HT",
+      "slug": "mesin-cuci-manual-11kg-qw-1170ht",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Anti-bacteria Pulsator, Air Dry, Water Inlet Selection, Soak Wash, Rat Guard Baseplate, Storm Wash, Magic Filter, Hinge Top Lid, Transparent Top Lid",
+      "description": "Anti-bacteria Pulsator, Air Dry, Water Inlet Selection, Soak Wash, Rat Guard Baseplate, Storm Wash, Magic Filter, Hinge Top Lid, Transparent Top Lid",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796488000357-1000171053.webp",
+      "galleryImages": [
+        "/images/products/1796488000357-1000171053.webp",
+        "/images/products/1796488005547-1000171054.webp",
+        "/images/products/1796488013524-1000171055.webp",
+        "/images/products/1796488028656-1000171056.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Motor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [],
+      "reasons": [
+        "Pencucian Bertenaga dan Bersih Higienis dengan Storm Wash & Anti-bacteria Pulsator: Putaran air kuat dari teknologi Storm Wash dipadukan fitur rendam Soak Wash 45 menit mampu merontokkan noda membandel secara maksimal, sementara lapisan Anti-bacteria Pulsator efektif mencegah pertumbuhan bakteri hingga 99,99% dan Magic Filter menyaring serat serta kotoran.",
+        "Pengeringan Cepat Bebas Bau Apek dengan Air Dry: Lubang sirkulasi udara pada tabung pengering mempercepat proses penguapan air sehingga pakaian lebih cepat kering, bebas kusut, dan terhindar dari bakteri maupun bau apek.",
+        "Praktis dan Kokoh dengan Water Inlet Selection & Hinge Top Lid: Tombol pengatur aliran air memudahkan perpindahan air masuk antara tabung cuci dan bilas tanpa memindahkan selang, dilengkapi tutup transparan berengsel (Hinge & Transparent Top Lid) yang kuat agar proses mencuci mudah dipantau dan tutup tidak mudah rusak atau hilang.",
+        "Perlindungan Anti-Tikus dan Garansi Resmi Motor 7 Tahun: Dilengkapi pelindung bawah Rat Guard Baseplate untuk mencegah kabel rusak akibat gigitan tikus serta garansi resmi motor 7 tahun dan sparepart serta jasa 1 tahun."
+      ]
+    },
+    {
       "id": "prod-1796486079179",
       "name": "Mesin Cuci Manual 12kg",
       "model": "QW-1230HT",
