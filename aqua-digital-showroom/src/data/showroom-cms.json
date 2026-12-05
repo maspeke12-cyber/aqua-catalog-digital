@@ -29,6 +29,110 @@
   },
   "products": [
     {
+      "id": "prod-1796484577641",
+      "name": "KULKAS 2 Pintu 225 Liter",
+      "model": "AQR-DTM288CB-BE",
+      "slug": "kulkas-2-pintu-225-liter-aqr-dtm288cb-be",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh.",
+      "description": "Kulkas dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh.",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796484576076-1000170945.webp",
+      "galleryImages": [
+        "/images/products/1796484576076-1000170945.webp",
+        "/images/products/1796484555243-1000170944.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "225L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "54,5cm*57,5cm*153cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Beige"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "54,5"
+        }
+      ],
+      "reasons": [
+        "Pembekuan Cepat -24°C dengan Turbo Cooling Pro: Saluran udara lebih panjang dan kipas berkecepatan tinggi pada teknologi Turbo Cooling Pro mampu mendinginkan freezer hingga -24°C untuk mengunci nutrisi dan kesegaran bahan makanan secara maksimal, dilengkapi Twist Ice Maker praktis.",
+        "Kabin Higienis Bebas Bau dengan H-DEO dan Fresh Box: Sistem pembersihan otomatis H-DEO membasmi bakteri hingga 99,99% dan mengurangi bau tak sedap hingga 99%, dipadukan laci Fresh Box berkelembapan optimal untuk menjaga kesegaran buah dan sayur lebih lama.",
+        "Sensor Suhu Cerdas dan Kompresor Stabil Hemat Daya 54,5W: Teknologi Smart Control mendeteksi perubahan suhu kabin dan ruangan secara presisi untuk menjaga kestabilan dingin serta efisiensi daya hanya 54,5 Watt dengan pengoperasian yang senyap dan teruji standar Golden Quality.",
+        "Desain Chic Color Beige 225L dengan Rak Fleksibel dan Garansi 7 Tahun: Bodi ramping (dimensi 54,5×57,5×153 cm) berbalut pintu metal warna Beige dengan Integrated Handle modern dilengkapi freezer 55L, Flexible Shelves yang mudah diatur, serta Large Bottle Rack muat botol hingga 2L, bergaransi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
+      ]
+    },
+    {
+      "id": "prod-1796484095843",
+      "name": "KULKAS 2 Pintu 225 Liter",
+      "model": "AQR-DTM288CB-PE",
+      "slug": "kulkas-2-pintu-225-liter-aqr-dtm288cb-pe",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh.",
+      "description": "Kulkas dengan fitur Turbo Cooling Pro, -24°C Deep Freezer, Fresh Box, Smart Control, Energy Saving, H-DEO Fresh.",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796484090239-1000170925.webp",
+      "galleryImages": [
+        "/images/products/1796484090239-1000170925.webp",
+        "/images/products/1796484095076-1000170926.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "225L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "55L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "54,5cm*57,5cm*153cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Color",
+          "value": "Peach"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "54,5"
+        }
+      ],
+      "reasons": [
+        "Pembekuan Cepat -24°C dengan Turbo Cooling Pro: Saluran udara lebih panjang dan kipas berkecepatan tinggi pada teknologi Turbo Cooling Pro mampu mendinginkan freezer hingga -24°C untuk mengunci nutrisi dan kesegaran bahan makanan secara maksimal, dilengkapi Twist Ice Maker praktis.",
+        "Kabin Higienis Bebas Bau dengan H-DEO dan Fresh Box: Sistem pembersihan otomatis H-DEO membasmi bakteri hingga 99,99% dan mengurangi bau tak sedap hingga 99%, dipadukan laci Fresh Box berkelembapan optimal untuk menjaga kesegaran buah dan sayur lebih lama.",
+        "Sensor Suhu Cerdas dan Kompresor Stabil Hemat Daya 54,5W: Teknologi Smart Control mendeteksi perubahan suhu kabin dan ruangan secara presisi untuk menjaga kestabilan dingin serta efisiensi daya hanya 54,5 Watt dengan pengoperasian yang senyap dan teruji standar Golden Quality.",
+        "Desain Chic Color Peach 225L dengan Rak Fleksibel dan Garansi 7 Tahun: Bodi ramping (dimensi 54,5×57,5×153 cm) berbalut pintu metal warna Peach dengan Integrated Handle modern dilengkapi freezer 55L, Flexible Shelves yang mudah diatur, serta Large Bottle Rack muat botol hingga 2L, bergaransi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
+      ]
+    },
+    {
       "id": "prod-1796483379178",
       "name": "KULKAS 2 Pintu 225 Liter",
       "model": "AQR-DTM285CBV-SB",
