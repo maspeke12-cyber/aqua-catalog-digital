@@ -29,6 +29,52 @@
   },
   "products": [
     {
+      "id": "prod-1796489638814",
+      "name": "Mesin Cuci Otomatis 8Kg",
+      "model": "AQW-88DD-BK",
+      "slug": "mesin-cuci-otomatis-8kg-aqw-88dd-bk",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Hijab Wash Fuzzy Control Tempered Glass Lid Soft Closing Door Low Water Pressure Power Off Memory",
+      "description": "Hijab Wash Fuzzy Control Tempered Glass Lid Soft Closing Door Low Water Pressure Power Off Memory",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796489737375-1000171081.webp",
+      "galleryImages": [
+        "/images/products/1796489737375-1000171081.webp",
+        "/images/products/1796489740241-1000171082.webp",
+        "/images/products/1796489747365-1000171083.webp",
+        "/images/products/1796489751154-1000171084.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Motor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "8Kg"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "50cm*52cm*90cm"
+        },
+        {
+          "label": "Color",
+          "value": "Black White"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "410 (Wash) 265 (Spin)"
+        }
+      ],
+      "reasons": [
+        "Pencucian Otomatis Hemat Air & Listrik dengan Fuzzy Control dan Hijab Mode: Teknologi Fuzzy Logic menimbang berat pakaian secara otomatis untuk menyesuaikan ketinggian air yang paling efisien, dipadukan program khusus Hijab Mode untuk merawat bahan hijab dan pakaian lembut agar tidak mudah rusak.",
+        "Pintu Kaca Tempered Mewah dengan Soft Closing Door: Tutup atas berbahan Tempered Glass kokoh dan elegan dilengkapi engsel Soft Closing yang menutup perlahan secara senyap untuk mencegah pintu terbanting maupun risiko jari terjepit.",
+        "Tetap Lancar di Tekanan Air Rendah & Aman Saat Mati Listrik: Teknologi Low Water Pressure memungkinkan pengisian air tetap berjalan optimal meski tekanan air sangat rendah hingga 0,01 Mpa, sementara Power Off Memory melanjutkan siklus pencucian secara otomatis dari titik terakhir saat listrik kembali menyala.",
+        "Garansi Resmi Motor 7 Tahun dengan Suku Cadang Asli AQUA: Didukung layanan purna jual resmi berupa garansi motor hingga 7 tahun serta garansi sparepart dan jasa 1 tahun untuk ketenangan pemakaian jangka panjang."
+      ]
+    },
+    {
       "id": "prod-1796489336644",
       "name": "Mesin Cuci Otomatis 7Kg",
       "model": "AQW-78DD-BK",
