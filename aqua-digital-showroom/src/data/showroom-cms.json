@@ -29,6 +29,153 @@
   },
   "products": [
     {
+      "id": "prod-1796486079179",
+      "name": "Mesin Cuci Manual 12kg",
+      "model": "QW-1230HT",
+      "slug": "mesin-cuci-manual-12kg-qw-1230ht",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin cuci dengan fitur Air Dry, Fresh Air System, Hijab Mode, Water Selector",
+      "description": "Mesin cuci dengan fitur Air Dry, Fresh Air System, Hijab Mode, Water Selector",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796485994315-1000170947.webp",
+      "galleryImages": [
+        "/images/products/1796485994315-1000170947.webp",
+        "/images/products/1796485998098-1000170948.webp",
+        "/images/products/1796486018794-1000170955.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Motor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "12kg (Wash)    7,5kg (Spin)"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "89cm*54,2cm*103cm"
+        },
+        {
+          "label": "Material",
+          "value": "ABS (Lid)   PP (Cabinet)"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "390 (Wash) 160 (Spin)"
+        }
+      ],
+      "reasons": [
+        "Pengeringan Cepat Bebas Bau Apek dengan Air Dry: Lubang sirkulasi udara pada tabung pengering mempercepat penguapan air sehingga cucian lebih cepat kering, bebas kusut, dan terhindar dari bakteri maupun bau apek.",
+        "Drum Bersih Higienis dengan Fresh Air System: Teknologi sirkulasi udara aktif mengalirkan udara segar ke dalam tabung setelah proses pencucian selesai untuk mengeringkan sisa kelembapan dan mencegah pertumbuhan bakteri penyebab bau tak sedap.",
+        "Perawatan Lembut Pakaian Bahan Halus lewat Hijab Mode: Program pencucian khusus dengan putaran lembut merawat koleksi hijab dan kain sensitif agar tetap awet, bersih maksimal, dan tidak mudah rusak.",
+        "Praktis dengan Water Selector, Bodi Anti-Karat, dan Garansi 7 Tahun: Tuas Water Selector memudahkan pemindahan aliran air antara tabung cuci (kapasitas 12 Kg, 390W) dan tabung bilas/peras (kapasitas 7,5 Kg, 160W) tanpa memindahkan selang, didukung kabinet plastik PP anti-karat (dimensi 89×54,2×103 cm) serta garansi resmi motor 7 tahun dan sparepart serta jasa 1 tahun."
+      ]
+    },
+    {
+      "id": "prod-1796485498947",
+      "name": "Mesin Cuci Manual 9kg",
+      "model": "QW-9030HT",
+      "slug": "mesin-cuci-manual-9kg-qw-9030ht",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin cuci dengan fitur Air Dry, Fresh Air System, Hijab Mode, Water Selector.",
+      "description": "Mesin cuci dengan fitur Air Dry, Fresh Air System, Hijab Mode, Water Selector.",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796485497895-1000170947.webp",
+      "galleryImages": [
+        "/images/products/1796485497895-1000170947.webp",
+        "/images/products/1796485691570-1000170948.webp",
+        "/images/products/1796485694588-1000170954.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Motor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "9kg (Wash)    6kg (Spin)"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "79,9cm*46,2cm*97,7cm"
+        },
+        {
+          "label": "Material",
+          "value": "ABS (Lid)   PP (Cabinet)"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "390 (Wash) 160 (Spin)"
+        }
+      ],
+      "reasons": [
+        "Pengeringan Cepat Bebas Bau Apek dengan Air Dry: Lubang sirkulasi udara pada tabung pengering mempercepat penguapan air sehingga cucian lebih cepat kering, bebas kusut, dan terhindar dari bakteri maupun bau apek.",
+        "Drum Bersih Higienis dengan Fresh Air System: Teknologi sirkulasi udara aktif mengalirkan udara segar ke dalam tabung setelah proses pencucian selesai untuk mengeringkan sisa kelembapan dan mencegah pertumbuhan bakteri penyebab bau tak sedap.",
+        "Perawatan Lembut Pakaian Bahan Halus lewat Hijab Mode: Program pencucian khusus dengan putaran lembut merawat koleksi hijab dan kain sensitif agar tetap awet, bersih maksimal, dan tidak mudah rusak.",
+        "Praktis dengan Water Selector, Bodi Anti-Karat, dan Garansi 7 Tahun: Tuas Water Selector memudahkan pemindahan aliran air antara tabung cuci (kapasitas 9Kg, 390W) dan tabung bilas/peras (kapasitas 6Kg, 160W) tanpa memindahkan selang, didukung kabinet plastik PP anti-karat (dimensi 79,9×46,2×97,7 cm) serta garansi resmi motor 7 tahun dan sparepart serta jasa 1 tahun."
+      ]
+    },
+    {
+      "id": "prod-1796484935284",
+      "name": "Mesin Cuci Manual 7kg",
+      "model": "QW-7030HT",
+      "slug": "mesin-cuci-manual-7kg-qw-7030ht",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin cuci dengan fitur Air Dry, Fresh Air System, Hijab Mode, Water Selector.",
+      "description": "Mesin cuci dengan fitur Air Dry, Fresh Air System, Hijab Mode, Water Selector.",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796484927717-1000170947.webp",
+      "galleryImages": [
+        "/images/products/1796484927717-1000170947.webp",
+        "/images/products/1796484930855-1000170948.webp",
+        "/images/products/1796484933819-1000170949.webp"
+      ],
+      "highlights": [
+        "Garansi 7 Tahun Motor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "7kg (Wash)    4,5kg (Spin)"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "76cm*44,1cm*93,9cm"
+        },
+        {
+          "label": "Material",
+          "value": "ABS (Lid)   PP (Cabinet)"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "390 (Wash) 160 (Spin)"
+        }
+      ],
+      "reasons": [
+        "Pengeringan Cepat Bebas Bau Apek dengan Air Dry: Lubang sirkulasi udara pada tabung pengering mempercepat penguapan air sehingga cucian lebih cepat kering, bebas kusut, dan terhindar dari bakteri maupun bau apek.",
+        "Drum Bersih Higienis dengan Fresh Air System: Teknologi sirkulasi udara aktif mengalirkan udara segar ke dalam tabung setelah proses pencucian selesai untuk mengeringkan sisa kelembapan dan mencegah pertumbuhan bakteri penyebab bau tak sedap.",
+        "Perawatan Lembut Pakaian Bahan Halus lewat Hijab Mode: Program pencucian khusus dengan putaran lembut merawat koleksi hijab dan kain sensitif agar tetap awet, bersih maksimal, dan tidak mudah rusak.",
+        "Praktis dengan Water Selector, Bodi Anti-Karat, dan Garansi 7 Tahun: Tuas Water Selector memudahkan pemindahan aliran air antara tabung cuci (kapasitas 7 Kg, 390W) dan tabung bilas/peras (kapasitas 4,5 Kg, 160W) tanpa memindahkan selang, didukung kabinet plastik PP anti-karat (dimensi 76×44,1×93,9 cm) serta garansi resmi motor 7 tahun dan sparepart serta jasa 1 tahun."
+      ]
+    },
+    {
       "id": "prod-1796484577641",
       "name": "KULKAS 2 Pintu 225 Liter",
       "model": "AQR-DTM288CB-BE",
