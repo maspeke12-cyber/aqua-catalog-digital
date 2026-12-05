@@ -29,6 +29,61 @@
   },
   "products": [
     {
+      "id": "prod-1796456409368",
+      "name": "KULKAS Multi Door  522 Liter",
+      "model": "AQR-TTD576RAG-BK",
+      "slug": "kulkas-multi-door-522-liter-aqr-ttd576rag-bk",
+      "categoryName": "Refrigerator",
+      "shortInfo": "Kulkas dengan fitur HCS Humidity Zone, Minimize Bacteria & Odors, Color Display, Magic Zone 3 Temp. Settings, Day Light LED Panel, Twin Inverter Energy Saving",
+      "description": "Kulkas dengan fitur HCS Humidity Zone, Minimize Bacteria & Odors, Color Display, Magic Zone 3 Temp. Settings, Day Light LED Panel, Twin Inverter Energy Saving",
+      "badge": "Ready",
+      "featured": true,
+      "imageUrl": "/images/products/1796456395680-1000170697.webp",
+      "galleryImages": [
+        "/images/products/1796456395680-1000170697.webp",
+        "/images/products/1796456399756-1000170698.webp",
+        "/images/products/1796456402679-1000170699.webp",
+        "/images/products/1796456405295-1000170700.webp"
+      ],
+      "highlights": [
+        "Garansi 20 Tahun Kompresor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "522L"
+        },
+        {
+          "label": "Freezer Volume Net",
+          "value": "147L"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "83,3cm*68,6cm*192cm"
+        },
+        {
+          "label": "Door Material",
+          "value": "Glass"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "55"
+        }
+      ],
+      "reasons": [
+        "Kompartemen Khusus HCS Humidity Zone dan Magic Zone: Laci HCS Humidity Zone dengan membran serat tumbuhan menjaga kelembapan hingga 90% agar buah dan sayur segar 2x lebih lama, dipadukan Magic Zone berfitur 3 pengaturan suhu (0°C, 2°C, dan 4°C) untuk daging, minuman dingin, atau susu tanpa tercampur aroma.",
+        "Sterilisasi Bakteri ABT Pro dan Sirkulasi Udara 360°: Teknologi ABT Pro dengan ion superoksida membasmi hingga 99,99% bakteri dan menetralkan bau tak sedap, didukung sistem 360° Cooling yang meratakan udara dingin ke seluruh sudut kabin serta panel lampu lebar Day Light LED.",
+        "Desain Piano Black Mewah dengan Panel Sentuh Berwarna: Pintu kaca hitam anti-gores bergaya elegan dilengkapi layar sentuh Color Display yang responsif, rak fleksibel yang mudah diatur, 95° Anti-tipping Bottle Holder pencegah botol jatuh, serta Double Ice Maker yang praktis dilepas-pasang.",
+        "Kapasitas Jumbo 522L Hemat Daya 55W dan Garansi 20 Tahun: Ruang penyimpanan ekstra luas 522L (freezer 147L, ditenagai Twin Inverter yang beroperasi senyap pada 38dB dengan konsumsi daya hanya 55 Watt, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
+      ],
+      "featuredOrder": 3
+    },
+    {
       "id": "prod-1796412186351",
       "name": "KULKAS Multi Door 406 Liter",
       "model": "AQR-TTD506RGG-BK",
@@ -190,7 +245,7 @@
         "Desain Pintu Kaca Hitam Mewah dengan Kontrol Sentuh: Tampil elegan dengan material pintu kaca hitam dan Integrated Handle yang ergonomis, dilengkapi panel Digital Touch Screen di bagian luar pintu untuk mengatur suhu tanpa perlu membuka kulkas serta Flexible Shelves yang mudah diatur.",
         "Super Hemat Listrik 40 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menstabilkan suplai tegangan sekaligus menghemat daya hingga hanya 40 Watt dengan pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "featuredOrder": 4
+      "featuredOrder": 5
     },
     {
       "id": "prod-1796393628896",
@@ -555,7 +610,7 @@
         }
       ],
       "featured": true,
-      "featuredOrder": 12
+      "featuredOrder": 13
     },
     {
       "id": "prod-1796108248323",
@@ -664,7 +719,7 @@
         "Kompresor Stabil 160V–260V dan Segel Anti-Bakteri: Dilengkapi Wide Voltage Compressor yang bekerja tangguh meski tegangan listrik naik turun, serta Removable Anti-Bacterial Door Seal yang dapat dilepas untuk menghambat pertumbuhan jamur dan bakteri.",
         "Kapasitas Ringkas 100L dan Garansi Kompresor 7 Tahun: Ukuran 545×500×870 mm yang hemat tempat sangat pas untuk kebutuhan rumah tangga maupun usaha kecil, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 2 tahun."
       ],
-      "featuredOrder": 11
+      "featuredOrder": 12
     },
     {
       "id": "prod-1796106812954",
@@ -764,7 +819,7 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "featured": true,
-      "featuredOrder": 10
+      "featuredOrder": 11
     },
     {
       "id": "prod-1796105245277",
@@ -815,7 +870,7 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "featured": true,
-      "featuredOrder": 9
+      "featuredOrder": 10
     },
     {
       "id": "prod-1796097881552",
@@ -870,7 +925,7 @@
         "Desain Pintu Kaca Putih Elegan dengan Kontrol Sentuh: Tampil mewah dengan material pintu kaca putih dan Integrated Handle yang ergonomis, dilengkapi panel Digital Touch Screen di bagian luar pintu untuk mengatur suhu tanpa perlu membuka kulkas serta Flexible Shelves yang mudah diatur.",
         "Super Hemat Listrik 40 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menstabilkan suplai tegangan sekaligus menghemat daya hingga hanya 40 Watt dengan pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "featuredOrder": 3
+      "featuredOrder": 4
     },
     {
       "id": "prod-1796050446114",
@@ -925,7 +980,7 @@
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
       "featured": true,
-      "featuredOrder": 5
+      "featuredOrder": 6
     },
     {
       "id": "prod-1796022987444",
@@ -1120,7 +1175,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
       "featured": true,
-      "featuredOrder": 8
+      "featuredOrder": 9
     },
     {
       "id": "prod-1796019597564",
@@ -1175,7 +1230,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 8
     },
     {
       "id": "prod-1796019293543",
@@ -1284,7 +1339,7 @@
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
       "featured": true,
-      "featuredOrder": 6
+      "featuredOrder": 7
     },
     {
       "id": "prod-1795575116605",
