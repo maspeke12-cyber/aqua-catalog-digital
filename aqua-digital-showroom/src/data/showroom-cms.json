@@ -29,6 +29,52 @@
   },
   "products": [
     {
+      "id": "prod-1796525131088",
+      "name": "Mesin Cuci Otomatis 9Kg",
+      "model": "AQW-960DR",
+      "slug": "mesin-cuci-otomatis-9kg-aqw-960dr",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin Cuci Front Load dengan fitur Rear Control, Direct Motion Motor, Turbox, I•Wash, Tempered Glass Lid,  Soft Closing Door, Pillow Drum, Low Water Pressure, Water Reserve",
+      "description": "Mesin Cuci Front Load dengan fitur Rear Control, Direct Motion Motor, Turbox, I•Wash, Tempered Glass Lid,  Soft Closing Door, Pillow Drum, Low Water Pressure, Water Reserve",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796525116531-1000171098.webp",
+      "galleryImages": [
+        "/images/products/1796525116531-1000171098.webp",
+        "/images/products/1796525120736-1000171099.webp",
+        "/images/products/1796525123435-1000171101.webp",
+        "/images/products/1796525126579-1000171100.webp"
+      ],
+      "highlights": [
+        "Garansi Motor Seumur Hidup",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "9Kg"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "59cm*66cm*104cm"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Silver"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "210 (Wash) 65 (Spin)"
+        }
+      ],
+      "reasons": [
+        "Performa Senyap Direct Motion Motor dengan Garansi Seumur Hidup & Pillow Drum: Motor tanpa sabuk yang terpasang langsung pada drum menghasilkan pencucian lebih senyap, minim getaran, dan hemat energi dengan dukungan garansi motor seumur hidup serta sparepart dan jasa 1 tahun, dipadukan Pillow Drum (560 tonjolan bantal dan 720 lubang mikro) untuk menjaga serat pakaian tetap lembut dan awet.",
+        "Panel Rear Control Ergonomis dan Tutup Tempered Glass Soft Closing: Desain panel kontrol di bagian belakang memudahkan pengoperasian tanpa perlu membungkuk sekaligus terlindung dari percikan air saat mengangkat cucian, dilengkapi tutup kaca Tempered Glass kokoh berteknologi Soft Closing Door yang menutup perlahan dan aman dari risiko jari terjepit.",
+        "Pelarutan Deterjen Maksimal dengan Turbox dan Program Pintar I-Wash: Dispenser 3-in-1 Turbox berteknologi Bubble Booster melarutkan deterjen cair maupun bubuk secara merata guna mencegah residu pada pakaian dan mudah dilepas untuk dibersihkan, sementara fitur I-Wash menyimpan pengaturan siklus pencucian favorit Anda secara otomatis.",
+        "Hemat Air dengan Water Reserve & Tetap Lancar di Tekanan Air Rendah: Fitur Water Reserve menyimpan air bilasan akhir secara otomatis agar dapat dimanfaatkan kembali untuk mengepel, mencuci toilet, maupun cucian berikutnya, didukung teknologi Low Water Pressure yang tetap bekerja optimal meski tekanan air sangat rendah hingga 0,01 Mpa."
+      ]
+    },
+    {
       "id": "prod-1796490190513",
       "name": "Mesin Cuci Otomatis 9Kg",
       "model": "AQW-98DD-BK",
