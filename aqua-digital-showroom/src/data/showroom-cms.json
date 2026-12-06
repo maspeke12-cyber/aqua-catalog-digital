@@ -37,7 +37,7 @@
       "categoryName": "Mesin Cuci",
       "shortInfo": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Dual Spray, ABT, Steam",
       "description": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Dual Spray, ABT, Steam",
-      "badge": "UNIT READY TOKO",
+      "badge": "Ready",
       "featured": true,
       "imageUrl": "/images/products/1796530041852-1000171268.webp",
       "galleryImages": [
@@ -78,7 +78,9 @@
         "Segarkan Pakaian Tanpa Dicuci dengan Fitur Refresh: Uap air hangat bersuhu 60–65°C yang diikuti embusan udara dingin menembus serat kain untuk menghilangkan bau tidak sedap, menyapu kotoran ringan, serta meminimalkan kerutan pada pakaian maupun boneka dalam waktu singkat 15–30 menit.",
         "Performa Senyap Inverter BLDC Efisien Daya & Garansi Motor 12 Tahun: Motor Eco Inverter BLDC beroperasi lebih halus, awet, dan hemat listrik dengan konsumsi daya terukur (200W saat mencuci, 600W saat pengeringan/spin, dan 1800W saat pencucian dengan pemanas), serta didukung garansi resmi inverter motor 12 tahun dan garansi sparepart serta jasa 1 tahun."
       ],
-      "price": "7xxxxxx"
+      "price": "7xxxxxx",
+      "monthlyInstallment": 300000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796529003735",
@@ -88,7 +90,7 @@
       "categoryName": "Mesin Cuci",
       "shortInfo": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Pillow Drum, Anti-Bacterial Treatment",
       "description": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Pillow Drum, Anti-Bacterial Treatment",
-      "badge": "UNIT READY TOKO",
+      "badge": "Ready",
       "featured": false,
       "imageUrl": "/images/products/1796528989537-1000171247.webp",
       "galleryImages": [
@@ -129,7 +131,9 @@
         "Segarkan Pakaian Tanpa Dicuci dengan Fitur Refresh: Uap air hangat bersuhu 60–65°C yang diikuti embusan udara dingin menembus serat kain untuk menghilangkan bau tidak sedap, menyapu kotoran ringan, serta meminimalkan kerutan pada pakaian maupun boneka dalam waktu singkat 15–30 menit.",
         "Performa Senyap Eco Inverter BLDC dengan Garansi Motor Seumur Hidup: Motor Inverter BLDC beroperasi lebih halus, hemat energi, dan tahan lama dengan perlindungan garansi resmi inverter motor seumur hidup serta garansi sparepart dan jasa 1 tahun untuk ketenangan pemakaian jangka panjang."
       ],
-      "price": "5xxxxxx"
+      "price": "5xxxxxx",
+      "monthlyInstallment": 30000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796528288036",
@@ -139,7 +143,7 @@
       "categoryName": "Mesin Cuci",
       "shortInfo": "Mesin Cuci Front Load dengan fitur Smart Dual Spray, Steam, ABT Treatment, Pillow Drum, Baby Care",
       "description": "Mesin Cuci Front Load dengan fitur Smart Dual Spray, Steam, ABT Treatment, Pillow Drum, Baby Care",
-      "badge": "UNIT READY TOKO",
+      "badge": "Ready",
       "featured": false,
       "imageUrl": "/images/products/1796528281946-1000171232.webp",
       "galleryImages": [
@@ -179,7 +183,9 @@
         "Kapasitas 8,5 Kg Efisien Daya dengan Desain Kokoh Dark Jade Silver: Mampu menampung cucian harian keluarga hingga 8,5 kg dengan putaran peras cepat 1200 RPM serta konsumsi daya efisien 150W saat mencuci dan 450W saat mengeringkan, dibalut bodi baja warna Dark Jade Silver yang elegan dan pintu kaca berlapis ganda (Double Layer Glass Door).",
         "Garansi Seumur Hidup Inverter Motor & Garansi Resmi 1 Tahun: Didukung motor inverter yang senyap, hemat energi, dan tahan lama dengan perlindungan garansi motor seumur hidup serta garansi sparepart dan jasa 1 tahun untuk ketenangan pemakaian jangka panjang."
       ],
-      "price": "4xxxxxx"
+      "price": "4xxxxxx",
+      "monthlyInstallment": 300000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796527564470",
@@ -189,7 +195,7 @@
       "categoryName": "Mesin Cuci",
       "shortInfo": "Mesin Cuci Front Load dengan fitur Inverter Motor, Auto Weight, ABT, Quick Wash, Wave Drum",
       "description": "Mesin Cuci Front Load dengan fitur Inverter Motor, Auto Weight, ABT, Quick Wash, Wave Drum",
-      "badge": "UNIT READY TOKO",
+      "badge": "Ready",
       "featured": false,
       "imageUrl": "/images/products/1796527548788-1000171215.webp",
       "galleryImages": [
@@ -230,7 +236,9 @@
         "Perlindungan Higienis 99,99% Bebas Kuman dengan Anti-Bacteria Treatment (ABT): Perawatan anti-bakteri eksklusif yang telah teruji VDE mencegah pertumbuhan bakteri dan jamur pada laci deterjen maupun gasket karet pintu sehingga mesin tetap bersih dan hasil cucian lebih higienis.",
         "Cuci Cepat Praktis 15 Menit dengan Program Quick Wash: Solusi efisien untuk membersihkan pakaian harian yang tidak terlalu kotor atau pakaian yang segera dibutuhkan hanya dalam waktu 15 menit."
       ],
-      "price": "4xxxxxx"
+      "price": "4xxxxxx",
+      "monthlyInstallment": 300000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796526095892",
@@ -1031,7 +1039,7 @@
       "name": "Air Conditioner Inverter 1.5 PK",
       "model": "AQA-KCR12VQCL2",
       "slug": "air-conditioner-inverter-1-5-pk-aqa-kcr12vqcl2",
-      "categoryName": "Air Conditioner",
+      "categoryName": "AC",
       "shortInfo": "AC dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion.",
       "description": "AC dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion.",
       "badge": "Ready",
@@ -1074,7 +1082,10 @@
         "Udara Bersih Sehat dengan Self Clean 99,9% Sterilization: Teknologi pembersihan otomatis bersertifikasi TUV membekukan evaporator lalu mencairkannya secara cepat untuk merontokkan kotoran dan bakteri hingga 99,99% agar embusan angin selalu segar dan higienis.",
         "Tangguh di Tegangan Tidak Stabil 130V–264V dengan Hyper PCB: Dilengkapi modul Hyper PCB dan fitur Wide Voltage yang membuat AC tetap beroperasi optimal meski tegangan listrik naik turun, serta terlindungi dari serangga, cairan, dan kelembapan.",
         "Perlindungan Anti-Korosi dan Garansi Kompresor 10 Tahun: Lapisan pelindung Anti-Corrosion pada komponen utama menjaga keandalan unit di lingkungan ekstrem menggunakan freon R32 ramah lingkungan, dilengkapi garansi resmi kompresor 10 tahun serta sparepart, jasa, dan freon 5 tahun."
-      ]
+      ],
+      "price": "5xxxxxx",
+      "monthlyInstallment": 300000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796465295801",
@@ -1175,7 +1186,9 @@
         "Tangguh di Tegangan Tidak Stabil 130V–264V dengan Hyper PCB: Dilengkapi modul Hyper PCB dan fitur Wide Voltage yang membuat AC tetap beroperasi optimal meski tegangan listrik naik turun, serta terlindungi dari serangga, cairan, dan kelembapan.",
         "Perlindungan Anti-Korosi dan Garansi Kompresor 10 Tahun: Lapisan pelindung Anti-Corrosion pada komponen utama menjaga keandalan unit di lingkungan ekstrem menggunakan freon R32 ramah lingkungan, dilengkapi garansi resmi kompresor 10 tahun serta sparepart, jasa, dan freon 5 tahun."
       ],
-      "price": "5xxxxxx"
+      "price": "4xxxxxx",
+      "monthlyInstallment": 300000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796461669508",
