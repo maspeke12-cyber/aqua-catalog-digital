@@ -29,6 +29,56 @@
   },
   "products": [
     {
+      "id": "prod-1796527564470",
+      "name": "Mesin Cuci Otomatis 7Kg",
+      "model": "FQW-700829QD",
+      "slug": "mesin-cuci-otomatis-7kg-fqw-700829qd",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin Cuci Front Load dengan fitur Inverter Motor, Auto Weight, ABT, Quick Wash, Wave Drum",
+      "description": "Mesin Cuci Front Load dengan fitur Inverter Motor, Auto Weight, ABT, Quick Wash, Wave Drum",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796527548788-1000171215.webp",
+      "galleryImages": [
+        "/images/products/1796527548788-1000171215.webp",
+        "/images/products/1796527551940-1000171216.webp",
+        "/images/products/1796527556448-1000171217.webp",
+        "/images/products/1796527559161-1000171218.webp"
+      ],
+      "highlights": [
+        "Garansi Motor Seumur Hidup",
+        "Garansi 1 Tahun"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "7Kg"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "59,5cm*46cm*84,5cm"
+        },
+        {
+          "label": "Color",
+          "value": "White"
+        },
+        {
+          "label": "RPM",
+          "value": "1000"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "150 (Wash) 400 (Spin)  1750 (Wash+Heating)"
+        }
+      ],
+      "reasons": [
+        "Performa Halus dan Hemat Energi dengan Eco Inverter BLDC: Teknologi motor Inverter BLDC bekerja lebih senyap, efisien, dan tahan lama sehingga memberikan kenyamanan maksimal serta konsumsi daya yang lebih hemat saat mencuci setiap hari.",
+        "Pencucian Otomatis Sesuai Beban & Lembut di Kain dengan Auto Weight dan Wave Drum: Fitur Auto Weight menimbang berat beban pakaian secara optimal untuk menyesuaikan takaran air dan durasi cuci secara otomatis agar hemat air maupun listrik, dipadukan desain kokoh Wave Drum yang menghasilkan gelombang air pembersih sekaligus merawat kelembutan serat kain.",
+        "Perlindungan Higienis 99,99% Bebas Kuman dengan Anti-Bacteria Treatment (ABT): Perawatan anti-bakteri eksklusif yang telah teruji VDE mencegah pertumbuhan bakteri dan jamur pada laci deterjen maupun gasket karet pintu sehingga mesin tetap bersih dan hasil cucian lebih higienis.",
+        "Cuci Cepat Praktis 15 Menit dengan Program Quick Wash: Solusi efisien untuk membersihkan pakaian harian yang tidak terlalu kotor atau pakaian yang segera dibutuhkan hanya dalam waktu 15 menit."
+      ]
+    },
+    {
       "id": "prod-1796526095892",
       "name": "Mesin Cuci Otomatis 15Kg",
       "model": "AQW-1570DR",
