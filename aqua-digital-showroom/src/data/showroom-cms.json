@@ -29,6 +29,56 @@
   },
   "products": [
     {
+      "id": "prod-1796529003735",
+      "name": "Mesin Cuci Otomatis 8Kg",
+      "model": "FQW-850BF",
+      "slug": "mesin-cuci-otomatis-8kg-fqw-850bf",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Pillow Drum, Anti-Bacterial Treatment",
+      "description": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Pillow Drum, Anti-Bacterial Treatment",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796528989537-1000171247.webp",
+      "galleryImages": [
+        "/images/products/1796528989537-1000171247.webp",
+        "/images/products/1796528992720-1000171248.webp",
+        "/images/products/1796528996088-1000171249.webp",
+        "/images/products/1796528998704-1000171250.webp"
+      ],
+      "highlights": [
+        "Garansi Inverter Motor Seumur Hidup",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "8Kg"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "59,5cm*49,5cm*85cm"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Jade Silver"
+        },
+        {
+          "label": "RPM",
+          "value": "1200"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "150 (Wash) 600 (Spin)  1800 (Wash+Heating)"
+        }
+      ],
+      "reasons": [
+        "Tabung Ekstra Luas 525 Drum untuk Cucian Lebih Bersih & Bebas Kusut: Diameter drum luas 525 mm pada desain bodi yang tetap ramping memudahkan Anda memasukkan serta mengeluarkan pakaian dalam jumlah banyak sekaligus, memberikan ruang gerak lebih lega agar pakaian tidak saling terlilit, minim kusut, dan lebih mudah disetrika.",
+        "Perlindungan Higienis Berlapis dengan Steam Wash, ABT & Dual Spray: Teknologi uap panas Steam efektif membasmi hingga 99,9% bakteri, alergen, dan tungau (ideal untuk bayi, ibu hamil, dan penderita alergi), dipadukan Anti-Bacteria Treatment (ABT) teruji VDE yang menghambat 99,99% kuman pada laci deterjen maupun gasket pintu serta Dual Spray yang otomatis menyemprotkan air untuk membersihkan sisa busa dan kotoran di pintu setiap akhir pencucian.",
+        "Segarkan Pakaian Tanpa Dicuci dengan Fitur Refresh: Uap air hangat bersuhu 60–65°C yang diikuti embusan udara dingin menembus serat kain untuk menghilangkan bau tidak sedap, menyapu kotoran ringan, serta meminimalkan kerutan pada pakaian maupun boneka dalam waktu singkat 15–30 menit.",
+        "Performa Senyap Eco Inverter BLDC dengan Garansi Motor Seumur Hidup: Motor Inverter BLDC beroperasi lebih halus, hemat energi, dan tahan lama dengan perlindungan garansi resmi inverter motor seumur hidup serta garansi sparepart dan jasa 1 tahun untuk ketenangan pemakaian jangka panjang."
+      ]
+    },
+    {
       "id": "prod-1796528288036",
       "name": "Mesin Cuci Otomatis 8.5Kg",
       "model": "FQW-850900QD",
