@@ -1463,7 +1463,8 @@
       ],
       "price": "16xxxxxx",
       "monthlyInstallment": 300000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 2
     },
     {
       "id": "prod-1796398081060",
