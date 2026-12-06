@@ -81,7 +81,7 @@
       "price": "7xxxxxx",
       "monthlyInstallment": 691500,
       "installmentTenor": 12,
-      "featuredOrder": 4
+      "featuredOrder": 6
     },
     {
       "id": "prod-1796529003735",
@@ -1174,7 +1174,7 @@
       "shortInfo": "Air Conditioner Inverter dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion",
       "description": "Air Conditioner Inverter dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796462552866-1000170754.webp",
       "galleryImages": [
         "/images/products/1796462552866-1000170754.webp",
@@ -1336,7 +1336,7 @@
       "shortInfo": "Kulkas dengan fitur HCS Humidity Zone, Minimize Bacteria & Odors, Color Display, Magic Zone 3 Temp. Settings, Day Light LED Panel, Twin Inverter Energy Saving",
       "description": "Kulkas dengan fitur HCS Humidity Zone, Minimize Bacteria & Odors, Color Display, Magic Zone 3 Temp. Settings, Day Light LED Panel, Twin Inverter Energy Saving",
       "badge": "Ready",
-      "featured": false,
+      "featured": true,
       "imageUrl": "/images/products/1796456395680-1000170697.webp",
       "galleryImages": [
         "/images/products/1796456395680-1000170697.webp",
@@ -1382,7 +1382,8 @@
       ],
       "price": "10xxxxxx",
       "monthlyInstallment": 1030000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 3
     },
     {
       "id": "prod-1796412186351",
@@ -1393,7 +1394,7 @@
       "shortInfo": "Kulkas Multidoor 406L dengan fitur Magic Zone, Flexible Storage, 360° Cooling, Deo Fresh, Twin Inverter",
       "description": "Kulkas Multidoor 406L dengan fitur Magic Zone, Flexible Storage, 360° Cooling, Deo Fresh, Twin Inverter",
       "badge": "Ready",
-      "featured": false,
+      "featured": true,
       "imageUrl": "/images/products/1796412276086-1000170545.webp",
       "galleryImages": [
         "/images/products/1796412276086-1000170545.webp",
@@ -1437,7 +1438,8 @@
         "Desain Pintu Kaca Hitam Ramping dengan Panel Sentuh: Tampil mewah dengan material pintu kaca hitam elegan dan Integrated Handle yang ergonomis, dilengkapi layar Digital Touch Screen di bagian luar pintu untuk mengatur suhu praktis tanpa perlu membuka kulkas.",
         "Super Hemat Listrik 33 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menjaga suhu tetap konstan dengan suara senyap dan konsumsi daya sangat irit hanya 33 Watt serta pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "price": "9xxxxxx"
+      "price": "9xxxxxx",
+      "featuredOrder": 5
     },
     {
       "id": "prod-1796398766618",
@@ -2144,7 +2146,7 @@
       "shortInfo": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
       "description": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796105241607-1000033600.png",
       "galleryImages": [
         "/images/products/1796105241607-1000033600.png",
@@ -2244,7 +2246,7 @@
       "price": "11xxxxxx",
       "monthlyInstallment": 1135000,
       "installmentTenor": 12,
-      "featuredOrder": 3
+      "featuredOrder": 4
     },
     {
       "id": "prod-1796050446114",
