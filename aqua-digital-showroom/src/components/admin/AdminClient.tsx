@@ -130,9 +130,9 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
         const r = reasonsText.split('\n').map((x) => x.trim()).filter(Boolean);
         return r.length > 0 ? r : undefined;
       })(),
-      price: (() => { const n = Number(priceText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
-      originalPrice: (() => { const n = Number(originalPriceText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
-      monthlyInstallment: (() => { const n = Number(monthlyInstallmentText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
+      price: (() => { const c = priceText.trim().replace(/^rp\s*/i, '').replace(/[.\s]/g, ''); if (!c) return undefined; if (/^\d+$/.test(c)) return Number(c) > 0 ? Number(c) : undefined; if (/^[\dxX]+$/.test(c) && /[1-9]/.test(c)) return c.toLowerCase(); return undefined; })(),
+      originalPrice: (() => { const c = originalPriceText.trim().replace(/^rp\s*/i, '').replace(/[.\s]/g, ''); if (!c) return undefined; if (/^\d+$/.test(c)) return Number(c) > 0 ? Number(c) : undefined; if (/^[\dxX]+$/.test(c) && /[1-9]/.test(c)) return c.toLowerCase(); return undefined; })(),
+      monthlyInstallment: (() => { const c = monthlyInstallmentText.trim().replace(/^rp\s*/i, '').replace(/[.\s]/g, ''); if (!c) return undefined; if (/^\d+$/.test(c)) return Number(c) > 0 ? Number(c) : undefined; if (/^[\dxX]+$/.test(c) && /[1-9]/.test(c)) return c.toLowerCase(); return undefined; })(),
       installmentTenor: (() => { const n = Number(installmentTenorText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
       financingNote: financingNote.trim() || undefined,
     };
@@ -290,15 +290,15 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
             <div className="grid grid-cols-2 gap-2">
               <input
                 type="text"
-                inputMode="numeric"
+                inputMode="text"
                 value={priceText}
                 onChange={(e) => setPriceText(e.target.value)}
-                placeholder="Estimasi Harga (misal: 3500000)"
+                placeholder="Harga (3500000 / 35xxxxx)"
                 className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-xs"
               />
               <input
                 type="text"
-                inputMode="numeric"
+                inputMode="text"
                 value={originalPriceText}
                 onChange={(e) => setOriginalPriceText(e.target.value)}
                 placeholder="Harga Coret (opsional)"
@@ -308,7 +308,7 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
             <div className="grid grid-cols-2 gap-2">
               <input
                 type="text"
-                inputMode="numeric"
+                inputMode="text"
                 value={monthlyInstallmentText}
                 onChange={(e) => setMonthlyInstallmentText(e.target.value)}
                 placeholder="Cicilan/bln (misal: 350000)"

@@ -13,7 +13,7 @@ import { ProductItem, PromoItem } from '@/types/showroom';
 import {
   buildWhatsAppHref,
   DEFAULT_SALES_WHATSAPP,
-  formatRupiah,
+  formatRupiah, getNumericPrice, hasDisplayPrice,
 } from '@/lib/showroomConfig';
 import {
   LOCALIZED_CATEGORIES,
@@ -182,9 +182,9 @@ export function HomepagePreview({ cmsData }: { cmsData?: Record<string, unknown>
             >
               {FEATURED_PRODUCTS.map((item) => {
                 const imgSrc = item.imageUrl || item.galleryImages?.[0];
-                const hasPrice = typeof item.price === 'number' && item.price > 0;
+                const hasPrice = hasDisplayPrice(item.price);
                 const hasInstallment =
-                  typeof item.monthlyInstallment === 'number' && item.monthlyInstallment > 0;
+                  hasDisplayPrice(item.monthlyInstallment);
                 const displayCat = normalizeCategoryLabel(item.categoryName);
 
                 return (
@@ -226,11 +226,11 @@ export function HomepagePreview({ cmsData }: { cmsData?: Record<string, unknown>
                           {hasPrice ? (
                             <div className="space-y-1">
                               <p className="text-xs font-bold text-neutral-950 sm:text-sm">
-                                Estimasi {formatRupiah(item.price as number)}
+                                Estimasi {formatRupiah(item.price !)}
                               </p>
                               {hasInstallment && (
                                 <span className="inline-block rounded border border-emerald-200 bg-emerald-50 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-700 sm:text-[11px]">
-                                  Cicilan &plusmn;{formatRupiah(item.monthlyInstallment as number)}/bln
+                                  Cicilan &plusmn;{formatRupiah(item.monthlyInstallment !)}/bln
                                 </span>
                               )}
                             </div>

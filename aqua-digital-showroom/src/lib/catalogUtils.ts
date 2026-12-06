@@ -1,3 +1,4 @@
+import { getNumericPrice } from './showroomConfig';
 import { ProductItem } from '@/types/showroom';
 
 export type LocalizedCategoryName =
@@ -72,12 +73,12 @@ export function sortCatalogProducts(items: ProductItem[], mode: CatalogSortMode)
     return list.sort((a, b) => (/ready/i.test(a.badge || '') ? 0 : isReadyStockProduct(a) ? 1 : 2) - (/ready/i.test(b.badge || '') ? 0 : isReadyStockProduct(b) ? 1 : 2));
   }
   if (mode === 'price-asc') {
-    return list.sort((a, b) => (typeof a.price === 'number' && a.price > 0 ? a.price : Infinity) - (typeof b.price === 'number' && b.price > 0 ? b.price : Infinity));
+    return list.sort((a, b) => (getNumericPrice(a.price) || Infinity) - (getNumericPrice(b.price) || Infinity));
   }
   if (mode === 'price-desc') {
     return list.sort((a, b) => {
-      const ap = typeof a.price === 'number' && a.price > 0 ? a.price : -1;
-      const bp = typeof b.price === 'number' && b.price > 0 ? b.price : -1;
+      const ap = getNumericPrice(a.price) || -1;
+    const bp = getNumericPrice(b.price) || -1;
       if (ap === -1 && bp === -1) return 0;
       if (ap === -1) return 1;
       if (bp === -1) return -1;

@@ -51,9 +51,9 @@ export interface ProductItem {
   categoryName: string;
   shortInfo: string;
   description: string;
-  price?: number;
-  originalPrice?: number;
-  monthlyInstallment?: number;
+  price?: number | string;
+  originalPrice?: number | string;
+  monthlyInstallment?: number | string;
   installmentTenor?: number;
   financingNote?: string;
   badge?: string;

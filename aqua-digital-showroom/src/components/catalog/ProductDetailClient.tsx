@@ -6,7 +6,7 @@ import { STORE_SETTINGS } from '@/data/homepageData';
 import {
   buildProductWhatsAppMessage,
   DEFAULT_SALES_WHATSAPP,
-  formatRupiah,
+  formatRupiah, getNumericPrice, hasDisplayPrice,
   STORE_GOOGLE_MAPS_URL,
 } from '@/lib/showroomConfig';
 import { normalizeCategoryLabel } from '@/lib/catalogUtils';
@@ -156,9 +156,9 @@ export function ProductDetailClient({ product, relatedProducts }: Props) {
       ? [product.imageUrl]
       : [];
   const [activeIdx, setActiveIdx] = useState(0);
-  const hasPrice = typeof product.price === 'number' && product.price > 0;
+  const hasPrice = hasDisplayPrice(product.price);
   const hasInstallment =
-    typeof product.monthlyInstallment === 'number' && product.monthlyInstallment > 0;
+    hasDisplayPrice(product.monthlyInstallment);
   const tenor = product.installmentTenor || 12;
   const financingNote =
     product.financingNote?.trim() ||
@@ -270,12 +270,11 @@ export function ProductDetailClient({ product, relatedProducts }: Props) {
                   {hasPrice ? (
                     <div className="mt-1.5 flex flex-wrap items-baseline gap-2.5">
                       <span className="text-2xl font-bold text-[#111111]">
-                        Estimasi {formatRupiah(product.price as number)}
+                        Estimasi {formatRupiah(product.price!)}
                       </span>
-                      {typeof product.originalPrice === 'number' &&
-                        product.originalPrice > (product.price as number) && (
+                      {hasDisplayPrice(product.originalPrice) && getNumericPrice(product.originalPrice) > getNumericPrice(product.price) && (
                           <span className="text-xs text-[#6B6B6B] line-through">
-                            {formatRupiah(product.originalPrice)}
+                            {formatRupiah(product.originalPrice!)}
                           </span>
                         )}
                     </div>
@@ -287,7 +286,7 @@ export function ProductDetailClient({ product, relatedProducts }: Props) {
                   {hasInstallment && (
                     <div className="mt-2 inline-flex flex-wrap items-center gap-1.5 rounded-[6px] border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800">
                       <span>
-                        Estimasi Cicilan &plusmn;{formatRupiah(product.monthlyInstallment as number)}/bln
+                        Estimasi Cicilan &plusmn;{formatRupiah(product.monthlyInstallment!)}/bln
                       </span>
                       <span>&bull; Tenor {tenor} Bulan</span>
                     </div>
