@@ -1,5 +1,5 @@
 'use client';
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { SHOWROOM_PRODUCTS, STORE_SETTINGS } from '@/data/homepageData';
 import { ProductItem } from '@/types/showroom';
@@ -32,16 +32,25 @@ export function CatalogClient({
   const initialParam = searchParams.get('kategori');
   const initialCategory = useMemo(() => {
     if (!initialParam) return 'ALL';
-    const normalized = normalizeCategoryLabel(initialParam);
+    const raw = decodeURIComponent(initialParam).trim();
+    if (!raw || raw.toUpperCase() === 'ALL' || raw.toLowerCase() === 'semua') return 'ALL';
+    const normalized = normalizeCategoryLabel(raw);
+    const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     const found = LOCALIZED_CATEGORIES.find(
       (c) =>
+        c.name.toLowerCase() === raw.toLowerCase() ||
         c.name.toLowerCase() === normalized.toLowerCase() ||
-        c.slug.toLowerCase() === initialParam.toLowerCase()
+        c.slug.toLowerCase() === raw.toLowerCase() ||
+        slugify(c.name) === slugify(raw)
     );
-    return found ? found.name : 'ALL';
+    return found ? found.name : normalized;
   }, [initialParam]);
 
   const [selectedCategory, setSelectedCategory] = useState<string>(initialCategory);
+
+  useEffect(() => {
+    setSelectedCategory(initialCategory);
+  }, [initialCategory]);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [sortMode, setSortMode] = useState<CatalogSortMode>('recommended');
 

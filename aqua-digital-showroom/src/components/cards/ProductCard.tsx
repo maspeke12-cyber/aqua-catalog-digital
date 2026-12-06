@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { ProductItem } from '@/types/showroom';
-import { formatRupiah } from '@/lib/showroomConfig';
+import { formatRupiah, getNumericPrice, hasDisplayPrice } from '@/lib/showroomConfig';
 import { normalizeCategoryLabel } from '@/lib/catalogUtils';
 import { Badge } from '@/components/ui/Badge';
 import { SafeImage } from '@/components/ui/SafeImage';
@@ -78,9 +78,30 @@ export function ProductCard({ product, onViewDetail }: ProductCardProps) {
                 )}
               </div>
             ) : (
-              <p className="text-[11px] font-semibold leading-snug text-[#16A34A] sm:text-xs">
-                Cek Harga Promo &amp; Cicilan &bull; Chat WA
-              </p>
+              hasDisplayPrice(product.price) || hasDisplayPrice(product.monthlyInstallment) ? (
+            <div className="space-y-1">
+              {hasDisplayPrice(product.originalPrice) &&
+                getNumericPrice(product.originalPrice) > getNumericPrice(product.price) && (
+                  <p className="text-[10px] text-[#6B6B6B] line-through sm:text-xs">
+                    {formatRupiah(product.originalPrice!)}
+                  </p>
+                )}
+              {hasDisplayPrice(product.price) && (
+                <p className="text-xs font-bold text-neutral-950 sm:text-sm">
+                  Estimasi {formatRupiah(product.price!)}
+                </p>
+              )}
+              {hasDisplayPrice(product.monthlyInstallment) && (
+                <span className="inline-block rounded border border-emerald-200 bg-emerald-50 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-700 sm:text-[11px]">
+                  Cicilan &plusmn;{formatRupiah(product.monthlyInstallment!)}/bln
+                </span>
+              )}
+            </div>
+          ) : (
+            <p className="text-[11px] font-semibold leading-snug text-[#16A34A] sm:text-xs">
+              Cek Harga Promo &amp; Cicilan &bull; Chat WA
+            </p>
+          )
             )}
           </div>
         </div>
