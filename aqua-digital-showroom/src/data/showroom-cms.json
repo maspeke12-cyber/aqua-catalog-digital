@@ -79,9 +79,8 @@
         "Performa Senyap Inverter BLDC Efisien Daya & Garansi Motor 12 Tahun: Motor Eco Inverter BLDC beroperasi lebih halus, awet, dan hemat listrik dengan konsumsi daya terukur (200W saat mencuci, 600W saat pengeringan/spin, dan 1800W saat pencucian dengan pemanas), serta didukung garansi resmi inverter motor 12 tahun dan garansi sparepart serta jasa 1 tahun."
       ],
       "price": "7xxxxxx",
-      "monthlyInstallment": 300000,
-      "installmentTenor": 12,
-      "featuredOrder": 4
+      "monthlyInstallment": 691500,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796529003735",
@@ -1188,9 +1187,8 @@
         "Perlindungan Anti-Korosi dan Garansi Kompresor 10 Tahun: Lapisan pelindung Anti-Corrosion pada komponen utama menjaga keandalan unit di lingkungan ekstrem menggunakan freon R32 ramah lingkungan, dilengkapi garansi resmi kompresor 10 tahun serta sparepart, jasa, dan freon 5 tahun."
       ],
       "price": "4xxxxxx",
-      "monthlyInstallment": 300000,
-      "installmentTenor": 12,
-      "featuredOrder": 5
+      "monthlyInstallment": 378000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796461669508",
@@ -1352,7 +1350,10 @@
         "Sterilisasi Bakteri ABT Pro dan Sirkulasi Udara 360°: Teknologi ABT Pro dengan ion superoksida membasmi hingga 99,99% bakteri dan menetralkan bau tak sedap, didukung sistem 360° Cooling yang meratakan udara dingin ke seluruh sudut kabin serta panel lampu lebar Day Light LED.",
         "Desain Piano Black Mewah dengan Panel Sentuh Berwarna: Pintu kaca hitam anti-gores bergaya elegan dilengkapi layar sentuh Color Display yang responsif, rak fleksibel yang mudah diatur, 95° Anti-tipping Bottle Holder pencegah botol jatuh, serta Double Ice Maker yang praktis dilepas-pasang.",
         "Kapasitas Jumbo 522L Hemat Daya 55W dan Garansi 20 Tahun: Ruang penyimpanan ekstra luas 522L (freezer 147L, ditenagai Twin Inverter yang beroperasi senyap pada 38dB dengan konsumsi daya hanya 55 Watt, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
-      ]
+      ],
+      "price": "10xxxxxx",
+      "monthlyInstallment": 1030000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796412186351",
@@ -1462,9 +1463,8 @@
         "Hemat Daya 56 Watt Senyap dan Garansi 20 Tahun: Teknologi Twin Inverter menjaga suhu tetap stabil dengan suara operasi halus hanya 38dB serta pencahayaan Day Light LED Panel yang terang, dilengkapi garansi resmi kompresor 20 tahun dan sparepart 1 tahun."
       ],
       "price": "16xxxxxx",
-      "monthlyInstallment": 300000,
-      "installmentTenor": 12,
-      "featuredOrder": 2
+      "monthlyInstallment": 1560000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796398081060",
@@ -2141,7 +2141,8 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "price": "3xxxxxx",
-      "featuredOrder": 6
+      "monthlyInstallment": 283000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796097881552",
@@ -2197,9 +2198,8 @@
         "Super Hemat Listrik 40 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menstabilkan suplai tegangan sekaligus menghemat daya hingga hanya 40 Watt dengan pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
       ],
       "price": "11xxxxxx",
-      "monthlyInstallment": 300000,
-      "installmentTenor": 12,
-      "featuredOrder": 3
+      "monthlyInstallment": 1135000,
+      "installmentTenor": 12
     },
     {
       "id": "prod-1796050446114",
@@ -2665,9 +2665,8 @@
         "Super Hemat Daya 42 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menjaga suhu tetap konstan dengan suara senyap dan konsumsi listrik sangat irit di 42 Watt, dilengkapi jaminan garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
       ],
       "price": "17xxxxxx",
-      "monthlyInstallment": 300000,
-      "installmentTenor": 12,
-      "featuredOrder": 1
+      "monthlyInstallment": 1606500,
+      "installmentTenor": 12
     }
   ],
   "promos": [
