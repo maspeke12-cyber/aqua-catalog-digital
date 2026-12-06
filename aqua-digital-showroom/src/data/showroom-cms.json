@@ -29,6 +29,55 @@
   },
   "products": [
     {
+      "id": "prod-1796528288036",
+      "name": "Mesin Cuci Otomatis 8.5Kg",
+      "model": "FQW-850900QD",
+      "slug": "mesin-cuci-otomatis-8-5kg-fqw-850900qd",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin Cuci Front Load dengan fitur Smart Dual Spray, Steam, ABT Treatment, Pillow Drum, Baby Care",
+      "description": "Mesin Cuci Front Load dengan fitur Smart Dual Spray, Steam, ABT Treatment, Pillow Drum, Baby Care",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796528281946-1000171232.webp",
+      "galleryImages": [
+        "/images/products/1796528281946-1000171232.webp",
+        "/images/products/1796528284459-1000171233.webp",
+        "/images/products/1796528287144-1000171234.webp"
+      ],
+      "highlights": [
+        "Garansi Inverter Motor Seumur Hidup",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "8.5Kg"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "68,5cm*60cm*89,2cm"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Jade Silver"
+        },
+        {
+          "label": "RPM",
+          "value": "1200"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "150 (Wash) 400 (Spin)  1750 (Max)"
+        }
+      ],
+      "reasons": [
+        "Perlindungan Higienis Maksimal dengan Steam Wash, ABT & Smart Dual Spray: Teknologi uap panas Steam efektif membasmi hingga 99,9% bakteri, alergen, dan tungau, dipadukan Anti-Bacteria Treatment (ABT) teruji VDE yang menghambat 99,99% kuman pada laci deterjen serta gasket pintu dan Smart Dual Spray yang otomatis membilas sisa busa serta kotoran di pintu setiap akhir pencucian.",
+        "Perawatan Lembut untuk Pakaian & Kulit Sensitif dengan Pillow Drum dan Baby Care: Desain Pillow Drum dengan 560 tonjolan bantal dan 720 lubang mikro berdiameter 2,2 mm mengurangi gesekan agar serat kain tetap awet seperti baru, sementara program khusus Baby Care memberikan pencucian ekstra bersih dan higienis untuk meminimalkan risiko iritasi akibat residu deterjen pada pakaian bayi.",
+        "Kapasitas 8,5 Kg Efisien Daya dengan Desain Kokoh Dark Jade Silver: Mampu menampung cucian harian keluarga hingga 8,5 kg dengan putaran peras cepat 1200 RPM serta konsumsi daya efisien 150W saat mencuci dan 450W saat mengeringkan, dibalut bodi baja warna Dark Jade Silver yang elegan dan pintu kaca berlapis ganda (Double Layer Glass Door).",
+        "Garansi Seumur Hidup Inverter Motor & Garansi Resmi 1 Tahun: Didukung motor inverter yang senyap, hemat energi, dan tahan lama dengan perlindungan garansi motor seumur hidup serta garansi sparepart dan jasa 1 tahun untuk ketenangan pemakaian jangka panjang."
+      ]
+    },
+    {
       "id": "prod-1796527564470",
       "name": "Mesin Cuci Otomatis 7Kg",
       "model": "FQW-700829QD",
