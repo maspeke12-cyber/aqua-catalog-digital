@@ -80,7 +80,8 @@
       ],
       "price": "7xxxxxx",
       "monthlyInstallment": 691500,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 4
     },
     {
       "id": "prod-1796529003735",
@@ -1188,7 +1189,8 @@
       ],
       "price": "4xxxxxx",
       "monthlyInstallment": 378000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 5
     },
     {
       "id": "prod-1796461669508",
@@ -1464,7 +1466,8 @@
       ],
       "price": "16xxxxxx",
       "monthlyInstallment": 1560000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 2
     },
     {
       "id": "prod-1796398081060",
@@ -2142,7 +2145,8 @@
       ],
       "price": "3xxxxxx",
       "monthlyInstallment": 283000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 6
     },
     {
       "id": "prod-1796097881552",
@@ -2199,7 +2203,8 @@
       ],
       "price": "11xxxxxx",
       "monthlyInstallment": 1135000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 3
     },
     {
       "id": "prod-1796050446114",
@@ -2666,7 +2671,8 @@
       ],
       "price": "17xxxxxx",
       "monthlyInstallment": 1606500,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 1
     }
   ],
   "promos": [
