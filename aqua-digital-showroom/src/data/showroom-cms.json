@@ -17,7 +17,8 @@
         "label": "Cleo Superstore"
       }
     ],
-    "consultationBannerUrl": "/images/banners/1795547444283-1000166323.png"
+    "consultationBannerUrl": "/images/banners/1795547444283-1000166323.png",
+    "featuredColumns": 4
   },
   "hero": {
     "eyebrow": "CLEO ELECTRONICS by TIARA • JL. DEWI SARTIKA NO.66-72, KOTA PALU",
