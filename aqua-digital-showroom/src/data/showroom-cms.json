@@ -29,6 +29,51 @@
   },
   "products": [
     {
+      "id": "prod-1796526095892",
+      "name": "Mesin Cuci Otomatis 15Kg",
+      "model": "AQW-1570DR",
+      "slug": "mesin-cuci-otomatis-15kg-aqw-1570dr",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin Cuci Front Load dengan fitur Rear Control, Direct Motion Motor, Turbox, I•Wash, Tempered Glass Lid,  Soft Closing Door, Pillow Drum, Low Water Pressure, Water Reserve",
+      "description": "Mesin Cuci Front Load dengan fitur Rear Control, Direct Motion Motor, Turbox, I•Wash, Tempered Glass Lid,  Soft Closing Door, Pillow Drum, Low Water Pressure, Water Reserve",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796526264918-1000171206.webp",
+      "galleryImages": [
+        "/images/products/1796526264918-1000171206.webp",
+        "/images/products/1796526267479-1000171207.webp",
+        "/images/products/1796526269908-1000171208.webp"
+      ],
+      "highlights": [
+        "Garansi Motor Seumur Hidup",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "15Kg"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "63cm*58cm*102cm"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Silver"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "500 (Wash) 350 (Spin)"
+        }
+      ],
+      "reasons": [
+        "Kapasitas Ekstra Besar 15 Kg dengan Direct Motion Motor & Pillow Drum: Ideal untuk mencuci pakaian keluarga dalam jumlah banyak sekaligus (daya cuci 500W dan pengering 350W), didukung Direct Motion Motor tanpa sabuk yang terpasang langsung pada drum agar pencucian lebih senyap, minim getaran, dan tahan lama serta Pillow Drum (560 tonjolan bantal dan 720 lubang mikro) yang merawat serat kain tetap lembut.",
+        "Perawatan Lengkap Batik & Hijab dengan Fuzzy Logic dan Program I-Wash: Teknologi Fuzzy Logic menimbang berat pakaian secara otomatis untuk menyesuaikan ketinggian air dan waktu pencucian paling efisien, dilengkapi program khusus Hijab Mode, Batik Care, Quick Wash, Dynamic Soak Function, serta fitur pintar I-Wash yang menyimpan pengaturan siklus cuci favorit Anda.",
+        "Panel Rear Control Ergonomis, Tutup Tempered Glass Soft Closing & Turbox: Panel kontrol di bagian belakang memudahkan pengoperasian tanpa membungkuk sekaligus terlindung dari percikan air, dipadukan tutup kaca Tempered Glass kokoh berteknologi Soft Closing Door yang menutup perlahan serta dispenser 3-in-1 Turbox dengan Bubble Booster untuk melarutkan deterjen cair maupun bubuk tanpa residu.",
+        "Hemat Air dengan Water Reserve & Tetap Lancar di Tekanan Air Rendah: Fitur Water Reserve menyimpan air bilasan akhir secara otomatis agar dapat dimanfaatkan kembali untuk mengepel lantai, mencuci toilet, atau cucian berikutnya, didukung Air Dry Spin Lid untuk mempercepat pengeringan dan teknologi Low Water Pressure yang tetap optimal hingga tekanan air 0,01 Mpa."
+      ]
+    },
+    {
       "id": "prod-1796525131088",
       "name": "Mesin Cuci Otomatis 9Kg",
       "model": "AQW-960DR",
