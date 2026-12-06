@@ -1131,7 +1131,7 @@
       "name": "Air Conditioner Inverter 1/2 PK",
       "model": "AQA-KCR5VQCL",
       "slug": "air-conditioner-inverter-1-2-pk-aqa-kcr5vqcl",
-      "categoryName": "Air Conditioner",
+      "categoryName": "AC",
       "shortInfo": "Air Conditioner Inverter dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion",
       "description": "Air Conditioner Inverter dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion",
       "badge": "Ready",
@@ -1175,7 +1175,7 @@
         "Tangguh di Tegangan Tidak Stabil 130V–264V dengan Hyper PCB: Dilengkapi modul Hyper PCB dan fitur Wide Voltage yang membuat AC tetap beroperasi optimal meski tegangan listrik naik turun, serta terlindungi dari serangga, cairan, dan kelembapan.",
         "Perlindungan Anti-Korosi dan Garansi Kompresor 10 Tahun: Lapisan pelindung Anti-Corrosion pada komponen utama menjaga keandalan unit di lingkungan ekstrem menggunakan freon R32 ramah lingkungan, dilengkapi garansi resmi kompresor 10 tahun serta sparepart, jasa, dan freon 5 tahun."
       ],
-      "featuredOrder": 4
+      "price": "5xxxxxx"
     },
     {
       "id": "prod-1796461669508",
@@ -2078,10 +2078,11 @@
       "name": "Air Conditioner Standar 1/2 PK",
       "model": "AQA-KCR05FQAL3S",
       "slug": "air-conditioner-standar-1-2-pk-aqa-kcr05fqal3s",
-      "categoryName": "Air Conditioner",
+      "categoryName": "AC",
       "shortInfo": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
       "description": "AC dengan fitur Turbo Mode, Power Saver, Wide Voltage, Anti-Corrosion, Black Fin, dan Triple Airflow",
       "badge": "Ready",
+      "featured": true,
       "imageUrl": "/images/products/1796105241607-1000033600.png",
       "galleryImages": [
         "/images/products/1796105241607-1000033600.png",
@@ -2121,8 +2122,7 @@
         "Perlindungan Ganda Black Fin dan Anti-Korosi: Dilengkapi lapisan Anti-Corrosion serta Black Fin yang 40 kali lebih tahan lama terhadap karat dan paparan sinar UV iklim tropis sehingga usia pakai unit jauh lebih awet.",
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 5
+      "price": "3xxxxxx"
     },
     {
       "id": "prod-1796097881552",
