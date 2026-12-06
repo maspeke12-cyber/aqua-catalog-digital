@@ -29,6 +29,56 @@
   },
   "products": [
     {
+      "id": "prod-1796530067556",
+      "name": "Mesin Cuci Otomatis 10.5Kg",
+      "model": "FQW-1050BF",
+      "slug": "mesin-cuci-otomatis-10-5kg-fqw-1050bf",
+      "categoryName": "Washing Machine",
+      "shortInfo": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Dual Spray, ABT, Steam",
+      "description": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Dual Spray, ABT, Steam",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796530041852-1000171268.webp",
+      "galleryImages": [
+        "/images/products/1796530041852-1000171268.webp",
+        "/images/products/1796530044294-1000171269.webp",
+        "/images/products/1796530056669-1000171267.webp",
+        "/images/products/1796530062850-1000171270.webp"
+      ],
+      "highlights": [
+        "Garansi 12 Tahun Inverter Motor",
+        "Garansi 1 Tahun Spareparts"
+      ],
+      "specifications": [
+        {
+          "label": "Total Net Capacity",
+          "value": "10.5Kg"
+        },
+        {
+          "label": "Dimension (W*D*H)",
+          "value": "59,5cm*58,5cm*85cm"
+        },
+        {
+          "label": "Color",
+          "value": "Dark Jade Silver"
+        },
+        {
+          "label": "RPM",
+          "value": "1400"
+        },
+        {
+          "label": "Power Consumption (Watt)",
+          "value": "200 (Wash) 600 (Spin)  1800 (Wash+Heating)"
+        }
+      ],
+      "reasons": [
+        "Kapasitas Besar 10,5 Kg dengan Tabung Ekstra Luas 525 Drum & Putaran 1400 RPM: Kapasitas cuci besar 10,5 kg dengan diameter drum luas 525 mm pada desain bodi ramping (595 x 585 x 850 mm) memudahkan Anda memasukkan serta mengeluarkan pakaian dalam jumlah banyak sekaligus, memberikan ruang gerak lebih lega agar pakaian tidak saling terlilit, minim kusut, dan mudah disetrika, didukung kecepatan peras tinggi 1400 RPM agar pakaian lebih cepat kering.",
+        "Perlindungan Higienis Berlapis dengan Steam Wash, ABT & Dual Spray: Teknologi uap panas Steam efektif membasmi hingga 99,9% bakteri, alergen, dan tungau (ideal untuk pakaian bayi, ibu hamil, dan penderita alergi), dipadukan Anti-Bacteria Treatment (ABT) teruji VDE yang menghambat 99,99% kuman pada laci deterjen maupun gasket pintu serta Dual Spray yang otomatis menyemprotkan air untuk membersihkan sisa busa dan kotoran di pintu setiap akhir pencucian.",
+        "Segarkan Pakaian Tanpa Dicuci dengan Fitur Refresh: Uap air hangat bersuhu 60–65°C yang diikuti embusan udara dingin menembus serat kain untuk menghilangkan bau tidak sedap, menyapu kotoran ringan, serta meminimalkan kerutan pada pakaian maupun boneka dalam waktu singkat 15–30 menit.",
+        "Performa Senyap Inverter BLDC Efisien Daya & Garansi Motor 12 Tahun: Motor Eco Inverter BLDC beroperasi lebih halus, awet, dan hemat listrik dengan konsumsi daya terukur (200W saat mencuci, 600W saat pengeringan/spin, dan 1800W saat pencucian dengan pemanas), serta didukung garansi resmi inverter motor 12 tahun dan garansi sparepart serta jasa 1 tahun."
+      ]
+    },
+    {
       "id": "prod-1796529003735",
       "name": "Mesin Cuci Otomatis 8Kg",
       "model": "FQW-850BF",
