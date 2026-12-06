@@ -30,6 +30,92 @@
   },
   "products": [
     {
+      "id": "prod-1796577037485",
+      "name": "TV QLED 43 inch",
+      "model": "AQT-43T60GFX",
+      "slug": "tv-qled-43-inch-aqt-43t60gfx",
+      "categoryName": "TV",
+      "shortInfo": "HDR 10, Total Sonics, Bluetooth 5.1, Google TV",
+      "description": "HDR 10, Total Sonics, Bluetooth 5.1, Google TV",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796577120406-1000171595.webp",
+      "galleryImages": [
+        "/images/products/1796577120406-1000171595.webp",
+        "/images/products/1796577178710-1000171597.webp",
+        "/images/products/1796577296559-1000171601.webp",
+        "/images/products/1796577300969-1000171599.webp"
+      ],
+      "highlights": [
+        "Garansi 3 Tahun"
+      ],
+      "specifications": [
+        {
+          "label": "Jenis TV",
+          "value": "Smart TV"
+        },
+        {
+          "label": "Sistem Operasi",
+          "value": "Google TV"
+        },
+        {
+          "label": "Ukuran layar",
+          "value": "43 inci"
+        },
+        {
+          "label": "Resolusi",
+          "value": "Full HD 1920 x 1080 piksel"
+        },
+        {
+          "label": "Jenis layar",
+          "value": "QLED"
+        },
+        {
+          "label": "Teknologi Gambar",
+          "value": "Quantum Dot, HDR"
+        },
+        {
+          "label": "Teknologi Audio",
+          "value": "Dolby Audio"
+        },
+        {
+          "label": "Prosesor",
+          "value": "Prosesor pintar bawaan Google TV"
+        },
+        {
+          "label": "Konektivitas",
+          "value": "Wi-Fi, Bluetooth"
+        },
+        {
+          "label": "Port",
+          "value": "HDMI, USB, AV In, LAN, Optical"
+        },
+        {
+          "label": "Aplikasi Populer",
+          "value": "YouTube, Netflix, Prime Video, Disney+ Hotstar, Google Play Movies & TV"
+        },
+        {
+          "label": "Dimensi & Berat dengan Dudukan Kaki",
+          "value": "956 x 608 x 200 mm, 6,2 kg"
+        },
+        {
+          "label": "Dimensi & Berat Tanpa Dudukan Kaki",
+          "value": "956 x 558 x 86 mm, 6,0 kg"
+        },
+        {
+          "label": "Konsumsi Daya",
+          "value": "75W"
+        }
+      ],
+      "reasons": [
+        "Visual QLED Full HD Lebih Tajam dan Kaya Warna dengan Desain Bezel Less: Panel QLED 43 inci beresolusi Full HD (1920 x 1080 piksel) menghadirkan reproduksi warna lebih cerah, kaya, dan detail pada bingkai tipis Bezel Less sehingga tampilan layar terasa lebih luas dan modern di ruang keluarga maupun kamar tidur.",
+        "Hiburan Lengkap Google TV dengan Google Assistant & Chromecast Built-in: Akses ribuan aplikasi streaming seperti YouTube, Netflix, Prime Video, dan Disney+ Hotstar secara praktis melalui antarmuka Google TV, lengkap dengan kontrol suara Google Assistant serta Chromecast Built-in untuk menampilkan layar smartphone ke TV.",
+        "Audio Jernih Ala Teater dengan Kalibrasi dbx-tv & Dolby Audio: Kombinasi teknologi kalibrasi suara profesional dbx-tv dan Dolby Audio menghasilkan dialog yang lebih jernih, volume seimbang, serta efek suara surround virtual yang lebih imersif tanpa perlu speaker tambahan.",
+        "Tuner Digital DVB-T2 Terintegrasi, Hemat Daya 75W & Garansi Resmi: Siap menangkap siaran TV digital lokal tanpa set-top box tambahan dengan konsumsi daya hemat 75 Watt, serta dilengkapi jaminan garansi resmi panel maupun jasa dan sparepart sesuai ketentuan AQUA Elektronik."
+      ],
+      "price": "4xxxxxx"
+    },
+    {
       "id": "prod-1796530067556",
       "name": "Mesin Cuci Otomatis 10.5Kg",
       "model": "FQW-1050BF",
