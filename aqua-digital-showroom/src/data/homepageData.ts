@@ -40,7 +40,7 @@ export const MAIN_NAVIGATION: NavItem[] = [
   { label: 'Katalog Produk', href: '/produk' },
   { label: 'Promo', href: '/promo' },
   { label: 'Pembiayaan', href: '/pembiayaan' },
-  { label: 'Tentang', href: '/#tentang' },
+  { label: 'Tentang', href: '/tentang' },
   { label: 'Kontak', href: '/#kontak' },
 ];
 
