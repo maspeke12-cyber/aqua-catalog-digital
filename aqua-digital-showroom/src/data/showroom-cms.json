@@ -80,7 +80,8 @@
       ],
       "price": "7xxxxxx",
       "monthlyInstallment": 300000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 3
     },
     {
       "id": "prod-1796529003735",
@@ -1188,7 +1189,8 @@
       ],
       "price": "4xxxxxx",
       "monthlyInstallment": 300000,
-      "installmentTenor": 12
+      "installmentTenor": 12,
+      "featuredOrder": 4
     },
     {
       "id": "prod-1796461669508",
@@ -1459,7 +1461,7 @@
         "Kesegaran Optimal dan Higienis Bebas Bau: Laci HCS Humidity Zone menjaga kelembapan sayur dan buah tetap segar lebih lama, didukung fitur Minimize Bacteria & Odors untuk menekan pertumbuhan bakteri sekaligus mencegah aroma tak sedap bercampur.",
         "Hemat Daya 56 Watt Senyap dan Garansi 20 Tahun: Teknologi Twin Inverter menjaga suhu tetap stabil dengan suara operasi halus hanya 38dB serta pencahayaan Day Light LED Panel yang terang, dilengkapi garansi resmi kompresor 20 tahun dan sparepart 1 tahun."
       ],
-      "featuredOrder": 2
+      "featuredOrder": 1
     },
     {
       "id": "prod-1796398081060",
@@ -2135,7 +2137,8 @@
         "Perlindungan Ganda Black Fin dan Anti-Korosi: Dilengkapi lapisan Anti-Corrosion serta Black Fin yang 40 kali lebih tahan lama terhadap karat dan paparan sinar UV iklim tropis sehingga usia pakai unit jauh lebih awet.",
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
-      "price": "3xxxxxx"
+      "price": "3xxxxxx",
+      "featuredOrder": 5
     },
     {
       "id": "prod-1796097881552",
@@ -2145,8 +2148,8 @@
       "categoryName": "Refrigerator",
       "shortInfo": "Kulkas multidoor dengan fitur Classified Storage, H-Deo, Multi Air Flow, HCS Moist Zone, 3 Temperature Options, dan Energy Saving",
       "description": "Kulkas multidoor dengan fitur Classified Storage, H-Deo, Multi Air Flow, HCS Moist Zone, 3 Temperature Options, dan Energy Saving",
-      "badge": "Cashback 500.000",
-      "featured": false,
+      "badge": "Ready",
+      "featured": true,
       "imageUrl": "/images/products/1796097879955-1000169146.png",
       "galleryImages": [
         "/images/products/1796097879955-1000169146.png",
@@ -2189,7 +2192,11 @@
         "Higienis Bebas Bau dan Pendinginan Merata 360°: Teknologi H-DEO aktif membasmi bakteri serta aroma tak sedap, dipadukan sirkulasi Multi Air Flow yang menyebarkan udara dingin secara merata ke setiap sudut kompartemen.",
         "Desain Pintu Kaca Putih Elegan dengan Kontrol Sentuh: Tampil mewah dengan material pintu kaca putih dan Integrated Handle yang ergonomis, dilengkapi panel Digital Touch Screen di bagian luar pintu untuk mengatur suhu tanpa perlu membuka kulkas serta Flexible Shelves yang mudah diatur.",
         "Super Hemat Listrik 40 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menstabilkan suplai tegangan sekaligus menghemat daya hingga hanya 40 Watt dengan pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
-      ]
+      ],
+      "price": "11xxxxxx",
+      "monthlyInstallment": 300000,
+      "installmentTenor": 12,
+      "featuredOrder": 6
     },
     {
       "id": "prod-1796050446114",
@@ -2609,7 +2616,7 @@
       "categoryName": "Refrigerator",
       "shortInfo": "Kulkas dengan fitur Smart Ice & Water Dispenser, Bigger Capacity, Eliminate Bacteria & Odors, Twin Inverter Energy-saving, HCS, dan Daylight",
       "description": "Kulkas dengan fitur Smart Ice & Water Dispenser, Bigger Capacity, Eliminate Bacteria & Odors, Twin Inverter Energy-saving, HCS, dan Daylight",
-      "badge": "Stock Terbatas",
+      "badge": "Ready",
       "featured": true,
       "imageUrl": "/images/products/1795575889049-1000166498.png",
       "galleryImages": [
@@ -2654,7 +2661,10 @@
         "Kesegaran 2x Lebih Lama dan Higienis Bebas Bau: Laci HCS Humidity Zone menjaga kelembapan sayur dan buah hingga 90%, dipadukan teknologi H-DEO pembasmi bakteri dan bau tak sedap serta Multi Airflow Total No Frost agar pendinginan merata tanpa bunga es.",
         "Super Hemat Daya 42 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menjaga suhu tetap konstan dengan suara senyap dan konsumsi listrik sangat irit di 42 Watt, dilengkapi jaminan garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "featuredOrder": 1
+      "price": "17xxxxxx",
+      "monthlyInstallment": 300000,
+      "installmentTenor": 12,
+      "featuredOrder": 2
     }
   ],
   "promos": [
