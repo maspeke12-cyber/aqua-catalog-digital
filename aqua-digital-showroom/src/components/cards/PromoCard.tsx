@@ -1,7 +1,8 @@
 import React from 'react';
 import { PromoItem } from '@/types/showroom';
+import { DEFAULT_SALES_WHATSAPP } from '@/lib/showroomConfig';
 import { Badge } from '@/components/ui/Badge';
-import { PrimaryButton } from '@/components/ui/PrimaryButton';
+import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
 import { SafeImage } from '@/components/ui/SafeImage';
 
 interface PromoCardProps {
@@ -9,19 +10,21 @@ interface PromoCardProps {
   onSelectPromo?: (promo: PromoItem) => void;
 }
 
-export function PromoCard({ promo, onSelectPromo }: PromoCardProps) {
+export function PromoCard({ promo }: PromoCardProps) {
   return (
     <article className="flex flex-col overflow-hidden rounded-[8px] border border-[#E5E5E5] bg-white">
       <div className="aspect-[16/9] w-full overflow-hidden border-b border-[#E5E5E5] bg-[#F7F7F7]">
-        {promo.posterUrl ? (<SafeImage
-          src={promo.posterUrl}
-          alt={promo.title}
-          slotType="promo-poster"
-          eyebrow={promo.label}
-          label={promo.title}
-          ratioHint="16:9"
-          className="h-full w-full"
-        />) : null}
+        {promo.posterUrl ? (
+          <SafeImage
+            src={promo.posterUrl}
+            alt={promo.title}
+            slotType="promo-poster"
+            eyebrow={promo.label}
+            label={promo.title}
+            ratioHint="16:9"
+            className="h-full w-full"
+          />
+        ) : null}
       </div>
 
       <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
@@ -42,9 +45,13 @@ export function PromoCard({ promo, onSelectPromo }: PromoCardProps) {
         </div>
 
         <div className="mt-6">
-          <PrimaryButton size="md" onClick={() => onSelectPromo?.(promo)}>
-            Lihat Informasi Promo
-          </PrimaryButton>
+          <WhatsAppButton
+            phone={DEFAULT_SALES_WHATSAPP}
+            size="md"
+            fullWidth
+            message={`Halo Kak Ridwan, saya melihat info promo "${promo.title}" di katalog website CLEO ELECTRONICS Palu. Boleh info detail promo dan stok unit yang ikut program ini?`}
+            label="Tanya Promo Ini via WhatsApp"
+          />
         </div>
       </div>
     </article>

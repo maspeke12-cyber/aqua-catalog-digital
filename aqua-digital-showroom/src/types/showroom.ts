@@ -53,6 +53,9 @@ export interface ProductItem {
   description: string;
   price?: number;
   originalPrice?: number;
+  monthlyInstallment?: number;
+  installmentTenor?: number;
+  financingNote?: string;
   badge?: string;
   imageUrl?: string;
   galleryImages?: string[];

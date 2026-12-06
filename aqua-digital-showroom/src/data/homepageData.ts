@@ -8,6 +8,7 @@ import {
   StorePillarItem,
   StoreSettings,
 } from '@/types/showroom';
+import { LOCALIZED_CATEGORIES } from '@/lib/catalogUtils';
 
 export const STORE_SETTINGS: StoreSettings = {
   brandName: 'AQUA Elektronik',
@@ -29,70 +30,33 @@ export const HERO_DATA: HeroBannerData = {
   eyebrow: 'CLEO ELECTRONICS by TIARA • JL. DEWI SARTIKA NO.66-72, KOTA PALU',
   headline: 'Katalog Digital Perangkat Elektronik AQUA untuk Hunian Modern.',
   subheadline:
-    'Jelajahi jajaran televisi, lemari es, mesin cuci, pendingin ruangan, perangkat audio, hingga perlengkapan rumah tangga AQUA Elektronik. Periksa detail produk dan konsultasikan ketersediaan unit langsung dengan tim kami.',
-  bannerImageUrl: "/images/banners/hero-banner.png",
+    'Jelajahi jajaran televisi, kulkas, mesin cuci, AC, audio, hingga perlengkapan rumah tangga AQUA Elektronik dan konsultasikan stok langsung bersama Kak Ridwan.',
+  bannerImageUrl: '/images/banners/hero-banner.png',
   bannerTitle: 'Campaign Banner AQUA Elektronik',
   bannerCaption: 'CLEO ELECTRONICS by TIARA • Palu',
 };
 
 export const MAIN_NAVIGATION: NavItem[] = [
-  { label: "Katalog Produk", href: "/produk" },
-  { label: "Promo", href: "/promo" },
-  { label: "Pembiayaan", href: "/pembiayaan" },
-  { label: "Tentang", href: "/#tentang" },
-  { label: "Kontak", href: "/#kontak" },
+  { label: 'Katalog Produk', href: '/produk' },
+  { label: 'Promo', href: '/promo' },
+  { label: 'Pembiayaan', href: '/pembiayaan' },
+  { label: 'Tentang', href: '/#tentang' },
+  { label: 'Kontak', href: '/#kontak' },
 ];
 
-export const SHOWROOM_CATEGORIES: CategoryItem[] = [
-  {
-    id: 'cat-tv',
-    name: 'TV',
-    slug: 'tv',
-    description: 'Televisi layar jernih berbagai ukuran untuk ruang keluarga.',
-  },
-  {
-    id: 'cat-ref',
-    name: 'Refrigerator',
-    slug: 'refrigerator',
-    description: 'Lemari es satu pintu, dua pintu, hingga multi door.',
-  },
-  {
-    id: 'cat-wm',
-    name: 'Washing Machine',
-    slug: 'washing-machine',
-    description: 'Mesin cuci front loading dan top loading harian.',
-  },
-  {
-    id: 'cat-ac',
-    name: 'Air Conditioner',
-    slug: 'air-conditioner',
-    description: 'Pendingin ruangan standar dan inverter hemat daya.',
-  },
-  {
-    id: 'cat-audio',
-    name: 'Audio',
-    slug: 'audio',
-    description: 'Perangkat tata suara untuk hiburan di dalam rumah.',
-  },
-  {
-    id: 'cat-small',
-    name: 'Small Appliances',
-    slug: 'small-appliances',
-    description: 'Peralatan elektronik ringkas penunjang aktivitas rumah.',
-  },
-  {
-    id: 'cat-cold-chain',
-    name: 'Cold Chain',
-    slug: 'cold-chain',
-    description: 'Chest freezer dan showcase pendingin berkapasitas besar untuk kebutuhan usaha.',
-  },
-];
+export const SHOWROOM_CATEGORIES: CategoryItem[] = LOCALIZED_CATEGORIES.map((c) => ({
+  id: c.id,
+  name: c.name,
+  slug: c.slug,
+  description: c.description,
+}));
 
 export const SHOWROOM_PRODUCTS: ProductItem[] = [];
 
 export const SHOWROOM_PROMOS: PromoItem[] = [
   {
-    id: 'promo-1', posterUrl: '/images/promos/promo-1.jpg',
+    id: 'promo-1',
+    posterUrl: '/images/promos/promo-1.jpg',
     title: 'Informasi Penawaran Produk Pilihan AQUA Elektronik',
     label: 'Program Showroom',
     period: 'Periode: Mengikuti jadwal program resmi toko',
@@ -100,7 +64,8 @@ export const SHOWROOM_PROMOS: PromoItem[] = [
       'Dapatkan informasi ketersediaan unit, hadiah langsung, maupun program cashback resmi yang sedang berlangsung di gerai CLEO ELECTRONICS by TIARA, Jl. Dewi Sartika No.66-72, Kota Palu.',
   },
   {
-    id: 'promo-2', posterUrl: '/images/promos/promo-2.jpg',
+    id: 'promo-2',
+    posterUrl: '/images/promos/promo-2.jpg',
     title: 'Konsultasi Kebutuhan Perangkat Elektronik Rumah Tangga',
     label: 'Layanan Pelanggan',
     period: 'Tersedia setiap hari di Jl. Dewi Sartika No.66-72, Kota Palu',

@@ -1,5 +1,6 @@
 import React from 'react';
 import { MAIN_NAVIGATION, STORE_INFO } from '@/data/previewData';
+import { DEFAULT_SALES_WHATSAPP, STORE_GOOGLE_MAPS_URL } from '@/lib/showroomConfig';
 import { Container } from '@/components/ui/Container';
 import { BrandLogo } from '@/components/ui/BrandLogo';
 import { CopyrightYear } from '@/components/ui/CopyrightYear';
@@ -8,7 +9,7 @@ import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
 export function Footer() {
   return (
     <footer id="kontak" className="mt-auto bg-[#111111] text-white">
-      <Container className="py-12 md:py-16">
+      <Container className="pt-12 pb-24 md:pt-16 md:pb-20">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <BrandLogo logoUrl={STORE_INFO.brandLogoUrl} variant="dark" />
@@ -19,17 +20,26 @@ export function Footer() {
             <p className="mt-2 max-w-md text-sm leading-relaxed text-white/75">
               {STORE_INFO.address}
             </p>
-            <p className="mt-2 text-xs text-white/60">
+            <p className="mt-1.5 text-xs text-white/60">
               Jam Operasional: {STORE_INFO.operationalHours}
             </p>
+            <a
+              href={STORE_GOOGLE_MAPS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-sky-400 hover:underline"
+            >
+              <span>Buka Lokasi Gerai di Google Maps</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
 
             <div className="mt-6">
               <WhatsAppButton
-                phone={STORE_INFO.whatsappNumber}
-                label="Hubungi Sales AQUA"
+                phone={DEFAULT_SALES_WHATSAPP}
+                label="Hubungi Sales AQUA (Kak Ridwan)"
               />
               <p className="mt-2 text-xs text-white/60">
-                WhatsApp Resmi: {STORE_INFO.whatsappDisplay}
+                WhatsApp Resmi Sales AQUA: {STORE_INFO.whatsappDisplay}
               </p>
             </div>
           </div>
