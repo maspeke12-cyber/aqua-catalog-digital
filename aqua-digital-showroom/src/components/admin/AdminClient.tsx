@@ -54,6 +54,11 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
   const [shortInfo, setShortInfo] = useState('');
   const [highlightsText, setHighlightsText] = useState('');
   const [reasonsText, setReasonsText] = useState('');
+  const [priceText, setPriceText] = useState('');
+  const [originalPriceText, setOriginalPriceText] = useState('');
+  const [monthlyInstallmentText, setMonthlyInstallmentText] = useState('');
+  const [installmentTenorText, setInstallmentTenorText] = useState('');
+  const [financingNote, setFinancingNote] = useState('');
   const [featured, setFeatured] = useState(false);
   const [specsText, setSpecsText] = useState('');
   const [imageUrl, setImageUrl] = useState('');
@@ -73,6 +78,11 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
 
   const resetForm = () => {
     setEditId(null);
+    setPriceText('');
+    setOriginalPriceText('');
+    setMonthlyInstallmentText('');
+    setInstallmentTenorText('');
+    setFinancingNote('');
     setExtraImages(["", "", ""]); setName(''); setModel(''); setBadge('Unit Showroom');
     setShortInfo(''); setHighlightsText(''); setReasonsText('');
     setFeatured(false); setSpecsText(''); setImageUrl(''); setGalleryUrls(['', '', '']);
@@ -86,6 +96,11 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
     setHighlightsText((p.highlights || []).join(', '));
     setReasonsText((p.reasons || []).join('\n'));
     setFeatured(Boolean(p.featured));
+    setPriceText(p.price != null ? String(p.price) : '');
+    setOriginalPriceText(p.originalPrice != null ? String(p.originalPrice) : '');
+    setMonthlyInstallmentText(p.monthlyInstallment != null ? String(p.monthlyInstallment) : '');
+    setInstallmentTenorText(p.installmentTenor != null ? String(p.installmentTenor) : '');
+    setFinancingNote(p.financingNote || '');
     setSpecsText((p.specifications || []).map((s) => `${s.label}: ${s.value}`).join('\n'));
     const existingPhotos = p.galleryImages?.length ? p.galleryImages : p.imageUrl ? [p.imageUrl] : [];
     setImageUrl(existingPhotos[0] || '');
@@ -115,6 +130,11 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
         const r = reasonsText.split('\n').map((x) => x.trim()).filter(Boolean);
         return r.length > 0 ? r : undefined;
       })(),
+      price: (() => { const n = Number(priceText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
+      originalPrice: (() => { const n = Number(originalPriceText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
+      monthlyInstallment: (() => { const n = Number(monthlyInstallmentText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
+      installmentTenor: (() => { const n = Number(installmentTenorText.replace(/[^\d]/g, '')); return n > 0 ? n : undefined; })(),
+      financingNote: financingNote.trim() || undefined,
     };
     setProducts((prev) => (editId ? prev.map((p) => (p.id === editId ? item : p)) : [item, ...prev]));
     resetForm();
@@ -263,6 +283,54 @@ export function AdminClient({ initialData }: { initialData?: { products?: Produc
             className="w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 py-2 text-xs"
           />
         </div>
+          <div className="space-y-2 rounded-[6px] border border-[#E5E5E5] bg-white p-3">
+            <p className="text-xs font-semibold text-[#111111]">
+              Estimasi Harga &amp; Simulasi Cicilan (Opsional)
+            </p>
+            <div className="grid grid-cols-2 gap-2">
+              <input
+                type="text"
+                inputMode="numeric"
+                value={priceText}
+                onChange={(e) => setPriceText(e.target.value)}
+                placeholder="Estimasi Harga (misal: 3500000)"
+                className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-xs"
+              />
+              <input
+                type="text"
+                inputMode="numeric"
+                value={originalPriceText}
+                onChange={(e) => setOriginalPriceText(e.target.value)}
+                placeholder="Harga Coret (opsional)"
+                className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-xs"
+              />
+            </div>
+            <div className="grid grid-cols-2 gap-2">
+              <input
+                type="text"
+                inputMode="numeric"
+                value={monthlyInstallmentText}
+                onChange={(e) => setMonthlyInstallmentText(e.target.value)}
+                placeholder="Cicilan/bln (misal: 350000)"
+                className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-xs"
+              />
+              <input
+                type="text"
+                inputMode="numeric"
+                value={installmentTenorText}
+                onChange={(e) => setInstallmentTenorText(e.target.value)}
+                placeholder="Tenor bulan (misal: 12)"
+                className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-xs"
+              />
+            </div>
+            <input
+              type="text"
+              value={financingNote}
+              onChange={(e) => setFinancingNote(e.target.value)}
+              placeholder="Catatan cicilan (misal: Home Credit, Kredivo, Kredit Plus)"
+              className="min-h-[40px] w-full rounded-[4px] border border-[#E5E5E5] bg-white px-3 text-xs"
+            />
+          </div>
         <label className="flex cursor-pointer items-center gap-2.5 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] px-3 py-2.5 text-xs font-semibold text-[#111111]">
           <input
             type="checkbox"

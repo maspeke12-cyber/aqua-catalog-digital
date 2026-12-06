@@ -26,10 +26,10 @@ export async function POST(req: Request) {
     if (!token) return NextResponse.json({ error: 'GITHUB_TOKEN belum diatur di Vercel / .env.local.' }, { status: 500 });
 
     for (const item of uploads || []) {
-      await upsertGitHubFile(item.repoPath, item.base64Content, `Upload ${item.publicUrl} via Web Admin`, token);
+      await upsertGitHubFile(item.repoPath, item.base64Content, `Upload ${item.publicUrl} via Web Admin [skip ci]`, token);
     }
     const jsonBase64 = Buffer.from(JSON.stringify(payload, null, 2), 'utf8').toString('base64');
-    await upsertGitHubFile('aqua-digital-showroom/src/data/showroom-cms.json', jsonBase64, 'Update showroom CMS via Web Admin', token);
+    await upsertGitHubFile('aqua-digital-showroom/src/data/showroom-cms.json', jsonBase64, 'Update showroom CMS via Web Admin [skip ci]', token);
     return NextResponse.json({ ok: true });
   } catch (err) {
     return NextResponse.json({ error: err instanceof Error ? err.message : 'Gagal menyimpan data.' }, { status: 500 });
