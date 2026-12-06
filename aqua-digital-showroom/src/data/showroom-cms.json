@@ -38,7 +38,7 @@
       "shortInfo": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Dual Spray, ABT, Steam",
       "description": "Mesin Cuci Front Load dengan fitur 525 Drum, Inverter Motor, Refresh, Dual Spray, ABT, Steam",
       "badge": "Ready",
-      "featured": false,
+      "featured": true,
       "imageUrl": "/images/products/1796530041852-1000171268.webp",
       "galleryImages": [
         "/images/products/1796530041852-1000171268.webp",
@@ -77,7 +77,8 @@
         "Perlindungan Higienis Berlapis dengan Steam Wash, ABT & Dual Spray: Teknologi uap panas Steam efektif membasmi hingga 99,9% bakteri, alergen, dan tungau (ideal untuk pakaian bayi, ibu hamil, dan penderita alergi), dipadukan Anti-Bacteria Treatment (ABT) teruji VDE yang menghambat 99,99% kuman pada laci deterjen maupun gasket pintu serta Dual Spray yang otomatis menyemprotkan air untuk membersihkan sisa busa dan kotoran di pintu setiap akhir pencucian.",
         "Segarkan Pakaian Tanpa Dicuci dengan Fitur Refresh: Uap air hangat bersuhu 60–65°C yang diikuti embusan udara dingin menembus serat kain untuk menghilangkan bau tidak sedap, menyapu kotoran ringan, serta meminimalkan kerutan pada pakaian maupun boneka dalam waktu singkat 15–30 menit.",
         "Performa Senyap Inverter BLDC Efisien Daya & Garansi Motor 12 Tahun: Motor Eco Inverter BLDC beroperasi lebih halus, awet, dan hemat listrik dengan konsumsi daya terukur (200W saat mencuci, 600W saat pengeringan/spin, dan 1800W saat pencucian dengan pemanas), serta didukung garansi resmi inverter motor 12 tahun dan garansi sparepart serta jasa 1 tahun."
-      ]
+      ],
+      "featuredOrder": 3
     },
     {
       "id": "prod-1796529003735",
@@ -1131,7 +1132,7 @@
       "shortInfo": "Air Conditioner Inverter dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion",
       "description": "Air Conditioner Inverter dengan fitur Self Clean, Inverter Plus, Hyper PCB, Wide Voltage, Eco Mode, Anti-Corrosion",
       "badge": "Ready",
-      "featured": false,
+      "featured": true,
       "imageUrl": "/images/products/1796462552866-1000170754.webp",
       "galleryImages": [
         "/images/products/1796462552866-1000170754.webp",
@@ -1170,7 +1171,8 @@
         "Udara Bersih Sehat dengan Self Clean 99,9% Sterilization: Teknologi pembersihan otomatis bersertifikasi TUV membekukan evaporator lalu mencairkannya secara cepat untuk merontokkan kotoran dan bakteri hingga 99,99% agar embusan angin selalu segar dan higienis.",
         "Tangguh di Tegangan Tidak Stabil 130V–264V dengan Hyper PCB: Dilengkapi modul Hyper PCB dan fitur Wide Voltage yang membuat AC tetap beroperasi optimal meski tegangan listrik naik turun, serta terlindungi dari serangga, cairan, dan kelembapan.",
         "Perlindungan Anti-Korosi dan Garansi Kompresor 10 Tahun: Lapisan pelindung Anti-Corrosion pada komponen utama menjaga keandalan unit di lingkungan ekstrem menggunakan freon R32 ramah lingkungan, dilengkapi garansi resmi kompresor 10 tahun serta sparepart, jasa, dan freon 5 tahun."
-      ]
+      ],
+      "featuredOrder": 4
     },
     {
       "id": "prod-1796461669508",
@@ -1181,7 +1183,7 @@
       "shortInfo": "Kulkas dengan fitur Premium Design & Texture, Digital Touch Screen, Eliminate Bacteria & Odors, Twin Inverter, 90° Door-open Freely, Easy Access to Items.",
       "description": "Kulkas dengan fitur Premium Design & Texture, Digital Touch Screen, Eliminate Bacteria & Odors, Twin Inverter, 90° Door-open Freely, Easy Access to Items.",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796461656584-1000170733.webp",
       "galleryImages": [
         "/images/products/1796461656584-1000170733.webp",
@@ -1224,8 +1226,7 @@
         "Kabin Segar Bebas Bau dengan DEO Fresh dan Multi Airflow: Fitur DEO Fresh efektif membasmi bakteri sekaligus menetralkan aroma tak sedap, dipadukan sirkulasi Multi Airflow No Frost serta lampu Top LED sejuk agar kesegaran makanan merata tanpa bunga es.",
         "Akses Mudah 90° Door Open dengan Rak Fleksibel: Pintu dapat terbuka stabil pada sudut 90° untuk memudahkan penempatan di ruang terbatas, didukung bodi ramping (kedalaman 647 mm) dan Flexible Shelves agar isi kulkas mudah dijangkau tanpa sudut gelap.",
         "Kapasitas Besar 480L Hemat Daya 41W dan Garansi 20 Tahun: Ruang penyimpanan lega 480L (freezer 197L, dimensi 83×64,7×177,5 cm) ditenagai Twin Inverter yang beroperasi senyap dengan konsumsi daya hanya 41 Watt, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
-      ],
-      "featuredOrder": 6
+      ]
     },
     {
       "id": "prod-1796457728624",
@@ -1236,7 +1237,7 @@
       "shortInfo": "Kulkas 2 pintu freezer atas dengan fitur Double Magic Zones, H-Deo Fresh, Twin Inverter, Humidity Tone, Organized Storage, Stylish Design",
       "description": "Kulkas 2 pintu freezer atas dengan fitur Double Magic Zones, H-Deo Fresh, Twin Inverter, Humidity Tone, Organized Storage, Stylish Design",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796457715300-1000170715.webp",
       "galleryImages": [
         "/images/products/1796457715300-1000170715.webp",
@@ -1279,8 +1280,7 @@
         "Sterilisasi H-DEO Fresh dan Panel Sentuh Color Display: Teknologi H-DEO Fresh aktif mengurangi bakteri berbahaya hingga 99,99% sekaligus menetralkan aroma tak sedap, dipadukan panel kontrol sentuh Color Display berikon warna-warni yang jelas diatur bahkan dalam kondisi minim cahaya.",
         "Penyimpanan Lega 480L dengan Rak Fleksibel: Kapasitas ekstra luas 480L (freezer 99L, dimensi 70×69,5×185 cm) dilengkapi rak kaca fleksibel yang mudah diatur ketinggiannya serta Large Bottle Rack yang mampu menampung botol besar hingga ukuran 2 liter dengan aman.",
         "Desain Pintu Kaca Mewah Hemat Daya 49W dan Garansi 20 Tahun: Tampil modern dengan pintu kaca hitam elegan, ditenagai teknologi Twin Inverter yang bekerja sangat senyap serendah 36dB dengan konsumsi daya irit hanya 49 Watt, serta dilengkapi garansi resmi kompresor 20 tahun dan sparepart 1 tahun."
-      ],
-      "featuredOrder": 7
+      ]
     },
     {
       "id": "prod-1796456409368",
@@ -1291,7 +1291,7 @@
       "shortInfo": "Kulkas dengan fitur HCS Humidity Zone, Minimize Bacteria & Odors, Color Display, Magic Zone 3 Temp. Settings, Day Light LED Panel, Twin Inverter Energy Saving",
       "description": "Kulkas dengan fitur HCS Humidity Zone, Minimize Bacteria & Odors, Color Display, Magic Zone 3 Temp. Settings, Day Light LED Panel, Twin Inverter Energy Saving",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796456395680-1000170697.webp",
       "galleryImages": [
         "/images/products/1796456395680-1000170697.webp",
@@ -1334,8 +1334,7 @@
         "Sterilisasi Bakteri ABT Pro dan Sirkulasi Udara 360°: Teknologi ABT Pro dengan ion superoksida membasmi hingga 99,99% bakteri dan menetralkan bau tak sedap, didukung sistem 360° Cooling yang meratakan udara dingin ke seluruh sudut kabin serta panel lampu lebar Day Light LED.",
         "Desain Piano Black Mewah dengan Panel Sentuh Berwarna: Pintu kaca hitam anti-gores bergaya elegan dilengkapi layar sentuh Color Display yang responsif, rak fleksibel yang mudah diatur, 95° Anti-tipping Bottle Holder pencegah botol jatuh, serta Double Ice Maker yang praktis dilepas-pasang.",
         "Kapasitas Jumbo 522L Hemat Daya 55W dan Garansi 20 Tahun: Ruang penyimpanan ekstra luas 522L (freezer 147L, ditenagai Twin Inverter yang beroperasi senyap pada 38dB dengan konsumsi daya hanya 55 Watt, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
-      ],
-      "featuredOrder": 3
+      ]
     },
     {
       "id": "prod-1796412186351",
@@ -1455,7 +1454,7 @@
       "shortInfo": "Kulkas Multidoor dengan fitur Classified Strage, H-Deo, Multi-Air Flow, HCS Moist Zone, 3 Temperature Options dan Energy Saving",
       "description": "Kulkas Multidoor dengan fitur Classified Strage, H-Deo, Multi-Air Flow, HCS Moist Zone, 3 Temperature Options dan Energy Saving",
       "badge": "Cashback 500.000",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796398266882-1000170439.webp",
       "galleryImages": [
         "/images/products/1796398266882-1000170439.webp",
@@ -1498,8 +1497,7 @@
         "Higienis Bebas Bau dan Pendinginan Merata 360°: Teknologi H-DEO aktif membasmi bakteri serta aroma tak sedap, dipadukan sirkulasi Multi Air Flow yang menyebarkan udara dingin secara merata ke setiap sudut kompartemen.",
         "Desain Pintu Kaca Hitam Mewah dengan Kontrol Sentuh: Tampil elegan dengan material pintu kaca hitam dan Integrated Handle yang ergonomis, dilengkapi panel Digital Touch Screen di bagian luar pintu untuk mengatur suhu tanpa perlu membuka kulkas serta Flexible Shelves yang mudah diatur.",
         "Super Hemat Listrik 40 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menstabilkan suplai tegangan sekaligus menghemat daya hingga hanya 40 Watt dengan pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
-      ],
-      "featuredOrder": 5
+      ]
     },
     {
       "id": "prod-1796393628896",
@@ -1863,8 +1861,7 @@
           "value": "PCM White"
         }
       ],
-      "featured": true,
-      "featuredOrder": 15
+      "featured": false
     },
     {
       "id": "prod-1796108248323",
@@ -1929,7 +1926,7 @@
       "shortInfo": "Up To 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor, High Density Foaming, Anti-bacterial Door Seal",
       "description": "Up To 100 Hours Cooling Retention, Fast Freeze Function, Dual Function, Wide Voltage Compressor, High Density Foaming, Anti-bacterial Door Seal",
       "badge": "Ready",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796107604510-1000033608.png",
       "galleryImages": [
         "/images/products/1796107604510-1000033608.png",
@@ -1972,8 +1969,7 @@
         "Fungsi Ganda Pembeku dan Pendingin Cepat: Fitur Dual Function memungkinkan pengaturan fleksibel sebagai freezer maupun chiller, didukung Fast Freeze Function untuk membekukan bahan makanan lebih cepat sehingga nutrisi tetap terkunci.",
         "Kompresor Stabil 160V–260V dan Segel Anti-Bakteri: Dilengkapi Wide Voltage Compressor yang bekerja tangguh meski tegangan listrik naik turun, serta Removable Anti-Bacterial Door Seal yang dapat dilepas untuk menghambat pertumbuhan jamur dan bakteri.",
         "Kapasitas Ringkas 100L dan Garansi Kompresor 7 Tahun: Ukuran 545×500×870 mm yang hemat tempat sangat pas untuk kebutuhan rumah tangga maupun usaha kecil, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 2 tahun."
-      ],
-      "featuredOrder": 14
+      ]
     },
     {
       "id": "prod-1796106812954",
@@ -2072,8 +2068,7 @@
         "Perlindungan Ganda Black Fin dan Anti-Korosi: Dilengkapi lapisan Anti-Corrosion serta teknologi Black Fin yang 40 kali lebih tahan lama terhadap karat dan paparan sinar UV iklim tropis sehingga usia pakai unit jauh lebih awet.",
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 13
+      "featured": false
     },
     {
       "id": "prod-1796105245277",
@@ -2124,7 +2119,7 @@
         "Freon R32 Ramah Lingkungan dan Garansi 10 Tahun: Menggunakan refrigerant R32 yang lebih efisien dan ramah lingkungan, dilengkapi jaminan garansi resmi kompresor 10 tahun serta garansi suku cadang, jasa, dan refrigerant 5 tahun."
       ],
       "featured": true,
-      "featuredOrder": 12
+      "featuredOrder": 5
     },
     {
       "id": "prod-1796097881552",
@@ -2135,7 +2130,7 @@
       "shortInfo": "Kulkas multidoor dengan fitur Classified Storage, H-Deo, Multi Air Flow, HCS Moist Zone, 3 Temperature Options, dan Energy Saving",
       "description": "Kulkas multidoor dengan fitur Classified Storage, H-Deo, Multi Air Flow, HCS Moist Zone, 3 Temperature Options, dan Energy Saving",
       "badge": "Cashback 500.000",
-      "featured": true,
+      "featured": false,
       "imageUrl": "/images/products/1796097879955-1000169146.png",
       "galleryImages": [
         "/images/products/1796097879955-1000169146.png",
@@ -2178,8 +2173,7 @@
         "Higienis Bebas Bau dan Pendinginan Merata 360°: Teknologi H-DEO aktif membasmi bakteri serta aroma tak sedap, dipadukan sirkulasi Multi Air Flow yang menyebarkan udara dingin secara merata ke setiap sudut kompartemen.",
         "Desain Pintu Kaca Putih Elegan dengan Kontrol Sentuh: Tampil mewah dengan material pintu kaca putih dan Integrated Handle yang ergonomis, dilengkapi panel Digital Touch Screen di bagian luar pintu untuk mengatur suhu tanpa perlu membuka kulkas serta Flexible Shelves yang mudah diatur.",
         "Super Hemat Listrik 40 Watt dan Garansi 20 Tahun: Teknologi Twin Inverter menstabilkan suplai tegangan sekaligus menghemat daya hingga hanya 40 Watt dengan pencahayaan Top LED sejuk, dilengkapi garansi resmi kompresor 20 tahun serta sparepart dan jasa 1 tahun."
-      ],
-      "featuredOrder": 4
+      ]
     },
     {
       "id": "prod-1796050446114",
@@ -2233,8 +2227,7 @@
         "Desain Dark Silver Modern dengan Rak Fleksibel: Kapasitas 185L dengan freezer 55L berlapis pintu metal elegan, dilengkapi Flexible Shelves yang mudah diatur, Large Bottle Rack muat botol 2L, Double Ice Maker, serta Integrated Handle ringkas.",
         "Hemat Daya 49,9 Watt dan Garansi Kompresor 7 Tahun: Kompresor andal dengan pengaturan kecepatan kipas hemat energi bekerja lebih senyap dan tahan lama, dilengkapi garansi resmi kompresor 7 tahun serta sparepart dan jasa 1 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 8
+      "featured": false
     },
     {
       "id": "prod-1796022987444",
@@ -2428,8 +2421,7 @@
         "Pendinginan Cepat dan Pencairan Bunga Es Satu Langkah: Fitur Fast Cooling menurunkan suhu lebih cepat agar makanan tetap segar, didukung Semi-auto Defrost praktis untuk mencairkan bunga es hanya dalam satu langkah.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 11
+      "featured": false
     },
     {
       "id": "prod-1796019597564",
@@ -2483,8 +2475,7 @@
         "Pendinginan Cepat dan Pencairan Bunga Es Satu Langkah: Fitur Fast Cooling menurunkan suhu lebih cepat agar makanan tetap segar, didukung Semi-auto Defrost praktis untuk mencairkan bunga es hanya dalam satu langkah.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 10
+      "featured": false
     },
     {
       "id": "prod-1796019293543",
@@ -2592,8 +2583,7 @@
         "Pendinginan Cepat dan Pencairan Bunga Es Satu Langkah: Fitur Fast Cooling menurunkan suhu lebih cepat agar makanan tetap segar, didukung Semi-auto Defrost praktis untuk mencairkan bunga es hanya dalam satu langkah.",
         "Hemat Listrik 43 Watt dan Garansi Kompresor 7 Tahun: Konsumsi daya rendah dengan pendingin ramah lingkungan R600a bebas klorin serta lampu LED terang yang awet, dilengkapi garansi resmi kompresor hingga 7 tahun."
       ],
-      "featured": true,
-      "featuredOrder": 9
+      "featured": false
     },
     {
       "id": "prod-1795575116605",
