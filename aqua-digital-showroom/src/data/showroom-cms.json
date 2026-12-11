@@ -30,10 +30,105 @@
   },
   "products": [
     {
+      "id": "prod-1796978508599",
+      "name": "TV QLED UHD 4K 43 Inch",
+      "model": "AQT-43Q80GUX",
+      "slug": "tv-qled-uhd-4k-43-inch-aqt-43q80gux",
+      "categoryName": "TV",
+      "shortInfo": "AI Picture Quality, 4K UHD, HDR10+, MEMC, TUV Low Blue Light, Dolby Vision & Atmos*",
+      "description": "AI Picture Quality, 4K UHD, HDR10+, MEMC, TUV Low Blue Light, Dolby Vision & Atmos*",
+      "badge": "Ready",
+      "featured": false,
+      "imageUrl": "/images/products/1796978499672-1000173984.webp",
+      "galleryImages": [
+        "/images/products/1796978499672-1000173984.webp",
+        "/images/products/1796978504144-1000173985.webp",
+        "/images/products/1796978507504-1000173986.webp"
+      ],
+      "highlights": [
+        "Garansi 3 Tahun"
+      ],
+      "specifications": [
+        {
+          "label": "Ukuran Layar",
+          "value": "43 Inch"
+        },
+        {
+          "label": "Tipe Panel",
+          "value": "QLED (Quantum Dot)"
+        },
+        {
+          "label": "Resolusi Layar",
+          "value": "4K Ultra HD (3840 × 2160 piksel)"
+        },
+        {
+          "label": "Refresh Rate",
+          "value": "60 Hz"
+        },
+        {
+          "label": "Prosesor",
+          "value": "AIPQ Engine (AI Picture Quality Processor)"
+        },
+        {
+          "label": "Teknologi Gambar",
+          "value": "HDR10, HLG, MEMC, UHD Upscaler"
+        },
+        {
+          "label": "Sistem Operasi",
+          "value": "Google TV"
+        },
+        {
+          "label": "Memori (RAM / ROM)",
+          "value": "2 GB RAM / 32 GB ROM"
+        },
+        {
+          "label": "Screen Mirroring",
+          "value": "Chromecast Built-in, HaierCast"
+        },
+        {
+          "label": "Teknologi Audio",
+          "value": "Dolby Digital Decoding, Total Sonic Audio"
+        },
+        {
+          "label": "Tuner TV",
+          "value": "Digital TV (DVB-T2) & Analog TV"
+        },
+        {
+          "label": "Konektivitas Nirkabel",
+          "value": "Wi-Fi, Bluetooth"
+        },
+        {
+          "label": "Port Input / Output",
+          "value": "4× HDMI, 2× USB 2.0, 1× LAN (RJ45), 1× AV In, 1× Audio In/Out, 1× Antena RF"
+        },
+        {
+          "label": "Konsumsi Daya",
+          "value": "120 Watt"
+        },
+        {
+          "label": "Tegangan Listrik",
+          "value": "AC 110 – 220 V, 50/60 Hz"
+        },
+        {
+          "label": "Dimensi Produk (dengan Stand)",
+          "value": "95,7cm × 23cm × 58,9cm"
+        },
+        {
+          "label": "Berat Produk",
+          "value": "7,8 kg"
+        },
+        {
+          "label": "Desain & Warna",
+          "value": "Bezel-Less, Hitam"
+        }
+      ],
+      "price": "4xxxxxx"
+    },
+    {
       "id": "prod-1796577037485",
-      "name": "TV QLED 43 inch",
+      "name": "TV QLED HD  43 inch",
       "model": "AQT-43T60GFX",
-      "slug": "tv-qled-43-inch-aqt-43t60gfx",
+      "slug": "tv-qled-hd-43-inch-aqt-43t60gfx",
       "categoryName": "TV",
       "shortInfo": "HDR 10, Total Sonics, Bluetooth 5.1, Google TV",
       "description": "HDR 10, Total Sonics, Bluetooth 5.1, Google TV",
